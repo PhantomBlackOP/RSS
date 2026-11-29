@@ -422,262 +422,257 @@ Every reviewed Daily, without genre, date, or aspect-ratio exclusions. The artis
 | 409 | [609: Rondavel 🛖🌅](https://zine.trevorion.io/20260901-1/) | 73.00 | 3.38 |
 | 410 | [615: Joint Light Tactical Vehicle ⚔️🚙](https://zine.trevorion.io/20260907-1/) | 73.00 | 3.38 |
 | 411 | [617: Saeko Nogami 🌃🚓](https://zine.trevorion.io/20260909-1/) | 73.00 | 3.38 |
-| 412 | [014: Carrier 🚢🌅](https://zine.trevorion.io/20250114-1-2/) | 72.75 | 4.00 |
-| 413 | [350: Advent Candles 🕯️✨](https://zine.trevorion.io/20251216-1/) | 72.25 | 4.50 |
-| 414 | [086: Sylphie 🧝🍃](https://zine.trevorion.io/20250327-1/) | 72.25 | 4.25 |
-| 415 | [411: Qagħqa tal-Appostli 🥯🌾](https://zine.trevorion.io/20260215-1/) | 72.25 | 4.00 |
-| 416 | [334: Yataghan ✨⚔️](https://zine.trevorion.io/20251130-1/) | 72.25 | 3.88 |
-| 417 | [383: Turf-Roofed House 🌿🏡](https://zine.trevorion.io/20260118-1/) | 72.25 | 3.88 |
-| 418 | [486: Bracteate Pendant 🪙✨](https://zine.trevorion.io/20260501-1/) | 72.25 | 3.88 |
-| 419 | [360: Christmas Presents 🎄🎁](https://zine.trevorion.io/20251226-1/) | 72.00 | 4.62 |
-| 420 | [364: Christmas Angels 🕯👼](https://zine.trevorion.io/20251230-1/) | 71.75 | 4.62 |
-| 421 | [356: Santa Claus 🎅🎁](https://zine.trevorion.io/20251222-1/) | 71.75 | 4.50 |
-| 422 | [161: Beatrice in Bloom 🌸🦋](https://zine.trevorion.io/20250610-1/) | 71.75 | 4.25 |
-| 423 | [294: Triton Shell 🌊🐚](https://zine.trevorion.io/20251021-1/) | 71.75 | 4.25 |
-| 424 | [503: Scaphander Helmet 🤿⚙️](https://zine.trevorion.io/20260518-1/) | 71.75 | 4.25 |
-| 425 | [535: Jade Guardian Statue 🟢🦁](https://zine.trevorion.io/20260619-1/) | 71.75 | 4.25 |
-| 426 | [590: Quokka 🐾☀️](https://zine.trevorion.io/20260813-1/) | 71.75 | 4.25 |
-| 427 | [618: Swallowtail Caterpillar 🐛🌿](https://zine.trevorion.io/20260910-1/) | 71.75 | 4.25 |
-| 428 | [637: Eurasian Hoopoe 🪶🌿](https://zine.trevorion.io/20260929-1/) | 71.75 | 4.25 |
-| 429 | [036: Revenge of the Nuggets 🍗🔥](https://zine.trevorion.io/20250205-1/) | 71.75 | 4.00 |
-| 430 | [185: Cogzimodo 🔔🤖](https://zine.trevorion.io/20250704-1/) | 71.75 | 4.00 |
-| 431 | [591: Science Lesson 👩‍🏫📚](https://zine.trevorion.io/20260814-1/) | 71.75 | 4.00 |
-| 432 | [126: Remember 📜⌨️](https://zine.trevorion.io/20250506-1/) | 71.75 | 3.38 |
-| 433 | [320: Cuprite Crystal ✨⛏️](https://zine.trevorion.io/20251116-1/) | 71.75 | 3.38 |
-| 434 | [009: Gundam 🤖🌇](https://zine.trevorion.io/20250109-1/) | 71.50 | 4.38 |
-| 435 | [079: Beralios 🦁⚙️](https://zine.trevorion.io/20250320-1/) | 71.50 | 4.25 |
-| 436 | [241: Paddling through 🌴🚣‍♀️](https://zine.trevorion.io/20250829-1/) | 71.25 | 4.50 |
-| 437 | [339: Arquebus 🔥💥](https://zine.trevorion.io/20251205-1/) | 71.25 | 4.38 |
-| 438 | [525: Princess 🌸👑](https://zine.trevorion.io/20260609-1/) | 71.25 | 4.25 |
-| 439 | [540: 沈晓枫，秋水枫芒戟的执掌者。🍁🏯](https://zine.trevorion.io/20260624-1/) | 71.25 | 4.25 |
-| 440 | [556: Beach Selfie 🏖️👙](https://zine.trevorion.io/20260710-1/) | 71.25 | 4.25 |
-| 441 | [195: Elowen, Wolf Guard 🐺✨](https://zine.trevorion.io/20250714-1/) | 71.00 | 4.25 |
-| 442 | [092: A Future AIPet 🐭⚙️](https://zine.trevorion.io/20250402-1/) | 71.00 | 4.00 |
-| 443 | [100: Optimus on Mars 🦾🤖](https://zine.trevorion.io/20250410-1/) | 71.00 | 4.00 |
-| 444 | [324: Scarecrow 🌾🪶](https://zine.trevorion.io/20251120-1/) | 71.00 | 4.00 |
-| 445 | [502: New Helicopter Assembly 🚁🛠️](https://zine.trevorion.io/20260517-1/) | 71.00 | 4.00 |
-| 446 | [135: Umbrella Maker’s Daughter 🎨🌸](https://zine.trevorion.io/20250515-1/) | 71.00 | 3.88 |
-| 447 | [329: Sand Castle 🏖️🏰](https://zine.trevorion.io/20251125-1/) | 71.00 | 3.88 |
-| 448 | [492: Weathered Bullaun 🪨🌿](https://zine.trevorion.io/20260507-1/) | 71.00 | 3.88 |
-| 449 | [510: Abraxas Amulet 🐓🐍](https://zine.trevorion.io/20260525-1/) | 71.00 | 3.88 |
-| 450 | [277: Terracotta Warrior 🏯⚔️](https://zine.trevorion.io/277-terracotta-warrior-%f0%9f%8f%af%e2%9a%94%ef%b8%8f/) | 71.00 | 3.88 |
-| 451 | [148: Left Behind 🧳🚉](https://zine.trevorion.io/20250528-1/) | 71.00 | 3.38 |
-| 452 | [219: No Cheap Chinese Panda 🐼🛠️](https://zine.trevorion.io/20250807-1/) | 71.00 | 3.38 |
-| 453 | [196: Nightblade Assassin 🗡️🌙](https://zine.trevorion.io/20250715-1/) | 70.75 | 4.25 |
-| 454 | [517: Female MMA Final 🥊🔥](https://zine.trevorion.io/20260601-1/) | 70.75 | 4.25 |
-| 455 | [614: Golden Boy Reboot ☎️💻](https://zine.trevorion.io/20260906-1/) | 70.75 | 4.25 |
-| 456 | [621: Rice Prep 🍚🥣](https://zine.trevorion.io/20260913-1/) | 70.75 | 4.25 |
-| 457 | [054: The Return 🔁🏠](https://zine.trevorion.io/20250223-1/) | 70.75 | 4.00 |
-| 458 | [258: Gingarou Hotel 🏨✨](https://zine.trevorion.io/20250915-1/) | 70.75 | 4.00 |
-| 459 | [384: Leather Satchel 📜👜](https://zine.trevorion.io/20260119-1/) | 70.75 | 4.00 |
-| 460 | [🚘Mercedes-Benz 600🖤](https://zine.trevorion.io/20260823-2/) | 70.75 | 4.00 |
-| 461 | [176: Moustache-Twirling Villain 😈➰](https://zine.trevorion.io/20250625-1/) | 70.75 | 3.38 |
-| 462 | [253: Elara Aetherflame 🔥🌌](https://zine.trevorion.io/20250910-1/) | 70.75 | 3.38 |
-| 463 | [281: Old Wine Barrel 🍇🍷](https://zine.trevorion.io/20251008-1/) | 70.75 | 3.38 |
-| 464 | [287: Hourglass ⏳✨](https://zine.trevorion.io/20251014-1/) | 70.75 | 3.38 |
-| 465 | [349: Snow Globe ❄️🔮](https://zine.trevorion.io/20251215-1/) | 70.75 | 3.38 |
-| 466 | [427: Small Gift 🎁🏺](https://zine.trevorion.io/20260303-1/) | 70.75 | 3.38 |
-| 467 | [434: Golden Epaulette 🎗🎖](https://zine.trevorion.io/20260310-1/) | 70.75 | 3.38 |
-| 468 | [445: Goodbye Ranger 🤠⭐](https://zine.trevorion.io/20260321-1/) | 70.75 | 3.38 |
-| 469 | [550: Touchdown 🏈😈](https://zine.trevorion.io/20260704-1/) | 70.75 | 3.38 |
-| 470 | [565: Final ⚽🏆](https://zine.trevorion.io/20260719-1/) | 70.75 | 3.38 |
-| 471 | [598: Supergirl 🦸‍♀️☀️](https://zine.trevorion.io/20260821-1/) | 70.75 | 3.38 |
-| 472 | [611: Remembering Peter 🎙️🤖](https://zine.trevorion.io/20260903-1/) | 70.75 | 3.38 |
-| 473 | [033: Demon Lord 👑🔥](https://zine.trevorion.io/20250202-1/) | 70.50 | 4.25 |
-| 474 | [083: Knight Choco 🗡️🍫](https://zine.trevorion.io/20250324-1/) | 70.50 | 4.25 |
-| 475 | [094: Street Hawk 🏍️⏲](https://zine.trevorion.io/20250404-1/) | 70.50 | 4.25 |
-| 476 | [108: Aoi Hikari 💙🏞️](https://zine.trevorion.io/20250418-1/) | 70.50 | 4.25 |
-| 477 | [117: Arabian Nights 💃✨](https://zine.trevorion.io/20250427-1/) | 70.50 | 4.25 |
-| 478 | [136: Oracle Goldie 🐠🔮](https://zine.trevorion.io/20250516-1/) | 70.50 | 4.25 |
-| 479 | [227: Magical Quill ✒️🪶](https://zine.trevorion.io/20250815-1/) | 70.50 | 4.25 |
-| 480 | [431: Princess Doux 🌸😈](https://zine.trevorion.io/20260307-1/) | 70.50 | 4.25 |
-| 481 | [529: Capybara 🌧️🌅](https://zine.trevorion.io/20260613-1/) | 70.50 | 4.25 |
-| 482 | [132: Time forgets ⏰🕸️](https://zine.trevorion.io/20250512-1/) | 70.50 | 4.12 |
-| 483 | [118: Date 💖🌃](https://zine.trevorion.io/20250428-1/) | 70.00 | 4.25 |
-| 484 | [130: Zazzoom 🚀🍭](https://zine.trevorion.io/20250510-1/) | 70.00 | 4.25 |
-| 485 | [138: Edge of Silence 🌊💡](https://zine.trevorion.io/20250518-1/) | 70.00 | 4.25 |
-| 486 | [244: 影魅 梨花 🖤🎭](https://zine.trevorion.io/20250901-1/) | 70.00 | 4.25 |
-| 487 | [259: Super Shiba 🐶🦸‍♂️](https://zine.trevorion.io/20250916-1/) | 70.00 | 4.25 |
-| 488 | [🤔 Riddle me this! ❓](https://zine.trevorion.io/20250410-3/) | 70.00 | 4.00 |
-| 489 | [131: The Thunder Within ⛈️🌃](https://zine.trevorion.io/20250511-1/) | 70.00 | 4.00 |
-| 490 | [286: Peanuts 🥜✨](https://zine.trevorion.io/20251013-1/) | 70.00 | 4.00 |
-| 491 | [295: Dune Buggy 🏖️🚙](https://zine.trevorion.io/20251022-1/) | 70.00 | 4.00 |
-| 492 | [022: Year of the Snake 🐍🧧](https://zine.trevorion.io/20250122-1/) | 70.00 | 3.38 |
-| 493 | [049: Lost Ring 💍🔍](https://zine.trevorion.io/20250218-1/) | 70.00 | 3.38 |
-| 494 | [055: The Commander 🫡🎖️](https://zine.trevorion.io/20250224-1/) | 70.00 | 3.38 |
-| 495 | [057: Free! 🎁🕊️](https://zine.trevorion.io/20250226-1/) | 70.00 | 3.38 |
-| 496 | [072: Iustitia ⚖️🏛️](https://zine.trevorion.io/20250313-1/) | 70.00 | 3.38 |
-| 497 | [076: Blanche 🦉🪽](https://zine.trevorion.io/20250317-1/) | 70.00 | 3.38 |
-| 498 | [084: Retro 📼👻](https://zine.trevorion.io/20250325-1/) | 70.00 | 3.38 |
-| 499 | [088: Gunner 🪖🔫](https://zine.trevorion.io/20250329-1/) | 70.00 | 3.38 |
-| 500 | [102: Elara Calden ✨🧙‍♀️](https://zine.trevorion.io/20250412-1/) | 70.00 | 3.38 |
-| 501 | [144: Kart Racing 🏁🍊](https://zine.trevorion.io/20250524-1/) | 70.00 | 3.38 |
-| 502 | [157: Imperial Meal 🐌🥬](https://zine.trevorion.io/20250606-1/) | 70.00 | 3.38 |
-| 503 | [170: Serene Cyborg 🤖💭](https://zine.trevorion.io/20250619-1/) | 70.00 | 3.38 |
-| 504 | [331: Manul 🐾❄️](https://zine.trevorion.io/20251127-1/) | 70.00 | 3.38 |
-| 505 | [343: Hwarang 🗡🏯](https://zine.trevorion.io/20251209-1/) | 70.00 | 3.38 |
-| 506 | [💻HTTP 600⚡](https://zine.trevorion.io/20260823-3/) | 70.00 | 3.38 |
-| 507 | [610: Monowheel ⚙️🛞](https://zine.trevorion.io/20260902-1/) | 70.00 | 3.38 |
-| 508 | [351: Snowman ☃️❄️](https://zine.trevorion.io/20251217-1/) | 69.75 | 4.25 |
-| 509 | [264: Sushi Platter 🍣🍶](https://zine.trevorion.io/20240921-1/) | 69.25 | 4.25 |
-| 510 | [028: Spring Festival 🌸🎉](https://zine.trevorion.io/20250128-1/) | 69.25 | 4.12 |
-| 511 | [019: Carthaginian 🐘🏺](https://zine.trevorion.io/20250119-1/) | 69.25 | 3.88 |
-| 512 | [046: Old Chest 🪵🔒](https://zine.trevorion.io/20250215-1/) | 69.25 | 3.88 |
-| 513 | [345: Sherlock Holmes 🕵️‍♂️🎷](https://zine.trevorion.io/20251211-9/) | 69.25 | 3.88 |
-| 514 | [389: Ancient Cauldron 🔥⚗](https://zine.trevorion.io/20260124-1/) | 69.25 | 3.88 |
-| 515 | [326: Tarsier 🐾🌌](https://zine.trevorion.io/20251122-1/) | 69.00 | 4.25 |
-| 516 | [080: Phantom Prometheus 🚗💨](https://zine.trevorion.io/20250321-1/) | 69.00 | 4.00 |
-| 517 | [110: Keroji 🐸👸](https://zine.trevorion.io/20250420-1/) | 69.00 | 3.38 |
-| 518 | [031: Pirate 🏴‍☠️⚓](https://zine.trevorion.io/20250131-1/) | 68.75 | 4.50 |
-| 519 | [016: Tiger 🐅🌲](https://zine.trevorion.io/20250116-1-2/) | 68.75 | 4.25 |
-| 520 | [063: Sakura 🌸💐](https://zine.trevorion.io/20250304-1/) | 68.75 | 4.25 |
-| 521 | [081: Under the sea … 🐠🪸](https://zine.trevorion.io/20250322-1/) | 68.75 | 4.25 |
-| 522 | [190: The Rookie 🚓✨](https://zine.trevorion.io/20250709-1/) | 68.75 | 4.25 |
-| 523 | [276: Pomegranate 🍎🌿](https://zine.trevorion.io/20251003-1/) | 68.75 | 4.25 |
-| 524 | [283: Pebble Beach 🪨🌊](https://zine.trevorion.io/20251010-1/) | 68.75 | 4.25 |
-| 525 | [313: Star of the Shore 𓇼🌊](https://zine.trevorion.io/20251109-1/) | 68.75 | 4.25 |
-| 526 | [391: Cactus 🌵🌞](https://zine.trevorion.io/20260126-1/) | 68.75 | 4.25 |
-| 527 | [394: Pollen Grains 🌼🔬](https://zine.trevorion.io/20260129-1/) | 68.75 | 4.25 |
-| 528 | [252: The Harpsichord 🎶🕯](https://zine.trevorion.io/20250909-1/) | 68.75 | 4.12 |
-| 529 | [070: Prometheus 🦾🤖](https://zine.trevorion.io/20250311-1/) | 68.75 | 4.00 |
-| 530 | [115: Out of Control 🤖🔴](https://zine.trevorion.io/20250425-1/) | 68.75 | 4.00 |
-| 531 | [152: Dungeon Princess 👑⛓️](https://zine.trevorion.io/20250601-1/) | 68.50 | 4.25 |
-| 532 | [122: Calico Nap ☀️🐾](https://zine.trevorion.io/20250502-1/) | 68.50 | 3.88 |
-| 533 | [008: Protection Paladin 🛡️⚔️](https://zine.trevorion.io/20250108-1/) | 68.25 | 4.25 |
-| 534 | [010: Mizuki 👩‍🚀🪐](https://zine.trevorion.io/20250110-1/) | 68.25 | 4.25 |
-| 535 | [012: Dragon 👁‍🗨🐉](https://zine.trevorion.io/20250112-1-2/) | 68.25 | 4.25 |
-| 536 | [018: Batman 🦇🌃](https://zine.trevorion.io/20250118-1/) | 68.25 | 4.25 |
-| 537 | [051: Monster 👹🩸](https://zine.trevorion.io/20250220-1/) | 68.25 | 4.25 |
-| 538 | [074: Mikari 🏹🎯](https://zine.trevorion.io/20250315-1/) | 68.25 | 4.25 |
-| 539 | [103: Oda Nobunaga 👹🗾](https://zine.trevorion.io/20250413-1/) | 68.25 | 4.25 |
-| 540 | [071: Golden Egg 🟨🥚](https://zine.trevorion.io/20250312-1/) | 68.00 | 4.00 |
-| 541 | [129: Tinkerer Workshop 🛠️🕰️](https://zine.trevorion.io/20250509-1/) | 68.00 | 4.00 |
-| 542 | [139: Susan Pepperpot 🥄✨](https://zine.trevorion.io/20250519-1/) | 68.00 | 3.38 |
-| 543 | [039: Tsukiko 🌙🌸](https://zine.trevorion.io/20250208-1/) | 67.75 | 4.25 |
-| 544 | [053: Bianca 🤍🌹](https://zine.trevorion.io/20250222-1/) | 67.75 | 4.25 |
-| 545 | [111: The Cosplayer 🗡️🕵️](https://zine.trevorion.io/20250421-1/) | 67.75 | 4.25 |
-| 546 | [187: Airi Komiya 🌸📷](https://zine.trevorion.io/20250706-1/) | 67.75 | 4.25 |
-| 547 | [192: Round Card Girl 🥊✨](https://zine.trevorion.io/20250711-1/) | 67.75 | 4.25 |
-| 548 | [280: Bakery Window 🥐🍂](https://zine.trevorion.io/20251007-1/) | 67.75 | 4.25 |
-| 549 | [060: The Siren 🫧🧜🏻‍♀️](https://zine.trevorion.io/20250301-1/) | 67.75 | 4.12 |
-| 550 | [218: Ballroom Elegance 🌹✨](https://zine.trevorion.io/20250806-1/) | 67.75 | 4.00 |
-| 551 | [379: Shiny Carabiner 🔗✨](https://zine.trevorion.io/20260114-1/) | 67.75 | 4.00 |
-| 552 | [062: Lorelei ☁️🌬️](https://zine.trevorion.io/20250303-1/) | 67.75 | 3.38 |
-| 553 | [066: Stranglethorn 🌲🦖](https://zine.trevorion.io/20250307-1/) | 67.75 | 3.38 |
-| 554 | [078: Train 🚂🛤️](https://zine.trevorion.io/20250319-1/) | 67.75 | 3.38 |
-| 555 | [098: Baaba 🐑⚫](https://zine.trevorion.io/20250408-1/) | 67.75 | 3.38 |
-| 556 | [099: Orion 🦾⚙️](https://zine.trevorion.io/20250409-1/) | 67.75 | 3.38 |
-| 557 | [105: Vision 🌃🏙️](https://zine.trevorion.io/20250415-1/) | 67.75 | 3.38 |
-| 558 | [106: Simone Lorène🤺🌷](https://zine.trevorion.io/20250416-1/) | 67.75 | 3.38 |
-| 559 | [109: Zahira ⏳✨](https://zine.trevorion.io/20250419-1/) | 67.75 | 3.38 |
-| 560 | [165: Empress Lira Nox 🌌👑](https://zine.trevorion.io/20250614-1/) | 67.75 | 3.38 |
-| 561 | [178: The Wheelchair 🧑‍🦽🫥](https://zine.trevorion.io/20250627-1/) | 67.75 | 3.38 |
-| 562 | [179: Grandpact Primarch Elien Vorth 🤝📜](https://zine.trevorion.io/20250628-1/) | 67.75 | 3.38 |
-| 563 | [217: Dead or alive, you’re coming with me! 🤖🔫](https://zine.trevorion.io/20250805-1/) | 67.75 | 3.38 |
-| 564 | [256: The Armor ⚔️🍺](https://zine.trevorion.io/20250913-1/) | 67.75 | 3.38 |
-| 565 | [327: Yakutian Laika️ ❄🐺](https://zine.trevorion.io/20251123-1/) | 67.75 | 3.38 |
-| 566 | [373: The Coin 🪙✨](https://zine.trevorion.io/20260108-1/) | 67.75 | 3.38 |
-| 567 | [400: Gregorian Calendar 📖⏳](https://zine.trevorion.io/20260204-1/) | 67.75 | 3.38 |
-| 568 | [464: Komondor 🐕🐑](https://zine.trevorion.io/20260409-1/) | 67.75 | 3.38 |
-| 569 | [473: Rope 🪢⚓](https://zine.trevorion.io/20260418-1/) | 67.75 | 3.38 |
-| 570 | [482: Hesperidium 🍊🍃](https://zine.trevorion.io/20260427-1/) | 67.75 | 3.38 |
-| 571 | [494: Mangelwurzel Field 🌱🥕](https://zine.trevorion.io/20260508-1-2/) | 67.75 | 3.38 |
-| 572 | [506: Commissioner Reagan 🛡️🏙️](https://zine.trevorion.io/20260521-1/) | 67.75 | 3.38 |
-| 573 | [546: Rakugo 🎭🪭](https://zine.trevorion.io/20260630-1/) | 67.75 | 3.38 |
-| 574 | [Happy New Year 👋🎆](https://zine.trevorion.io/20251231-2/) | 67.50 | 4.62 |
-| 575 | [048: The Compass 🧭🌍](https://zine.trevorion.io/20250217-1/) | 67.25 | 4.50 |
-| 576 | [362: Candy Canes ✨🍭](https://zine.trevorion.io/20251228-1/) | 67.25 | 4.50 |
-| 577 | [399: Lullaby 🎶🌌](https://zine.trevorion.io/20260203-1/) | 67.25 | 4.12 |
-| 578 | [068: The Strafe 🚁💥](https://zine.trevorion.io/20250309-1/) | 67.25 | 4.00 |
-| 579 | [174: Midnight Curriculum 📚✨](https://zine.trevorion.io/20250623-1/) | 67.25 | 3.88 |
-| 580 | [202: Faith over Malta 🛩️🇲🇹](https://zine.trevorion.io/20250721-1/) | 67.00 | 3.38 |
-| 581 | [023: Hashira 🔥🗡️](https://zine.trevorion.io/20250123-1/) | 66.75 | 4.25 |
-| 582 | [050: Luna 🌙✨](https://zine.trevorion.io/20250219-1/) | 66.75 | 4.25 |
-| 583 | [101: Goku 🐉🔮](https://zine.trevorion.io/20250411-1/) | 66.75 | 4.25 |
-| 584 | [045: Maltese Puppy 🐶🇲🇹](https://zine.trevorion.io/20250214-1/) | 66.75 | 3.88 |
-| 585 | [040: Aqua 💧🌊](https://zine.trevorion.io/20250209-1/) | 66.25 | 4.25 |
-| 586 | [189: Marin Kitagawa 💖🎀](https://zine.trevorion.io/20250708-1/) | 66.25 | 4.25 |
-| 587 | [211: Tear Down the Pass 🚗🌅](https://zine.trevorion.io/20250730-1/) | 66.25 | 4.25 |
-| 588 | [090: Time to make a move! ♤🂡](https://zine.trevorion.io/20250331-1/) | 66.25 | 4.00 |
-| 589 | [282: Full Throttle 🏍️💨](https://zine.trevorion.io/20251009-1/) | 66.25 | 4.00 |
-| 590 | [317: Samovar 🫖☕](https://zine.trevorion.io/20251113-1/) | 66.25 | 4.00 |
-| 591 | [075: Princess Diana of Themyscira 🦸🏻‍♀️👑](https://zine.trevorion.io/20250316-1/) | 66.25 | 3.38 |
-| 592 | [097: Rachel 🤷‍♀️](https://zine.trevorion.io/20250407-1/) | 66.25 | 3.38 |
-| 593 | [104: Bjorn the Bear ⚔️💪](https://zine.trevorion.io/20250414-1/) | 66.25 | 3.38 |
-| 594 | [121: Hinami Asuka 🌳📖](https://zine.trevorion.io/20250501-1/) | 66.25 | 3.38 |
-| 595 | [158: Last Chance ⚽🔥](https://zine.trevorion.io/20250607-1/) | 66.25 | 3.38 |
-| 596 | [193: Kizuna AI 🌟🎀](https://zine.trevorion.io/20250712-1/) | 66.25 | 3.38 |
-| 597 | [197: Ferris Wheel 🎡💕](https://zine.trevorion.io/20250716-1/) | 66.25 | 3.38 |
-| 598 | [338: Lacemaker 🪡🧵](https://zine.trevorion.io/20251204-1/) | 66.25 | 3.38 |
-| 599 | [342: Crash Site ️🔥🪂](https://zine.trevorion.io/20251208-1/) | 66.25 | 3.38 |
-| 600 | [387: Weathered Bollard ⚓🌊](https://zine.trevorion.io/20260122-1/) | 66.25 | 3.38 |
-| 601 | [044: Haruka 🌅🎐](https://zine.trevorion.io/20250213-1/) | 65.50 | 4.25 |
-| 602 | [064: Runestone 🪨ᛒ](https://zine.trevorion.io/20250305-1/) | 65.50 | 3.88 |
-| 603 | [032: Grimoire 📚✨](https://zine.trevorion.io/20250201-1/) | 65.25 | 3.38 |
-| 604 | [348: Nutcracker 💂🎄](https://zine.trevorion.io/20251214-1/) | 65.00 | 4.50 |
-| 605 | [020: Hawk 🦅🌄](https://zine.trevorion.io/20250120-1/) | 65.00 | 4.25 |
-| 606 | [309: The Letter ✉📮](https://zine.trevorion.io/20251105-1/) | 65.00 | 4.25 |
-| 607 | [312: Squirrel’s Treasure 🌰🐿️](https://zine.trevorion.io/20251108-1/) | 65.00 | 4.25 |
-| 608 | [143: The Gun 🔫🎞️](https://zine.trevorion.io/20250523-1/) | 65.00 | 4.00 |
-| 609 | [082: Balloon 🪂🧺](https://zine.trevorion.io/20250323-1/) | 64.50 | 4.50 |
-| 610 | [052: Chiyo 🌸🎎](https://zine.trevorion.io/20250221-1/) | 64.50 | 4.25 |
-| 611 | [124: Ellarya, the Meadow Witch 🌄🧙‍♀️](https://zine.trevorion.io/20250504-1/) | 64.50 | 4.25 |
-| 612 | [206: Misaki Mifune 🏎️🏁](https://zine.trevorion.io/20250725-1/) | 64.50 | 4.25 |
-| 613 | [208: The Mugshot 🚨🖤](https://zine.trevorion.io/20250727-1/) | 64.50 | 4.25 |
-| 614 | [566: Poolside 🍹📘](https://zine.trevorion.io/20260720-1/) | 64.50 | 4.25 |
-| 615 | [298: Wristwatch 🕰️☕](https://zine.trevorion.io/20251025-1/) | 64.50 | 4.00 |
-| 616 | [013: Tomorrow 🌆🌳](https://zine.trevorion.io/20250113-1-2/) | 64.50 | 3.88 |
-| 617 | [091: The Tryst ❤️‍🔥🌃](https://zine.trevorion.io/20250401-1/) | 64.50 | 3.88 |
-| 618 | [024: Sword ⚔️🗡️](https://zine.trevorion.io/20250124-1/) | 64.50 | 3.38 |
-| 619 | [059: Old Boots 👢🪵](https://zine.trevorion.io/20250228-1/) | 64.50 | 3.38 |
-| 620 | [089: Badminton 🏸👟](https://zine.trevorion.io/20250330-1/) | 64.50 | 3.38 |
-| 621 | [168: Mobile Bunker 🛡️🚛](https://zine.trevorion.io/20250617-1/) | 64.50 | 3.38 |
-| 622 | [346: Campfire 🔥🏕️](https://zine.trevorion.io/20251212-1/) | 64.50 | 3.38 |
-| 623 | [374: Rush Hour 🚇✨](https://zine.trevorion.io/20260109-1/) | 64.50 | 3.38 |
-| 624 | [042: Samurai 🗡️🏯](https://zine.trevorion.io/20250211-1/) | 64.00 | 4.25 |
-| 625 | [069: The Driver 🏎️💨](https://zine.trevorion.io/20250310-1/) | 64.00 | 4.25 |
-| 626 | [159: Stagecoach 🐎🧳](https://zine.trevorion.io/20250608-1/) | 64.00 | 4.12 |
-| 627 | [316: Tarxien Doughnuts 🍩👩🏻‍🍳](https://zine.trevorion.io/20251112-1/) | 64.00 | 3.88 |
-| 628 | [408: Burger Meal 🍔🥤](https://zine.trevorion.io/20260212-1/) | 63.50 | 4.00 |
-| 629 | [043: Processor War 🖥️⚔️](https://zine.trevorion.io/20250212-1/) | 63.50 | 3.38 |
-| 630 | [123: Paper Boat 📰⛵️](https://zine.trevorion.io/20250503-1/) | 63.50 | 3.38 |
-| 631 | [166: Yuke Feldio 🧙🍀](https://zine.trevorion.io/20250615-1/) | 63.50 | 3.38 |
-| 632 | [184: Midori R. Kurokawa ☕💎](https://zine.trevorion.io/20250703-1/) | 63.50 | 3.38 |
-| 633 | [380: Bariatric Bed 🏥🪟](https://zine.trevorion.io/20260115-1/) | 62.75 | 4.00 |
-| 634 | [454: Hospital 🌙🏥](https://zine.trevorion.io/20260330-1/) | 62.75 | 4.00 |
-| 635 | [335: Western Whip Snake 🌿🐍](https://zine.trevorion.io/20251201-1/) | 62.50 | 3.38 |
-| 636 | [073: And here we go… 🏎️🏁](https://zine.trevorion.io/20250314-1/) | 62.25 | 4.25 |
-| 637 | [093: Kuroe Yamada 🖤🍙](https://zine.trevorion.io/20250403-1/) | 62.00 | 4.25 |
-| 638 | [027: Labrador 🐕💛](https://zine.trevorion.io/20250127-1/) | 61.75 | 3.38 |
-| 639 | [💻 HTTP 400: “Bad Request” status code ⚠️](https://zine.trevorion.io/20260204-2/) | 61.75 | 3.38 |
-| 640 | [034: Future Grok 🤖🚀](https://zine.trevorion.io/20250203-1/) | 60.50 | 4.00 |
-| 641 | [107: The Truck 🚛🌆](https://zine.trevorion.io/20250417-1/) | 60.50 | 3.38 |
-| 642 | [154: Crimson Tide 🗡️🌅](https://zine.trevorion.io/20250603-1/) | 60.50 | 3.38 |
-| 643 | [180: The Dice 🎲🎯](https://zine.trevorion.io/20250629-1/) | 60.50 | 3.38 |
-| 644 | [038: Liquor 🥃🍷](https://zine.trevorion.io/20250207-1/) | 59.75 | 3.38 |
-| 645 | [007: Knight 🛡️🧥](https://zine.trevorion.io/20250107-1/) | 59.25 | 4.25 |
-| 646 | [065: Hot Dog 🌭🥤](https://zine.trevorion.io/20250306-1/) | 59.25 | 4.25 |
-| 647 | [005: Latest Insanity 💻💸](https://zine.trevorion.io/20250105-1/) | 59.00 | 3.38 |
-| 648 | [087: The Boss 😎👨🏻‍💼](https://zine.trevorion.io/20250328-1/) | 59.00 | 3.38 |
-| 649 | [011: Doomsday 🤖💀](https://zine.trevorion.io/20250111-1/) | 58.75 | 4.00 |
-| 650 | [114: Happy Birthday 🎉🎂](https://zine.trevorion.io/20250424-1/) | 58.00 | 4.00 |
-| 651 | [120: Wind Chimes 🎐🇲🇹](https://zine.trevorion.io/20250430-1/) | 58.00 | 3.38 |
-| 652 | [021: Noah 🌧️🚢](https://zine.trevorion.io/20250121-1/) | 57.75 | 4.25 |
-| 653 | [000: USS Grok 🛸🌌](https://zine.trevorion.io/20250101-0/) | 57.75 | 4.00 |
-| 654 | [017: Those ASML shares … 📈🏭](https://zine.trevorion.io/20250117-1/) | 57.75 | 3.38 |
-| 655 | [035: Manga 📖🖊️](https://zine.trevorion.io/20250204-1/) | 57.25 | 4.25 |
-| 656 | [116: Pastizzi 👩‍🍳🇲🇹](https://zine.trevorion.io/20250426-1/) | 57.00 | 4.38 |
-| 657 | [001: Back in the day 🎣🌊](https://zine.trevorion.io/20250101-1/) | 56.75 | 4.25 |
-| 658 | [056: Tablet 📱💻](https://zine.trevorion.io/20250225-1/) | 56.75 | 4.25 |
-| 659 | [029: Spaghetti 🍝🍅](https://zine.trevorion.io/20250129-1/) | 56.75 | 4.00 |
-| 660 | [047: Pizza 🍕🔥](https://zine.trevorion.io/20250216-1/) | 56.75 | 4.00 |
-| 661 | [025: Golf ⛳🏌️](https://zine.trevorion.io/20250125-1/) | 56.75 | 3.38 |
-| 662 | [113: Death Note 📖💀](https://zine.trevorion.io/20250423-1/) | 56.25 | 3.38 |
-| 663 | [003: Missing the glory days! ⚽🏆](https://zine.trevorion.io/20250103-1/) | 56.00 | 3.38 |
-| 664 | [006: Foot Soldier ⚔️🔥](https://zine.trevorion.io/20250106-1/) | 56.00 | 3.38 |
-| 665 | [058: Old Petrol Station ⛽🏚️](https://zine.trevorion.io/20250227-1/) | 55.00 | 4.12 |
-| 666 | [015: Doctor🧑‍⚕️🩺](https://zine.trevorion.io/20250115-1-2/) | 54.00 | 4.25 |
-| 667 | [004: Gamer Forever! 🕶️🎮](https://zine.trevorion.io/20250104-1/) | 54.00 | 3.38 |
-| 668 | [002: How it all began 📺🏎️](https://zine.trevorion.io/20250102-1/) | 51.00 | 3.38 |
+| 412 | [350: Advent Candles 🕯️✨](https://zine.trevorion.io/20251216-1/) | 72.25 | 4.50 |
+| 413 | [086: Sylphie 🧝🍃](https://zine.trevorion.io/20250327-1/) | 72.25 | 4.25 |
+| 414 | [411: Qagħqa tal-Appostli 🥯🌾](https://zine.trevorion.io/20260215-1/) | 72.25 | 4.00 |
+| 415 | [334: Yataghan ✨⚔️](https://zine.trevorion.io/20251130-1/) | 72.25 | 3.88 |
+| 416 | [383: Turf-Roofed House 🌿🏡](https://zine.trevorion.io/20260118-1/) | 72.25 | 3.88 |
+| 417 | [486: Bracteate Pendant 🪙✨](https://zine.trevorion.io/20260501-1/) | 72.25 | 3.88 |
+| 418 | [360: Christmas Presents 🎄🎁](https://zine.trevorion.io/20251226-1/) | 72.00 | 4.62 |
+| 419 | [364: Christmas Angels 🕯👼](https://zine.trevorion.io/20251230-1/) | 71.75 | 4.62 |
+| 420 | [356: Santa Claus 🎅🎁](https://zine.trevorion.io/20251222-1/) | 71.75 | 4.50 |
+| 421 | [161: Beatrice in Bloom 🌸🦋](https://zine.trevorion.io/20250610-1/) | 71.75 | 4.25 |
+| 422 | [294: Triton Shell 🌊🐚](https://zine.trevorion.io/20251021-1/) | 71.75 | 4.25 |
+| 423 | [503: Scaphander Helmet 🤿⚙️](https://zine.trevorion.io/20260518-1/) | 71.75 | 4.25 |
+| 424 | [535: Jade Guardian Statue 🟢🦁](https://zine.trevorion.io/20260619-1/) | 71.75 | 4.25 |
+| 425 | [590: Quokka 🐾☀️](https://zine.trevorion.io/20260813-1/) | 71.75 | 4.25 |
+| 426 | [618: Swallowtail Caterpillar 🐛🌿](https://zine.trevorion.io/20260910-1/) | 71.75 | 4.25 |
+| 427 | [637: Eurasian Hoopoe 🪶🌿](https://zine.trevorion.io/20260929-1/) | 71.75 | 4.25 |
+| 428 | [036: Revenge of the Nuggets 🍗🔥](https://zine.trevorion.io/20250205-1/) | 71.75 | 4.00 |
+| 429 | [185: Cogzimodo 🔔🤖](https://zine.trevorion.io/20250704-1/) | 71.75 | 4.00 |
+| 430 | [591: Science Lesson 👩‍🏫📚](https://zine.trevorion.io/20260814-1/) | 71.75 | 4.00 |
+| 431 | [126: Remember 📜⌨️](https://zine.trevorion.io/20250506-1/) | 71.75 | 3.38 |
+| 432 | [320: Cuprite Crystal ✨⛏️](https://zine.trevorion.io/20251116-1/) | 71.75 | 3.38 |
+| 433 | [009: Gundam 🤖🌇](https://zine.trevorion.io/20250109-1/) | 71.50 | 4.38 |
+| 434 | [079: Beralios 🦁⚙️](https://zine.trevorion.io/20250320-1/) | 71.50 | 4.25 |
+| 435 | [241: Paddling through 🌴🚣‍♀️](https://zine.trevorion.io/20250829-1/) | 71.25 | 4.50 |
+| 436 | [339: Arquebus 🔥💥](https://zine.trevorion.io/20251205-1/) | 71.25 | 4.38 |
+| 437 | [525: Princess 🌸👑](https://zine.trevorion.io/20260609-1/) | 71.25 | 4.25 |
+| 438 | [540: 沈晓枫，秋水枫芒戟的执掌者。🍁🏯](https://zine.trevorion.io/20260624-1/) | 71.25 | 4.25 |
+| 439 | [556: Beach Selfie 🏖️👙](https://zine.trevorion.io/20260710-1/) | 71.25 | 4.25 |
+| 440 | [195: Elowen, Wolf Guard 🐺✨](https://zine.trevorion.io/20250714-1/) | 71.00 | 4.25 |
+| 441 | [092: A Future AIPet 🐭⚙️](https://zine.trevorion.io/20250402-1/) | 71.00 | 4.00 |
+| 442 | [100: Optimus on Mars 🦾🤖](https://zine.trevorion.io/20250410-1/) | 71.00 | 4.00 |
+| 443 | [324: Scarecrow 🌾🪶](https://zine.trevorion.io/20251120-1/) | 71.00 | 4.00 |
+| 444 | [502: New Helicopter Assembly 🚁🛠️](https://zine.trevorion.io/20260517-1/) | 71.00 | 4.00 |
+| 445 | [135: Umbrella Maker’s Daughter 🎨🌸](https://zine.trevorion.io/20250515-1/) | 71.00 | 3.88 |
+| 446 | [329: Sand Castle 🏖️🏰](https://zine.trevorion.io/20251125-1/) | 71.00 | 3.88 |
+| 447 | [492: Weathered Bullaun 🪨🌿](https://zine.trevorion.io/20260507-1/) | 71.00 | 3.88 |
+| 448 | [510: Abraxas Amulet 🐓🐍](https://zine.trevorion.io/20260525-1/) | 71.00 | 3.88 |
+| 449 | [277: Terracotta Warrior 🏯⚔️](https://zine.trevorion.io/277-terracotta-warrior-%f0%9f%8f%af%e2%9a%94%ef%b8%8f/) | 71.00 | 3.88 |
+| 450 | [148: Left Behind 🧳🚉](https://zine.trevorion.io/20250528-1/) | 71.00 | 3.38 |
+| 451 | [219: No Cheap Chinese Panda 🐼🛠️](https://zine.trevorion.io/20250807-1/) | 71.00 | 3.38 |
+| 452 | [196: Nightblade Assassin 🗡️🌙](https://zine.trevorion.io/20250715-1/) | 70.75 | 4.25 |
+| 453 | [517: Female MMA Final 🥊🔥](https://zine.trevorion.io/20260601-1/) | 70.75 | 4.25 |
+| 454 | [614: Golden Boy Reboot ☎️💻](https://zine.trevorion.io/20260906-1/) | 70.75 | 4.25 |
+| 455 | [621: Rice Prep 🍚🥣](https://zine.trevorion.io/20260913-1/) | 70.75 | 4.25 |
+| 456 | [054: The Return 🔁🏠](https://zine.trevorion.io/20250223-1/) | 70.75 | 4.00 |
+| 457 | [258: Gingarou Hotel 🏨✨](https://zine.trevorion.io/20250915-1/) | 70.75 | 4.00 |
+| 458 | [384: Leather Satchel 📜👜](https://zine.trevorion.io/20260119-1/) | 70.75 | 4.00 |
+| 459 | [🚘Mercedes-Benz 600🖤](https://zine.trevorion.io/20260823-2/) | 70.75 | 4.00 |
+| 460 | [176: Moustache-Twirling Villain 😈➰](https://zine.trevorion.io/20250625-1/) | 70.75 | 3.38 |
+| 461 | [253: Elara Aetherflame 🔥🌌](https://zine.trevorion.io/20250910-1/) | 70.75 | 3.38 |
+| 462 | [281: Old Wine Barrel 🍇🍷](https://zine.trevorion.io/20251008-1/) | 70.75 | 3.38 |
+| 463 | [287: Hourglass ⏳✨](https://zine.trevorion.io/20251014-1/) | 70.75 | 3.38 |
+| 464 | [349: Snow Globe ❄️🔮](https://zine.trevorion.io/20251215-1/) | 70.75 | 3.38 |
+| 465 | [427: Small Gift 🎁🏺](https://zine.trevorion.io/20260303-1/) | 70.75 | 3.38 |
+| 466 | [434: Golden Epaulette 🎗🎖](https://zine.trevorion.io/20260310-1/) | 70.75 | 3.38 |
+| 467 | [445: Goodbye Ranger 🤠⭐](https://zine.trevorion.io/20260321-1/) | 70.75 | 3.38 |
+| 468 | [550: Touchdown 🏈😈](https://zine.trevorion.io/20260704-1/) | 70.75 | 3.38 |
+| 469 | [565: Final ⚽🏆](https://zine.trevorion.io/20260719-1/) | 70.75 | 3.38 |
+| 470 | [598: Supergirl 🦸‍♀️☀️](https://zine.trevorion.io/20260821-1/) | 70.75 | 3.38 |
+| 471 | [611: Remembering Peter 🎙️🤖](https://zine.trevorion.io/20260903-1/) | 70.75 | 3.38 |
+| 472 | [033: Demon Lord 👑🔥](https://zine.trevorion.io/20250202-1/) | 70.50 | 4.25 |
+| 473 | [083: Knight Choco 🗡️🍫](https://zine.trevorion.io/20250324-1/) | 70.50 | 4.25 |
+| 474 | [094: Street Hawk 🏍️⏲](https://zine.trevorion.io/20250404-1/) | 70.50 | 4.25 |
+| 475 | [108: Aoi Hikari 💙🏞️](https://zine.trevorion.io/20250418-1/) | 70.50 | 4.25 |
+| 476 | [117: Arabian Nights 💃✨](https://zine.trevorion.io/20250427-1/) | 70.50 | 4.25 |
+| 477 | [136: Oracle Goldie 🐠🔮](https://zine.trevorion.io/20250516-1/) | 70.50 | 4.25 |
+| 478 | [227: Magical Quill ✒️🪶](https://zine.trevorion.io/20250815-1/) | 70.50 | 4.25 |
+| 479 | [431: Princess Doux 🌸😈](https://zine.trevorion.io/20260307-1/) | 70.50 | 4.25 |
+| 480 | [529: Capybara 🌧️🌅](https://zine.trevorion.io/20260613-1/) | 70.50 | 4.25 |
+| 481 | [132: Time forgets ⏰🕸️](https://zine.trevorion.io/20250512-1/) | 70.50 | 4.12 |
+| 482 | [118: Date 💖🌃](https://zine.trevorion.io/20250428-1/) | 70.00 | 4.25 |
+| 483 | [130: Zazzoom 🚀🍭](https://zine.trevorion.io/20250510-1/) | 70.00 | 4.25 |
+| 484 | [138: Edge of Silence 🌊💡](https://zine.trevorion.io/20250518-1/) | 70.00 | 4.25 |
+| 485 | [244: 影魅 梨花 🖤🎭](https://zine.trevorion.io/20250901-1/) | 70.00 | 4.25 |
+| 486 | [259: Super Shiba 🐶🦸‍♂️](https://zine.trevorion.io/20250916-1/) | 70.00 | 4.25 |
+| 487 | [🤔 Riddle me this! ❓](https://zine.trevorion.io/20250410-3/) | 70.00 | 4.00 |
+| 488 | [131: The Thunder Within ⛈️🌃](https://zine.trevorion.io/20250511-1/) | 70.00 | 4.00 |
+| 489 | [286: Peanuts 🥜✨](https://zine.trevorion.io/20251013-1/) | 70.00 | 4.00 |
+| 490 | [295: Dune Buggy 🏖️🚙](https://zine.trevorion.io/20251022-1/) | 70.00 | 4.00 |
+| 491 | [022: Year of the Snake 🐍🧧](https://zine.trevorion.io/20250122-1/) | 70.00 | 3.38 |
+| 492 | [049: Lost Ring 💍🔍](https://zine.trevorion.io/20250218-1/) | 70.00 | 3.38 |
+| 493 | [055: The Commander 🫡🎖️](https://zine.trevorion.io/20250224-1/) | 70.00 | 3.38 |
+| 494 | [057: Free! 🎁🕊️](https://zine.trevorion.io/20250226-1/) | 70.00 | 3.38 |
+| 495 | [072: Iustitia ⚖️🏛️](https://zine.trevorion.io/20250313-1/) | 70.00 | 3.38 |
+| 496 | [076: Blanche 🦉🪽](https://zine.trevorion.io/20250317-1/) | 70.00 | 3.38 |
+| 497 | [084: Retro 📼👻](https://zine.trevorion.io/20250325-1/) | 70.00 | 3.38 |
+| 498 | [088: Gunner 🪖🔫](https://zine.trevorion.io/20250329-1/) | 70.00 | 3.38 |
+| 499 | [102: Elara Calden ✨🧙‍♀️](https://zine.trevorion.io/20250412-1/) | 70.00 | 3.38 |
+| 500 | [144: Kart Racing 🏁🍊](https://zine.trevorion.io/20250524-1/) | 70.00 | 3.38 |
+| 501 | [157: Imperial Meal 🐌🥬](https://zine.trevorion.io/20250606-1/) | 70.00 | 3.38 |
+| 502 | [170: Serene Cyborg 🤖💭](https://zine.trevorion.io/20250619-1/) | 70.00 | 3.38 |
+| 503 | [331: Manul 🐾❄️](https://zine.trevorion.io/20251127-1/) | 70.00 | 3.38 |
+| 504 | [343: Hwarang 🗡🏯](https://zine.trevorion.io/20251209-1/) | 70.00 | 3.38 |
+| 505 | [💻HTTP 600⚡](https://zine.trevorion.io/20260823-3/) | 70.00 | 3.38 |
+| 506 | [610: Monowheel ⚙️🛞](https://zine.trevorion.io/20260902-1/) | 70.00 | 3.38 |
+| 507 | [351: Snowman ☃️❄️](https://zine.trevorion.io/20251217-1/) | 69.75 | 4.25 |
+| 508 | [264: Sushi Platter 🍣🍶](https://zine.trevorion.io/20240921-1/) | 69.25 | 4.25 |
+| 509 | [028: Spring Festival 🌸🎉](https://zine.trevorion.io/20250128-1/) | 69.25 | 4.12 |
+| 510 | [019: Carthaginian 🐘🏺](https://zine.trevorion.io/20250119-1/) | 69.25 | 3.88 |
+| 511 | [046: Old Chest 🪵🔒](https://zine.trevorion.io/20250215-1/) | 69.25 | 3.88 |
+| 512 | [345: Sherlock Holmes 🕵️‍♂️🎷](https://zine.trevorion.io/20251211-9/) | 69.25 | 3.88 |
+| 513 | [389: Ancient Cauldron 🔥⚗](https://zine.trevorion.io/20260124-1/) | 69.25 | 3.88 |
+| 514 | [326: Tarsier 🐾🌌](https://zine.trevorion.io/20251122-1/) | 69.00 | 4.25 |
+| 515 | [080: Phantom Prometheus 🚗💨](https://zine.trevorion.io/20250321-1/) | 69.00 | 4.00 |
+| 516 | [110: Keroji 🐸👸](https://zine.trevorion.io/20250420-1/) | 69.00 | 3.38 |
+| 517 | [031: Pirate 🏴‍☠️⚓](https://zine.trevorion.io/20250131-1/) | 68.75 | 4.50 |
+| 518 | [063: Sakura 🌸💐](https://zine.trevorion.io/20250304-1/) | 68.75 | 4.25 |
+| 519 | [081: Under the sea … 🐠🪸](https://zine.trevorion.io/20250322-1/) | 68.75 | 4.25 |
+| 520 | [190: The Rookie 🚓✨](https://zine.trevorion.io/20250709-1/) | 68.75 | 4.25 |
+| 521 | [276: Pomegranate 🍎🌿](https://zine.trevorion.io/20251003-1/) | 68.75 | 4.25 |
+| 522 | [283: Pebble Beach 🪨🌊](https://zine.trevorion.io/20251010-1/) | 68.75 | 4.25 |
+| 523 | [313: Star of the Shore 𓇼🌊](https://zine.trevorion.io/20251109-1/) | 68.75 | 4.25 |
+| 524 | [391: Cactus 🌵🌞](https://zine.trevorion.io/20260126-1/) | 68.75 | 4.25 |
+| 525 | [394: Pollen Grains 🌼🔬](https://zine.trevorion.io/20260129-1/) | 68.75 | 4.25 |
+| 526 | [252: The Harpsichord 🎶🕯](https://zine.trevorion.io/20250909-1/) | 68.75 | 4.12 |
+| 527 | [070: Prometheus 🦾🤖](https://zine.trevorion.io/20250311-1/) | 68.75 | 4.00 |
+| 528 | [115: Out of Control 🤖🔴](https://zine.trevorion.io/20250425-1/) | 68.75 | 4.00 |
+| 529 | [152: Dungeon Princess 👑⛓️](https://zine.trevorion.io/20250601-1/) | 68.50 | 4.25 |
+| 530 | [122: Calico Nap ☀️🐾](https://zine.trevorion.io/20250502-1/) | 68.50 | 3.88 |
+| 531 | [008: Protection Paladin 🛡️⚔️](https://zine.trevorion.io/20250108-1/) | 68.25 | 4.25 |
+| 532 | [010: Mizuki 👩‍🚀🪐](https://zine.trevorion.io/20250110-1/) | 68.25 | 4.25 |
+| 533 | [018: Batman 🦇🌃](https://zine.trevorion.io/20250118-1/) | 68.25 | 4.25 |
+| 534 | [051: Monster 👹🩸](https://zine.trevorion.io/20250220-1/) | 68.25 | 4.25 |
+| 535 | [074: Mikari 🏹🎯](https://zine.trevorion.io/20250315-1/) | 68.25 | 4.25 |
+| 536 | [103: Oda Nobunaga 👹🗾](https://zine.trevorion.io/20250413-1/) | 68.25 | 4.25 |
+| 537 | [071: Golden Egg 🟨🥚](https://zine.trevorion.io/20250312-1/) | 68.00 | 4.00 |
+| 538 | [129: Tinkerer Workshop 🛠️🕰️](https://zine.trevorion.io/20250509-1/) | 68.00 | 4.00 |
+| 539 | [139: Susan Pepperpot 🥄✨](https://zine.trevorion.io/20250519-1/) | 68.00 | 3.38 |
+| 540 | [039: Tsukiko 🌙🌸](https://zine.trevorion.io/20250208-1/) | 67.75 | 4.25 |
+| 541 | [053: Bianca 🤍🌹](https://zine.trevorion.io/20250222-1/) | 67.75 | 4.25 |
+| 542 | [111: The Cosplayer 🗡️🕵️](https://zine.trevorion.io/20250421-1/) | 67.75 | 4.25 |
+| 543 | [187: Airi Komiya 🌸📷](https://zine.trevorion.io/20250706-1/) | 67.75 | 4.25 |
+| 544 | [192: Round Card Girl 🥊✨](https://zine.trevorion.io/20250711-1/) | 67.75 | 4.25 |
+| 545 | [280: Bakery Window 🥐🍂](https://zine.trevorion.io/20251007-1/) | 67.75 | 4.25 |
+| 546 | [060: The Siren 🫧🧜🏻‍♀️](https://zine.trevorion.io/20250301-1/) | 67.75 | 4.12 |
+| 547 | [218: Ballroom Elegance 🌹✨](https://zine.trevorion.io/20250806-1/) | 67.75 | 4.00 |
+| 548 | [379: Shiny Carabiner 🔗✨](https://zine.trevorion.io/20260114-1/) | 67.75 | 4.00 |
+| 549 | [062: Lorelei ☁️🌬️](https://zine.trevorion.io/20250303-1/) | 67.75 | 3.38 |
+| 550 | [066: Stranglethorn 🌲🦖](https://zine.trevorion.io/20250307-1/) | 67.75 | 3.38 |
+| 551 | [078: Train 🚂🛤️](https://zine.trevorion.io/20250319-1/) | 67.75 | 3.38 |
+| 552 | [098: Baaba 🐑⚫](https://zine.trevorion.io/20250408-1/) | 67.75 | 3.38 |
+| 553 | [099: Orion 🦾⚙️](https://zine.trevorion.io/20250409-1/) | 67.75 | 3.38 |
+| 554 | [105: Vision 🌃🏙️](https://zine.trevorion.io/20250415-1/) | 67.75 | 3.38 |
+| 555 | [106: Simone Lorène🤺🌷](https://zine.trevorion.io/20250416-1/) | 67.75 | 3.38 |
+| 556 | [109: Zahira ⏳✨](https://zine.trevorion.io/20250419-1/) | 67.75 | 3.38 |
+| 557 | [165: Empress Lira Nox 🌌👑](https://zine.trevorion.io/20250614-1/) | 67.75 | 3.38 |
+| 558 | [178: The Wheelchair 🧑‍🦽🫥](https://zine.trevorion.io/20250627-1/) | 67.75 | 3.38 |
+| 559 | [179: Grandpact Primarch Elien Vorth 🤝📜](https://zine.trevorion.io/20250628-1/) | 67.75 | 3.38 |
+| 560 | [217: Dead or alive, you’re coming with me! 🤖🔫](https://zine.trevorion.io/20250805-1/) | 67.75 | 3.38 |
+| 561 | [256: The Armor ⚔️🍺](https://zine.trevorion.io/20250913-1/) | 67.75 | 3.38 |
+| 562 | [327: Yakutian Laika️ ❄🐺](https://zine.trevorion.io/20251123-1/) | 67.75 | 3.38 |
+| 563 | [373: The Coin 🪙✨](https://zine.trevorion.io/20260108-1/) | 67.75 | 3.38 |
+| 564 | [400: Gregorian Calendar 📖⏳](https://zine.trevorion.io/20260204-1/) | 67.75 | 3.38 |
+| 565 | [464: Komondor 🐕🐑](https://zine.trevorion.io/20260409-1/) | 67.75 | 3.38 |
+| 566 | [473: Rope 🪢⚓](https://zine.trevorion.io/20260418-1/) | 67.75 | 3.38 |
+| 567 | [482: Hesperidium 🍊🍃](https://zine.trevorion.io/20260427-1/) | 67.75 | 3.38 |
+| 568 | [494: Mangelwurzel Field 🌱🥕](https://zine.trevorion.io/20260508-1-2/) | 67.75 | 3.38 |
+| 569 | [506: Commissioner Reagan 🛡️🏙️](https://zine.trevorion.io/20260521-1/) | 67.75 | 3.38 |
+| 570 | [546: Rakugo 🎭🪭](https://zine.trevorion.io/20260630-1/) | 67.75 | 3.38 |
+| 571 | [Happy New Year 👋🎆](https://zine.trevorion.io/20251231-2/) | 67.50 | 4.62 |
+| 572 | [048: The Compass 🧭🌍](https://zine.trevorion.io/20250217-1/) | 67.25 | 4.50 |
+| 573 | [362: Candy Canes ✨🍭](https://zine.trevorion.io/20251228-1/) | 67.25 | 4.50 |
+| 574 | [399: Lullaby 🎶🌌](https://zine.trevorion.io/20260203-1/) | 67.25 | 4.12 |
+| 575 | [068: The Strafe 🚁💥](https://zine.trevorion.io/20250309-1/) | 67.25 | 4.00 |
+| 576 | [174: Midnight Curriculum 📚✨](https://zine.trevorion.io/20250623-1/) | 67.25 | 3.88 |
+| 577 | [202: Faith over Malta 🛩️🇲🇹](https://zine.trevorion.io/20250721-1/) | 67.00 | 3.38 |
+| 578 | [023: Hashira 🔥🗡️](https://zine.trevorion.io/20250123-1/) | 66.75 | 4.25 |
+| 579 | [050: Luna 🌙✨](https://zine.trevorion.io/20250219-1/) | 66.75 | 4.25 |
+| 580 | [101: Goku 🐉🔮](https://zine.trevorion.io/20250411-1/) | 66.75 | 4.25 |
+| 581 | [045: Maltese Puppy 🐶🇲🇹](https://zine.trevorion.io/20250214-1/) | 66.75 | 3.88 |
+| 582 | [040: Aqua 💧🌊](https://zine.trevorion.io/20250209-1/) | 66.25 | 4.25 |
+| 583 | [189: Marin Kitagawa 💖🎀](https://zine.trevorion.io/20250708-1/) | 66.25 | 4.25 |
+| 584 | [211: Tear Down the Pass 🚗🌅](https://zine.trevorion.io/20250730-1/) | 66.25 | 4.25 |
+| 585 | [090: Time to make a move! ♤🂡](https://zine.trevorion.io/20250331-1/) | 66.25 | 4.00 |
+| 586 | [282: Full Throttle 🏍️💨](https://zine.trevorion.io/20251009-1/) | 66.25 | 4.00 |
+| 587 | [317: Samovar 🫖☕](https://zine.trevorion.io/20251113-1/) | 66.25 | 4.00 |
+| 588 | [075: Princess Diana of Themyscira 🦸🏻‍♀️👑](https://zine.trevorion.io/20250316-1/) | 66.25 | 3.38 |
+| 589 | [097: Rachel 🤷‍♀️](https://zine.trevorion.io/20250407-1/) | 66.25 | 3.38 |
+| 590 | [104: Bjorn the Bear ⚔️💪](https://zine.trevorion.io/20250414-1/) | 66.25 | 3.38 |
+| 591 | [121: Hinami Asuka 🌳📖](https://zine.trevorion.io/20250501-1/) | 66.25 | 3.38 |
+| 592 | [158: Last Chance ⚽🔥](https://zine.trevorion.io/20250607-1/) | 66.25 | 3.38 |
+| 593 | [193: Kizuna AI 🌟🎀](https://zine.trevorion.io/20250712-1/) | 66.25 | 3.38 |
+| 594 | [197: Ferris Wheel 🎡💕](https://zine.trevorion.io/20250716-1/) | 66.25 | 3.38 |
+| 595 | [338: Lacemaker 🪡🧵](https://zine.trevorion.io/20251204-1/) | 66.25 | 3.38 |
+| 596 | [342: Crash Site ️🔥🪂](https://zine.trevorion.io/20251208-1/) | 66.25 | 3.38 |
+| 597 | [387: Weathered Bollard ⚓🌊](https://zine.trevorion.io/20260122-1/) | 66.25 | 3.38 |
+| 598 | [044: Haruka 🌅🎐](https://zine.trevorion.io/20250213-1/) | 65.50 | 4.25 |
+| 599 | [064: Runestone 🪨ᛒ](https://zine.trevorion.io/20250305-1/) | 65.50 | 3.88 |
+| 600 | [032: Grimoire 📚✨](https://zine.trevorion.io/20250201-1/) | 65.25 | 3.38 |
+| 601 | [348: Nutcracker 💂🎄](https://zine.trevorion.io/20251214-1/) | 65.00 | 4.50 |
+| 602 | [020: Hawk 🦅🌄](https://zine.trevorion.io/20250120-1/) | 65.00 | 4.25 |
+| 603 | [309: The Letter ✉📮](https://zine.trevorion.io/20251105-1/) | 65.00 | 4.25 |
+| 604 | [312: Squirrel’s Treasure 🌰🐿️](https://zine.trevorion.io/20251108-1/) | 65.00 | 4.25 |
+| 605 | [143: The Gun 🔫🎞️](https://zine.trevorion.io/20250523-1/) | 65.00 | 4.00 |
+| 606 | [082: Balloon 🪂🧺](https://zine.trevorion.io/20250323-1/) | 64.50 | 4.50 |
+| 607 | [052: Chiyo 🌸🎎](https://zine.trevorion.io/20250221-1/) | 64.50 | 4.25 |
+| 608 | [124: Ellarya, the Meadow Witch 🌄🧙‍♀️](https://zine.trevorion.io/20250504-1/) | 64.50 | 4.25 |
+| 609 | [206: Misaki Mifune 🏎️🏁](https://zine.trevorion.io/20250725-1/) | 64.50 | 4.25 |
+| 610 | [208: The Mugshot 🚨🖤](https://zine.trevorion.io/20250727-1/) | 64.50 | 4.25 |
+| 611 | [566: Poolside 🍹📘](https://zine.trevorion.io/20260720-1/) | 64.50 | 4.25 |
+| 612 | [298: Wristwatch 🕰️☕](https://zine.trevorion.io/20251025-1/) | 64.50 | 4.00 |
+| 613 | [091: The Tryst ❤️‍🔥🌃](https://zine.trevorion.io/20250401-1/) | 64.50 | 3.88 |
+| 614 | [024: Sword ⚔️🗡️](https://zine.trevorion.io/20250124-1/) | 64.50 | 3.38 |
+| 615 | [059: Old Boots 👢🪵](https://zine.trevorion.io/20250228-1/) | 64.50 | 3.38 |
+| 616 | [089: Badminton 🏸👟](https://zine.trevorion.io/20250330-1/) | 64.50 | 3.38 |
+| 617 | [168: Mobile Bunker 🛡️🚛](https://zine.trevorion.io/20250617-1/) | 64.50 | 3.38 |
+| 618 | [346: Campfire 🔥🏕️](https://zine.trevorion.io/20251212-1/) | 64.50 | 3.38 |
+| 619 | [374: Rush Hour 🚇✨](https://zine.trevorion.io/20260109-1/) | 64.50 | 3.38 |
+| 620 | [042: Samurai 🗡️🏯](https://zine.trevorion.io/20250211-1/) | 64.00 | 4.25 |
+| 621 | [069: The Driver 🏎️💨](https://zine.trevorion.io/20250310-1/) | 64.00 | 4.25 |
+| 622 | [159: Stagecoach 🐎🧳](https://zine.trevorion.io/20250608-1/) | 64.00 | 4.12 |
+| 623 | [316: Tarxien Doughnuts 🍩👩🏻‍🍳](https://zine.trevorion.io/20251112-1/) | 64.00 | 3.88 |
+| 624 | [408: Burger Meal 🍔🥤](https://zine.trevorion.io/20260212-1/) | 63.50 | 4.00 |
+| 625 | [043: Processor War 🖥️⚔️](https://zine.trevorion.io/20250212-1/) | 63.50 | 3.38 |
+| 626 | [123: Paper Boat 📰⛵️](https://zine.trevorion.io/20250503-1/) | 63.50 | 3.38 |
+| 627 | [166: Yuke Feldio 🧙🍀](https://zine.trevorion.io/20250615-1/) | 63.50 | 3.38 |
+| 628 | [184: Midori R. Kurokawa ☕💎](https://zine.trevorion.io/20250703-1/) | 63.50 | 3.38 |
+| 629 | [380: Bariatric Bed 🏥🪟](https://zine.trevorion.io/20260115-1/) | 62.75 | 4.00 |
+| 630 | [454: Hospital 🌙🏥](https://zine.trevorion.io/20260330-1/) | 62.75 | 4.00 |
+| 631 | [335: Western Whip Snake 🌿🐍](https://zine.trevorion.io/20251201-1/) | 62.50 | 3.38 |
+| 632 | [073: And here we go… 🏎️🏁](https://zine.trevorion.io/20250314-1/) | 62.25 | 4.25 |
+| 633 | [093: Kuroe Yamada 🖤🍙](https://zine.trevorion.io/20250403-1/) | 62.00 | 4.25 |
+| 634 | [027: Labrador 🐕💛](https://zine.trevorion.io/20250127-1/) | 61.75 | 3.38 |
+| 635 | [💻 HTTP 400: “Bad Request” status code ⚠️](https://zine.trevorion.io/20260204-2/) | 61.75 | 3.38 |
+| 636 | [034: Future Grok 🤖🚀](https://zine.trevorion.io/20250203-1/) | 60.50 | 4.00 |
+| 637 | [107: The Truck 🚛🌆](https://zine.trevorion.io/20250417-1/) | 60.50 | 3.38 |
+| 638 | [154: Crimson Tide 🗡️🌅](https://zine.trevorion.io/20250603-1/) | 60.50 | 3.38 |
+| 639 | [180: The Dice 🎲🎯](https://zine.trevorion.io/20250629-1/) | 60.50 | 3.38 |
+| 640 | [038: Liquor 🥃🍷](https://zine.trevorion.io/20250207-1/) | 59.75 | 3.38 |
+| 641 | [007: Knight 🛡️🧥](https://zine.trevorion.io/20250107-1/) | 59.25 | 4.25 |
+| 642 | [065: Hot Dog 🌭🥤](https://zine.trevorion.io/20250306-1/) | 59.25 | 4.25 |
+| 643 | [005: Latest Insanity 💻💸](https://zine.trevorion.io/20250105-1/) | 59.00 | 3.38 |
+| 644 | [087: The Boss 😎👨🏻‍💼](https://zine.trevorion.io/20250328-1/) | 59.00 | 3.38 |
+| 645 | [011: Doomsday 🤖💀](https://zine.trevorion.io/20250111-1/) | 58.75 | 4.00 |
+| 646 | [114: Happy Birthday 🎉🎂](https://zine.trevorion.io/20250424-1/) | 58.00 | 4.00 |
+| 647 | [120: Wind Chimes 🎐🇲🇹](https://zine.trevorion.io/20250430-1/) | 58.00 | 3.38 |
+| 648 | [021: Noah 🌧️🚢](https://zine.trevorion.io/20250121-1/) | 57.75 | 4.25 |
+| 649 | [000: USS Grok 🛸🌌](https://zine.trevorion.io/20250101-0/) | 57.75 | 4.00 |
+| 650 | [017: Those ASML shares … 📈🏭](https://zine.trevorion.io/20250117-1/) | 57.75 | 3.38 |
+| 651 | [035: Manga 📖🖊️](https://zine.trevorion.io/20250204-1/) | 57.25 | 4.25 |
+| 652 | [116: Pastizzi 👩‍🍳🇲🇹](https://zine.trevorion.io/20250426-1/) | 57.00 | 4.38 |
+| 653 | [001: Back in the day 🎣🌊](https://zine.trevorion.io/20250101-1/) | 56.75 | 4.25 |
+| 654 | [056: Tablet 📱💻](https://zine.trevorion.io/20250225-1/) | 56.75 | 4.25 |
+| 655 | [029: Spaghetti 🍝🍅](https://zine.trevorion.io/20250129-1/) | 56.75 | 4.00 |
+| 656 | [047: Pizza 🍕🔥](https://zine.trevorion.io/20250216-1/) | 56.75 | 4.00 |
+| 657 | [025: Golf ⛳🏌️](https://zine.trevorion.io/20250125-1/) | 56.75 | 3.38 |
+| 658 | [113: Death Note 📖💀](https://zine.trevorion.io/20250423-1/) | 56.25 | 3.38 |
+| 659 | [003: Missing the glory days! ⚽🏆](https://zine.trevorion.io/20250103-1/) | 56.00 | 3.38 |
+| 660 | [006: Foot Soldier ⚔️🔥](https://zine.trevorion.io/20250106-1/) | 56.00 | 3.38 |
+| 661 | [058: Old Petrol Station ⛽🏚️](https://zine.trevorion.io/20250227-1/) | 55.00 | 4.12 |
+| 662 | [004: Gamer Forever! 🕶️🎮](https://zine.trevorion.io/20250104-1/) | 54.00 | 3.38 |
+| 663 | [002: How it all began 📺🏎️](https://zine.trevorion.io/20250102-1/) | 51.00 | 3.38 |
 
 [Scoring methodology and limitations](/top20/methodology/) · [Full criterion-by-criterion scores (XML)](/top20/scores.xml).
