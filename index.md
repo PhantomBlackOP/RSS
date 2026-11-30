@@ -22,12 +22,12 @@ show_title: false
 <section aria-labelledby="recent-title">
  <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All Dailies →</a></div>
  <div class="recent-art">
+<a href="https://zine.trevorion.io/20261129-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/698-Shopping-Spree-🛍️👭-960x640.png" alt="" loading="lazy" decoding="async"><span>698: Shopping Spree 🛍️👭</span></a>
 <a href="https://zine.trevorion.io/20261128-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/697-Cocktail-Hour-🍸🖤-960x640.png" alt="" loading="lazy" decoding="async"><span>697: Cocktail Hour 🍸🖤</span></a>
 <a href="https://zine.trevorion.io/20261127-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/696-Crimson-Crossing-☔🚦-960x640.png" alt="" loading="lazy" decoding="async"><span>696: Crimson Crossing ☔🚦</span></a>
 <a href="https://zine.trevorion.io/20261126-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/695-Clapperboard-🎬🎥-960x640.png" alt="" loading="lazy" decoding="async"><span>695: Clapperboard 🎬🎥</span></a>
 <a href="https://zine.trevorion.io/20261125-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/694-Cryogenic-Stasis-❄️🧬-960x640.png" alt="" loading="lazy" decoding="async"><span>694: Cryogenic Stasis ❄️🧬</span></a>
 <a href="https://zine.trevorion.io/20261124-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/693-Baihe-Tuanshan-百合團扇-🪭🌸-960x640.png" alt="" loading="lazy" decoding="async"><span>693: Bǎihé Tuánshàn (百合團扇) 🪭🌸</span></a>
-<a href="https://zine.trevorion.io/20261123-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/692-Garden-Stroll-🌸🌿-960x640.png" alt="" loading="lazy" decoding="async"><span>692: Garden Stroll 🌸🌿</span></a>
 </div>
 </section>
 <nav class="feed-strip" aria-label="RSS subscriptions">

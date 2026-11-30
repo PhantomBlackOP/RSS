@@ -24,7 +24,7 @@ show_title: false
 <a href="https://zine.trevorion.io/20250111-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2025/01/11-Doomsday-🤖💀-225x150.png" alt="011: Doomsday 🤖💀" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20250112-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/02/012-225x150.png" alt="012: Dragon 👁‍🗨🐉" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20250113-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/02/013-225x150.png" alt="013: Tomorrow 🌆🌳" loading="lazy" style="width:50px;height:auto;"></a>
-<a href="https://zine.trevorion.io/20250114-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/02/014-225x150.png" alt="014: Carrier 🚢🌅" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20250114-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2025/01/014-Carrier-🚢🌅-225x150.png" alt="014: Carrier 🚢🌅" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20250115-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/02/015-225x150.png" alt="015: Doctor🧑‍⚕️🩺" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20250116-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/02/016-225x150.png" alt="016: Tiger 🐅🌲" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20250117-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/02/017-225x150.png" alt="017: Those ASML shares … 📈🏭" loading="lazy" style="width:50px;height:auto;"></a>
@@ -398,7 +398,7 @@ show_title: false
 <li>011: Doomsday 🤖💀: <a href="https://zine.trevorion.io/20250111-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2025/01/11-Doomsday-🤖💀.png">Full artwork</a></li>
 <li>012: Dragon 👁‍🗨🐉: <a href="https://zine.trevorion.io/20250112-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/02/012.png">Full artwork</a></li>
 <li>013: Tomorrow 🌆🌳: <a href="https://zine.trevorion.io/20250113-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/02/013.png">Full artwork</a></li>
-<li>014: Carrier 🚢🌅: <a href="https://zine.trevorion.io/20250114-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/02/014.png">Full artwork</a></li>
+<li>014: Carrier 🚢🌅: <a href="https://zine.trevorion.io/20250114-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2025/01/014-Carrier-🚢🌅.png">Full artwork</a></li>
 <li>015: Doctor🧑‍⚕️🩺: <a href="https://zine.trevorion.io/20250115-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/02/015.png">Full artwork</a></li>
 <li>016: Tiger 🐅🌲: <a href="https://zine.trevorion.io/20250116-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/02/016.png">Full artwork</a></li>
 <li>017: Those ASML shares … 📈🏭: <a href="https://zine.trevorion.io/20250117-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/02/017.png">Full artwork</a></li>

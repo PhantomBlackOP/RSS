@@ -343,3 +343,4 @@
 <a href="https://zine.trevorion.io/20261126-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/695-Clapperboard-🎬🎥-225x150.png" alt="695: Clapperboard 🎬🎥" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261127-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/696-Crimson-Crossing-☔🚦-225x150.png" alt="696: Crimson Crossing ☔🚦" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261128-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/697-Cocktail-Hour-🍸🖤-225x150.png" alt="697: Cocktail Hour 🍸🖤" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261129-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/11/698-Shopping-Spree-🛍️👭-225x150.png" alt="698: Shopping Spree 🛍️👭" loading="lazy" style="width:50px;height:auto;"></a>

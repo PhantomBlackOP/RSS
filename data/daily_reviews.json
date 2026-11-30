@@ -2,7 +2,7 @@
   "schema_version": 3,
   "rubric_version": "2026-10-12-v2",
   "assessment_status": "Provisional AI-assisted whole-archive visual review.",
-  "published_daily_count": 716,
+  "published_daily_count": 717,
   "reviewed_daily_count": 663,
   "review_limitations": "Four visual criteria judged at published small-preview scale. Execution, editorial value, Zine identity and presentation clarity are reproducible estimates, not independent high-resolution reviews. Theme appeal is a subject-interest estimate, never actual engagement.",
   "weights": {
@@ -33,8 +33,8 @@
       "scores": {
         "originality": 10.0,
         "style": 10.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 10.0,
         "editorial_value": 9.0,
         "zine_identity": 10.0,
@@ -78,8 +78,8 @@
       "scores": {
         "originality": 9.0,
         "style": 10.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 10.0,
         "editorial_value": 9.0,
         "zine_identity": 10.0,
@@ -122,8 +122,8 @@
       "scores": {
         "originality": 8.0,
         "style": 10.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 10.0,
         "editorial_value": 10.0,
         "zine_identity": 9.0,
@@ -166,8 +166,8 @@
       "scores": {
         "originality": 8.0,
         "style": 10.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 10.0,
         "editorial_value": 10.0,
         "zine_identity": 9.0,
@@ -211,8 +211,8 @@
       "scores": {
         "originality": 8.0,
         "style": 10.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 10.0,
         "editorial_value": 9.5,
         "zine_identity": 9.5,
@@ -255,8 +255,8 @@
       "scores": {
         "originality": 9.0,
         "style": 10.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 10.0,
         "editorial_value": 8.0,
         "zine_identity": 9.5,
@@ -299,8 +299,8 @@
       "scores": {
         "originality": 9.0,
         "style": 10.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 10.0,
         "editorial_value": 8.0,
         "zine_identity": 9.5,
@@ -342,8 +342,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 9.5,
         "editorial_value": 9.5,
         "zine_identity": 9.0,
@@ -386,8 +386,8 @@
       "scores": {
         "originality": 8.0,
         "style": 10.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 10.0,
         "editorial_value": 8.0,
         "zine_identity": 9.0,
@@ -429,8 +429,8 @@
       "scores": {
         "originality": 8.0,
         "style": 10.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 10.0,
         "editorial_value": 8.0,
         "zine_identity": 9.0,
@@ -472,8 +472,8 @@
       "scores": {
         "originality": 9.0,
         "style": 10.0,
-        "story": 7.0,
         "visual_impact": 10.0,
+        "story": 7.0,
         "execution": 10.0,
         "editorial_value": 9.5,
         "zine_identity": 9.0,
@@ -518,8 +518,8 @@
       "scores": {
         "originality": 9.0,
         "style": 10.0,
-        "story": 8.0,
         "visual_impact": 10.0,
+        "story": 8.0,
         "execution": 10.0,
         "editorial_value": 8.0,
         "zine_identity": 9.0,
@@ -561,8 +561,8 @@
       "scores": {
         "originality": 9.0,
         "style": 10.0,
-        "story": 8.0,
         "visual_impact": 10.0,
+        "story": 8.0,
         "execution": 10.0,
         "editorial_value": 7.5,
         "zine_identity": 9.0,
@@ -603,8 +603,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 10.0,
         "visual_impact": 9.0,
+        "story": 10.0,
         "execution": 9.0,
         "editorial_value": 9.5,
         "zine_identity": 9.0,
@@ -646,8 +646,8 @@
       "scores": {
         "originality": 9.0,
         "style": 10.0,
-        "story": 7.0,
         "visual_impact": 10.0,
+        "story": 7.0,
         "execution": 10.0,
         "editorial_value": 8.5,
         "zine_identity": 9.0,
@@ -690,8 +690,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 10.0,
         "visual_impact": 9.0,
+        "story": 10.0,
         "execution": 9.0,
         "editorial_value": 8.5,
         "zine_identity": 9.0,
@@ -733,8 +733,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 10.0,
+        "story": 9.0,
         "execution": 9.5,
         "editorial_value": 8.5,
         "zine_identity": 8.5,
@@ -776,8 +776,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 9.5,
         "zine_identity": 9.0,
@@ -820,8 +820,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 9.5,
         "zine_identity": 9.0,
@@ -864,8 +864,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 10.0,
         "visual_impact": 9.0,
+        "story": 10.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 9.0,
@@ -903,8 +903,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 9.0,
         "zine_identity": 9.0,
@@ -945,8 +945,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 10.0,
         "zine_identity": 9.0,
@@ -990,8 +990,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 10.0,
         "zine_identity": 9.0,
@@ -1035,8 +1035,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 10.0,
         "visual_impact": 9.0,
+        "story": 10.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 9.0,
@@ -1076,8 +1076,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 9.0,
         "zine_identity": 9.0,
@@ -1118,8 +1118,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 9.0,
@@ -1159,8 +1159,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 9.0,
@@ -1201,8 +1201,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -1243,8 +1243,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 8.5,
         "zine_identity": 8.5,
@@ -1285,8 +1285,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 9.0,
@@ -1329,8 +1329,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 9.0,
@@ -1370,8 +1370,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 9.0,
@@ -1409,8 +1409,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 9.0,
@@ -1449,8 +1449,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 10.0,
         "zine_identity": 8.5,
@@ -1494,8 +1494,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -1539,8 +1539,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -1585,8 +1585,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -1629,8 +1629,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 8.5,
@@ -1671,8 +1671,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 8.5,
@@ -1711,8 +1711,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.5,
         "zine_identity": 8.5,
@@ -1755,8 +1755,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.5,
         "zine_identity": 8.5,
@@ -1800,8 +1800,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 8.5,
         "zine_identity": 8.5,
@@ -1843,8 +1843,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 9.0,
         "visual_impact": 9.0,
+        "story": 9.0,
         "execution": 9.0,
         "editorial_value": 8.5,
         "zine_identity": 8.5,
@@ -1886,8 +1886,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -1930,8 +1930,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -1974,8 +1974,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -2018,8 +2018,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2062,8 +2062,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2107,8 +2107,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2151,8 +2151,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2193,8 +2193,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 7.0,
         "visual_impact": 9.0,
+        "story": 7.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2237,8 +2237,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.5,
@@ -2281,8 +2281,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.5,
@@ -2323,8 +2323,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 10.0,
         "zine_identity": 8.0,
@@ -2369,8 +2369,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -2415,8 +2415,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.5,
         "zine_identity": 8.5,
@@ -2462,8 +2462,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.5,
         "zine_identity": 8.5,
@@ -2506,8 +2506,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2548,8 +2548,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 7.0,
         "zine_identity": 8.5,
@@ -2590,8 +2590,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2633,8 +2633,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2677,8 +2677,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2720,8 +2720,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -2761,8 +2761,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 7.0,
         "zine_identity": 8.5,
@@ -2801,8 +2801,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.5,
         "zine_identity": 8.0,
@@ -2847,8 +2847,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.5,
         "zine_identity": 8.0,
@@ -2892,8 +2892,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -2937,8 +2937,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -2979,8 +2979,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.5,
         "zine_identity": 8.5,
@@ -3017,8 +3017,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.5,
         "zine_identity": 8.5,
@@ -3057,8 +3057,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.5,
         "zine_identity": 8.5,
@@ -3098,8 +3098,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.5,
         "zine_identity": 8.5,
@@ -3140,8 +3140,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.5,
         "zine_identity": 8.5,
@@ -3182,8 +3182,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -3227,8 +3227,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -3270,8 +3270,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -3314,8 +3314,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -3357,8 +3357,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -3401,8 +3401,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -3445,8 +3445,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -3489,8 +3489,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -3535,8 +3535,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -3580,8 +3580,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 7.0,
         "visual_impact": 9.0,
+        "story": 7.0,
         "execution": 9.0,
         "editorial_value": 9.5,
         "zine_identity": 8.0,
@@ -3626,8 +3626,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.5,
@@ -3672,8 +3672,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.5,
@@ -3716,8 +3716,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 7.0,
         "visual_impact": 9.0,
+        "story": 7.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -3759,8 +3759,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 8.0,
@@ -3802,8 +3802,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -3847,8 +3847,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -3892,8 +3892,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -3935,8 +3935,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -3977,8 +3977,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4019,8 +4019,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4062,8 +4062,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4104,8 +4104,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4146,8 +4146,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4189,8 +4189,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4233,8 +4233,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4276,8 +4276,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4318,8 +4318,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4361,8 +4361,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4404,8 +4404,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4449,8 +4449,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4493,8 +4493,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4537,8 +4537,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -4581,8 +4581,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -4625,8 +4625,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -4667,8 +4667,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -4710,8 +4710,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -4752,8 +4752,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -4794,8 +4794,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -4836,8 +4836,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -4879,8 +4879,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -4922,8 +4922,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -4965,8 +4965,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5008,8 +5008,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5051,8 +5051,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5096,8 +5096,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5140,8 +5140,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5185,8 +5185,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5230,8 +5230,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5272,8 +5272,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5317,8 +5317,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5361,8 +5361,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5403,8 +5403,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5446,8 +5446,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5490,8 +5490,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5532,8 +5532,8 @@
       "scores": {
         "originality": 9.0,
         "style": 9.0,
-        "story": 5.0,
         "visual_impact": 9.0,
+        "story": 5.0,
         "execution": 9.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -5576,8 +5576,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 7.0,
         "visual_impact": 9.0,
+        "story": 7.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5620,8 +5620,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 7.0,
         "visual_impact": 9.0,
+        "story": 7.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -5662,8 +5662,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 9.0,
@@ -5706,8 +5706,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -5751,8 +5751,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -5794,8 +5794,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -5838,8 +5838,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -5881,8 +5881,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -5924,8 +5924,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -5967,8 +5967,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6009,8 +6009,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6053,8 +6053,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6096,8 +6096,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6141,8 +6141,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6185,8 +6185,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6226,8 +6226,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6266,8 +6266,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6305,8 +6305,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6345,8 +6345,8 @@
       "scores": {
         "originality": 9.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 9.0,
+        "story": 7.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6385,8 +6385,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6425,8 +6425,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6467,8 +6467,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6509,8 +6509,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6549,8 +6549,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6589,8 +6589,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6629,8 +6629,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6670,8 +6670,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6711,8 +6711,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6752,8 +6752,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6793,8 +6793,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6836,8 +6836,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6879,8 +6879,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6920,8 +6920,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -6961,8 +6961,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -7002,8 +7002,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -7043,8 +7043,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -7085,8 +7085,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -7126,8 +7126,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -7167,8 +7167,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 9.0,
         "zine_identity": 8.5,
@@ -7211,8 +7211,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 9.0,
+        "story": 7.0,
         "execution": 8.5,
         "editorial_value": 7.5,
         "zine_identity": 8.0,
@@ -7254,8 +7254,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -7296,8 +7296,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -7340,8 +7340,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 5.0,
         "visual_impact": 9.0,
+        "story": 5.0,
         "execution": 9.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -7382,8 +7382,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -7427,8 +7427,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -7469,8 +7469,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -7512,8 +7512,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -7555,8 +7555,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 9.0,
+        "story": 7.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -7596,8 +7596,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 9.0,
+        "story": 7.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -7637,8 +7637,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 8.5,
@@ -7681,8 +7681,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 9.0,
+        "story": 8.0,
         "execution": 8.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -7722,8 +7722,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 9.5,
         "zine_identity": 8.0,
@@ -7767,8 +7767,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 6.0,
         "visual_impact": 9.0,
+        "story": 6.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -7811,8 +7811,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 9.5,
         "zine_identity": 8.0,
@@ -7857,8 +7857,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -7902,8 +7902,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -7945,8 +7945,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 6.0,
         "visual_impact": 9.0,
+        "story": 6.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -7988,8 +7988,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -8031,8 +8031,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -8076,8 +8076,8 @@
       "scores": {
         "originality": 8.0,
         "style": 9.0,
-        "story": 5.0,
         "visual_impact": 9.0,
+        "story": 5.0,
         "execution": 9.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -8118,8 +8118,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 9.5,
         "zine_identity": 7.5,
@@ -8164,8 +8164,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 8.0,
@@ -8207,8 +8207,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -8249,8 +8249,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 9.0,
         "zine_identity": 7.5,
@@ -8294,8 +8294,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 9.0,
         "zine_identity": 7.5,
@@ -8336,8 +8336,8 @@
       "scores": {
         "originality": 9.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -8379,8 +8379,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -8423,8 +8423,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -8468,8 +8468,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -8511,8 +8511,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -8552,8 +8552,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -8594,8 +8594,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -8634,8 +8634,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -8675,8 +8675,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -8718,8 +8718,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -8759,8 +8759,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -8801,8 +8801,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -8843,8 +8843,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 7.5,
@@ -8887,8 +8887,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 9.5,
         "zine_identity": 7.5,
@@ -8932,8 +8932,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 7.5,
@@ -8976,8 +8976,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 7.5,
@@ -9018,8 +9018,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -9059,8 +9059,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 8.0,
@@ -9103,8 +9103,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 8.0,
@@ -9147,8 +9147,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 8.0,
@@ -9190,8 +9190,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 8.0,
@@ -9234,8 +9234,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 8.0,
@@ -9276,8 +9276,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 8.0,
@@ -9319,8 +9319,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 9.0,
         "zine_identity": 8.0,
@@ -9362,8 +9362,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.5,
@@ -9406,8 +9406,8 @@
       "scores": {
         "originality": 6.0,
         "style": 9.0,
-        "story": 6.0,
         "visual_impact": 9.0,
+        "story": 6.0,
         "execution": 9.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -9447,8 +9447,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.5,
@@ -9488,8 +9488,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9529,8 +9529,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9572,8 +9572,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9616,8 +9616,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -9659,8 +9659,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -9704,8 +9704,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9745,8 +9745,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9785,8 +9785,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9823,8 +9823,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9863,8 +9863,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9905,8 +9905,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9947,8 +9947,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -9989,8 +9989,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -10029,8 +10029,8 @@
       "scores": {
         "originality": 8.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 8.0,
@@ -10068,8 +10068,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10111,8 +10111,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10154,8 +10154,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10196,8 +10196,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10239,8 +10239,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 9.5,
         "zine_identity": 7.5,
@@ -10284,8 +10284,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10327,8 +10327,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 7.5,
@@ -10371,8 +10371,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 7.5,
@@ -10415,8 +10415,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10461,8 +10461,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.5,
         "zine_identity": 7.5,
@@ -10504,8 +10504,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10548,8 +10548,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10592,8 +10592,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10632,8 +10632,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10674,8 +10674,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10716,8 +10716,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10759,8 +10759,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10802,8 +10802,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10844,8 +10844,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10888,8 +10888,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10932,8 +10932,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -10977,8 +10977,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 7.0,
@@ -11021,8 +11021,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 7.0,
@@ -11066,8 +11066,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 7.0,
@@ -11111,8 +11111,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 8.0,
@@ -11153,8 +11153,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11195,8 +11195,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11237,8 +11237,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -11279,8 +11279,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -11322,8 +11322,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11364,8 +11364,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11407,8 +11407,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.5,
@@ -11451,8 +11451,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11494,8 +11494,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11539,8 +11539,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11583,8 +11583,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11627,8 +11627,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11670,8 +11670,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11714,8 +11714,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11758,8 +11758,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -11799,8 +11799,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -11840,8 +11840,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -11880,8 +11880,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -11920,8 +11920,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -11961,8 +11961,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12002,8 +12002,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -12047,8 +12047,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 4.0,
         "visual_impact": 9.0,
+        "story": 4.0,
         "execution": 9.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -12090,8 +12090,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 8.0,
@@ -12134,8 +12134,8 @@
       "scores": {
         "originality": 7.0,
         "style": 9.0,
-        "story": 4.0,
         "visual_impact": 9.0,
+        "story": 4.0,
         "execution": 9.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -12177,8 +12177,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -12219,8 +12219,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -12263,8 +12263,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12307,8 +12307,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12352,8 +12352,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -12393,8 +12393,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -12434,8 +12434,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -12476,8 +12476,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -12520,8 +12520,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12564,8 +12564,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12607,8 +12607,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12649,8 +12649,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -12693,8 +12693,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.5,
@@ -12735,8 +12735,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12774,8 +12774,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12815,8 +12815,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12856,8 +12856,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12897,8 +12897,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12937,8 +12937,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -12978,8 +12978,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13020,8 +13020,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13062,8 +13062,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13103,8 +13103,8 @@
       "scores": {
         "originality": 7.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13145,8 +13145,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 9.5,
         "zine_identity": 7.0,
@@ -13190,8 +13190,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 7.5,
@@ -13236,8 +13236,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -13278,8 +13278,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 7.5,
@@ -13325,8 +13325,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -13369,8 +13369,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -13410,8 +13410,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -13451,8 +13451,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -13494,8 +13494,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -13538,8 +13538,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -13581,8 +13581,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 7.0,
@@ -13625,8 +13625,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.5,
@@ -13670,8 +13670,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13711,8 +13711,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13750,8 +13750,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13789,8 +13789,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13830,8 +13830,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13871,8 +13871,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13913,8 +13913,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13955,8 +13955,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -13998,8 +13998,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -14045,8 +14045,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -14088,8 +14088,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 9.5,
         "zine_identity": 8.0,
@@ -14133,8 +14133,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -14176,8 +14176,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -14219,8 +14219,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -14264,8 +14264,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -14307,8 +14307,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -14350,8 +14350,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14394,8 +14394,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14438,8 +14438,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14482,8 +14482,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14524,8 +14524,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14568,8 +14568,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14611,8 +14611,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14655,8 +14655,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14698,8 +14698,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14739,8 +14739,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14781,8 +14781,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14825,8 +14825,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14868,8 +14868,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14912,8 +14912,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14955,8 +14955,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -14997,8 +14997,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -15039,8 +15039,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -15082,8 +15082,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -15127,8 +15127,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -15170,8 +15170,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -15215,8 +15215,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -15260,8 +15260,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -15303,8 +15303,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -15348,8 +15348,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -15389,8 +15389,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15431,8 +15431,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15473,8 +15473,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15514,8 +15514,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15556,8 +15556,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15598,8 +15598,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15642,8 +15642,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15685,8 +15685,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15728,8 +15728,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15771,8 +15771,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15814,8 +15814,8 @@
       "scores": {
         "originality": 6.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 6.5,
         "zine_identity": 7.0,
@@ -15859,8 +15859,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15904,8 +15904,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15949,8 +15949,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -15992,8 +15992,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -16036,8 +16036,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -16079,8 +16079,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -16122,8 +16122,8 @@
       "scores": {
         "originality": 6.0,
         "style": 8.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 8.0,
         "editorial_value": 6.5,
         "zine_identity": 7.0,
@@ -16166,8 +16166,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 6.5,
@@ -16209,8 +16209,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.5,
         "zine_identity": 7.5,
@@ -16252,8 +16252,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.5,
         "zine_identity": 7.5,
@@ -16296,8 +16296,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 9.0,
         "zine_identity": 6.5,
@@ -16341,8 +16341,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16384,8 +16384,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16429,8 +16429,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16473,8 +16473,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16516,8 +16516,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16560,8 +16560,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16601,8 +16601,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16642,8 +16642,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16685,8 +16685,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16729,8 +16729,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16773,8 +16773,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16815,8 +16815,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16854,8 +16854,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16893,8 +16893,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 8.0,
+        "story": 6.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16932,8 +16932,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -16972,8 +16972,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17012,8 +17012,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17051,8 +17051,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17093,8 +17093,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17135,8 +17135,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 8.0,
         "visual_impact": 8.0,
+        "story": 8.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17177,8 +17177,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17220,8 +17220,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17261,8 +17261,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17302,8 +17302,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17344,8 +17344,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17386,8 +17386,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17427,8 +17427,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17469,8 +17469,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17510,8 +17510,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17552,8 +17552,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17594,8 +17594,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -17634,8 +17634,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -17676,8 +17676,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -17719,8 +17719,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 9.0,
         "zine_identity": 7.5,
@@ -17765,8 +17765,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -17806,8 +17806,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -17848,8 +17848,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -17893,8 +17893,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 9.0,
         "zine_identity": 7.0,
@@ -17938,8 +17938,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -17984,8 +17984,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -18026,8 +18026,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -18069,8 +18069,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -18112,8 +18112,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -18155,8 +18155,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -18199,8 +18199,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -18243,8 +18243,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -18286,8 +18286,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -18327,8 +18327,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -18368,8 +18368,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -18411,8 +18411,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -18454,8 +18454,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -18496,8 +18496,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.5,
@@ -18535,8 +18535,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -18578,8 +18578,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -18620,8 +18620,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -18664,8 +18664,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -18709,8 +18709,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -18752,8 +18752,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -18796,8 +18796,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -18839,8 +18839,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -18881,8 +18881,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -18922,8 +18922,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -18966,8 +18966,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 8.0,
+        "story": 6.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 7.0,
@@ -19010,8 +19010,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -19051,8 +19051,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -19094,8 +19094,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -19137,8 +19137,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -19180,8 +19180,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -19222,8 +19222,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 7.0,
@@ -19263,8 +19263,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 8.0,
+        "story": 6.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 7.0,
@@ -19303,8 +19303,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 8.0,
+        "story": 6.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 7.0,
@@ -19342,8 +19342,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19385,8 +19385,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19428,8 +19428,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19472,8 +19472,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19514,8 +19514,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19555,8 +19555,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19597,8 +19597,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19642,8 +19642,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19683,8 +19683,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19723,8 +19723,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19763,8 +19763,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19806,8 +19806,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19846,8 +19846,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19887,8 +19887,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19928,8 +19928,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -19971,8 +19971,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -20012,8 +20012,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -20047,8 +20047,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -20088,8 +20088,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -20129,8 +20129,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.5,
@@ -20170,8 +20170,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20211,8 +20211,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20252,8 +20252,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20294,8 +20294,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20336,8 +20336,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20377,8 +20377,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20419,8 +20419,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20461,8 +20461,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20504,8 +20504,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20545,8 +20545,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -20586,8 +20586,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -20627,8 +20627,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -20668,8 +20668,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -20711,8 +20711,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -20753,8 +20753,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -20795,8 +20795,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -20836,8 +20836,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -20879,8 +20879,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -20923,8 +20923,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -20964,8 +20964,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21003,8 +21003,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21042,8 +21042,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21081,8 +21081,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21120,8 +21120,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21159,8 +21159,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21198,8 +21198,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21237,8 +21237,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21276,8 +21276,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21315,8 +21315,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21355,8 +21355,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21394,8 +21394,8 @@
       "scores": {
         "originality": 8.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21435,8 +21435,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21477,8 +21477,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21518,8 +21518,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21560,8 +21560,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -21602,8 +21602,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -21646,8 +21646,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 8.0,
+        "story": 7.0,
         "execution": 7.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -21688,8 +21688,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -21730,8 +21730,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -21772,8 +21772,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -21815,8 +21815,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -21858,8 +21858,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -21901,8 +21901,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -21942,8 +21942,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -21984,8 +21984,8 @@
       "scores": {
         "originality": 8.0,
         "style": 6.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 6.5,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -22023,8 +22023,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22065,8 +22065,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22107,8 +22107,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22148,8 +22148,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22190,8 +22190,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22234,8 +22234,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22279,8 +22279,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22323,8 +22323,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22365,8 +22365,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22407,8 +22407,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22448,8 +22448,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22490,8 +22490,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -22531,8 +22531,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -22572,8 +22572,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 8.5,
         "zine_identity": 7.0,
@@ -22614,8 +22614,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -22655,8 +22655,8 @@
       "scores": {
         "originality": 7.0,
         "style": 6.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 6.5,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -22697,8 +22697,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -22738,8 +22738,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -22779,8 +22779,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -22820,8 +22820,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -22861,8 +22861,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 7.0,
@@ -22902,8 +22902,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 7.0,
@@ -22943,8 +22943,8 @@
       "scores": {
         "originality": 7.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 7.0,
@@ -22982,8 +22982,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23023,8 +23023,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23065,8 +23065,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23107,8 +23107,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23148,8 +23148,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23192,8 +23192,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23234,8 +23234,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 8.0,
         "zine_identity": 6.5,
@@ -23276,8 +23276,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23318,8 +23318,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23359,8 +23359,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23398,8 +23398,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23437,8 +23437,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23476,8 +23476,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23515,8 +23515,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23554,8 +23554,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23592,8 +23592,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23631,8 +23631,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23670,8 +23670,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23709,8 +23709,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23749,8 +23749,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23788,8 +23788,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23827,8 +23827,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23868,8 +23868,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23909,8 +23909,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23950,8 +23950,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -23991,8 +23991,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24032,8 +24032,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24073,8 +24073,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24114,8 +24114,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24155,8 +24155,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24199,8 +24199,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24240,8 +24240,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 7.0,
@@ -24283,8 +24283,8 @@
       "scores": {
         "originality": 7.0,
         "style": 6.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 6.5,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -24326,8 +24326,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -24371,8 +24371,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -24412,8 +24412,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -24453,8 +24453,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.5,
@@ -24495,8 +24495,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 7.0,
@@ -24536,8 +24536,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -24579,8 +24579,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -24621,8 +24621,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.5,
@@ -24663,8 +24663,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 8.5,
         "zine_identity": 6.5,
@@ -24705,8 +24705,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24746,8 +24746,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24787,8 +24787,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24829,8 +24829,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24872,8 +24872,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24915,8 +24915,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24956,8 +24956,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -24995,8 +24995,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25034,8 +25034,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25074,8 +25074,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25113,8 +25113,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25153,8 +25153,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25192,8 +25192,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25233,8 +25233,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25274,8 +25274,8 @@
       "scores": {
         "originality": 6.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25315,8 +25315,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25354,8 +25354,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.0,
@@ -25396,8 +25396,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.5,
         "zine_identity": 6.0,
@@ -25438,8 +25438,8 @@
       "scores": {
         "originality": 7.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 6.5,
@@ -25479,8 +25479,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -25521,8 +25521,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -25565,8 +25565,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -25610,8 +25610,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -25651,8 +25651,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -25692,8 +25692,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -25733,8 +25733,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -25775,8 +25775,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -25816,8 +25816,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -25858,8 +25858,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -25903,8 +25903,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -25947,8 +25947,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 7.5,
         "zine_identity": 6.0,
@@ -25988,8 +25988,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 6.5,
         "editorial_value": 7.5,
         "zine_identity": 6.0,
@@ -26029,8 +26029,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26068,8 +26068,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26107,8 +26107,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26146,8 +26146,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26187,8 +26187,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26228,8 +26228,8 @@
       "scores": {
         "originality": 5.0,
         "style": 7.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 7.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26267,8 +26267,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 7.0,
         "visual_impact": 7.0,
+        "story": 7.0,
         "execution": 6.5,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -26309,8 +26309,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -26350,8 +26350,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -26392,8 +26392,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 8.5,
         "zine_identity": 6.0,
@@ -26437,8 +26437,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26478,8 +26478,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26517,8 +26517,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26556,8 +26556,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26595,8 +26595,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26636,8 +26636,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 7.5,
         "zine_identity": 5.5,
@@ -26680,8 +26680,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 7.5,
         "zine_identity": 5.5,
@@ -26723,8 +26723,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 7.0,
+        "story": 5.0,
         "execution": 6.5,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -26765,8 +26765,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 7.0,
         "zine_identity": 5.5,
@@ -26806,8 +26806,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 7.0,
+        "story": 5.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -26847,8 +26847,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 5.5,
@@ -26888,8 +26888,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 7.0,
+        "story": 6.0,
         "execution": 6.5,
         "editorial_value": 6.5,
         "zine_identity": 5.5,
@@ -26927,8 +26927,8 @@
       "scores": {
         "originality": 7.0,
         "style": 5.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 5.5,
         "editorial_value": 7.5,
         "zine_identity": 6.0,
@@ -26968,8 +26968,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 6.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -27007,8 +27007,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 6.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -27046,8 +27046,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 6.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -27085,8 +27085,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 7.0,
+        "story": 5.0,
         "execution": 6.5,
         "editorial_value": 6.0,
         "zine_identity": 5.5,
@@ -27124,8 +27124,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 6.0,
         "editorial_value": 7.0,
         "zine_identity": 5.5,
@@ -27165,8 +27165,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 6.0,
         "editorial_value": 7.0,
         "zine_identity": 5.5,
@@ -27207,8 +27207,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -27246,8 +27246,8 @@
       "scores": {
         "originality": 6.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 6.5,
         "zine_identity": 6.0,
@@ -27285,8 +27285,8 @@
       "scores": {
         "originality": 6.0,
         "style": 5.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 5.5,
         "editorial_value": 7.5,
         "zine_identity": 5.5,
@@ -27326,8 +27326,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -27368,8 +27368,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -27409,8 +27409,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 7.0,
         "zine_identity": 5.5,
@@ -27451,8 +27451,8 @@
       "scores": {
         "originality": 6.0,
         "style": 5.0,
-        "story": 7.0,
         "visual_impact": 5.0,
+        "story": 7.0,
         "execution": 5.0,
         "editorial_value": 7.5,
         "zine_identity": 6.0,
@@ -27492,8 +27492,8 @@
       "scores": {
         "originality": 6.0,
         "style": 5.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 5.5,
         "editorial_value": 6.5,
         "zine_identity": 5.5,
@@ -27531,8 +27531,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 6.5,
         "zine_identity": 5.5,
@@ -27575,8 +27575,8 @@
       "scores": {
         "originality": 5.0,
         "style": 5.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 5.5,
         "editorial_value": 7.0,
         "zine_identity": 6.0,
@@ -27618,8 +27618,8 @@
       "scores": {
         "originality": 6.0,
         "style": 5.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 5.5,
         "editorial_value": 7.0,
         "zine_identity": 5.5,
@@ -27659,8 +27659,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 6.0,
         "zine_identity": 5.5,
@@ -27700,8 +27700,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 6.0,
         "zine_identity": 5.5,
@@ -27741,8 +27741,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 6.0,
         "zine_identity": 5.5,
@@ -27782,8 +27782,8 @@
       "scores": {
         "originality": 5.0,
         "style": 6.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 6.0,
         "editorial_value": 6.0,
         "zine_identity": 5.5,
@@ -27821,8 +27821,8 @@
       "scores": {
         "originality": 6.0,
         "style": 5.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 5.5,
         "editorial_value": 6.5,
         "zine_identity": 5.5,
@@ -27860,8 +27860,8 @@
       "scores": {
         "originality": 5.0,
         "style": 5.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 5.5,
         "editorial_value": 6.5,
         "zine_identity": 5.0,
@@ -27899,8 +27899,8 @@
       "scores": {
         "originality": 5.0,
         "style": 5.0,
-        "story": 6.0,
         "visual_impact": 6.0,
+        "story": 6.0,
         "execution": 5.5,
         "editorial_value": 6.5,
         "zine_identity": 5.0,
@@ -27938,8 +27938,8 @@
       "scores": {
         "originality": 5.0,
         "style": 5.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 5.5,
         "editorial_value": 7.0,
         "zine_identity": 5.0,
@@ -27980,8 +27980,8 @@
       "scores": {
         "originality": 5.0,
         "style": 5.0,
-        "story": 5.0,
         "visual_impact": 6.0,
+        "story": 5.0,
         "execution": 5.5,
         "editorial_value": 6.0,
         "zine_identity": 5.0,
@@ -28019,8 +28019,8 @@
       "scores": {
         "originality": 5.0,
         "style": 5.0,
-        "story": 5.0,
         "visual_impact": 5.0,
+        "story": 5.0,
         "execution": 5.0,
         "editorial_value": 6.0,
         "zine_identity": 5.0,
