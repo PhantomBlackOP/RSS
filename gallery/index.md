@@ -738,4 +738,5 @@ show_title: false
 <a href="https://zine.trevorion.io/20261201-6/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Song-of-God-🪷📿-225x150.png" alt="700: The Song of God 🪷📿" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261201-7/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Seventh-Hokage-🍥🍃-225x150.png" alt="700: The Seventh Hokage 🍥🍃" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261201-8/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-BMW-700-Coupe-🚗🏔️-225x150.png" alt="700: BMW 700 Coupé 🚗🏔️" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261202-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-225x150.png" alt="701: Hot Chocolate ☕🍫" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
