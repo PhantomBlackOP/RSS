@@ -20,7 +20,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install requests pillow
+      - run: |
+          pip install requests pillow playwright
+          python -m playwright install --with-deps chromium
       - name: Fetch canonical published artwork previews
         env:
           MONTH: ${{ inputs.month || '2026-11' }}
@@ -28,6 +30,7 @@ jobs:
           python - <<'PY'
           import os, io, re, json, time, requests, xml.etree.ElementTree as ET
           from PIL import Image, ImageDraw
+          from playwright.sync_api import sync_playwright
           from pathlib import Path
           month=os.environ['MONTH']
           assert re.fullmatch(r'\d{4}-\d{2}',month)
@@ -45,6 +48,21 @@ jobs:
           rows.sort(key=lambda x:x['url'])
           out=Path('review-sheets');out.mkdir()
           failures=[]
+          pw=sync_playwright().start()
+          browser=pw.chromium.launch(headless=True)
+          ctx=browser.new_context(locale='en-US')
+          page=ctx.new_page()
+          try:
+              page.goto('https://zine.trevorion.io/wp-json/wp/v2/categories?per_page=1',wait_until='domcontentloaded',timeout=90000)
+              end=time.monotonic()+60
+              while time.monotonic()<end:
+                  if page.locator('body').inner_text(timeout=5000).strip().startswith('['): break
+                  page.wait_for_timeout(1000)
+              session.headers['User-Agent']=page.evaluate('navigator.userAgent')
+              for cookie in ctx.cookies():
+                  session.cookies.set(cookie['name'],cookie['value'],domain=cookie['domain'],path=cookie['path'])
+          except Exception as e:
+              print('Browser probe:',type(e).__name__)
           for start in range(0,len(rows),6):
               batch=rows[start:start+6]
               sheet=Image.new('RGB',(960,((len(batch)+1)//2)*350),'#12151c')
@@ -52,9 +70,9 @@ jobs:
               for i,row in enumerate(batch):
                   x=(i%2)*480;y=(i//2)*350
                   try:
-                      response=session.get(row['preview'],timeout=20)
-                      response.raise_for_status()
-                      im=Image.open(io.BytesIO(response.content)).convert('RGB')
+                      response=ctx.request.get(row['preview'],timeout=20000)
+                      if not response.ok: raise RuntimeError(f'HTTP {response.status}')
+                      im=Image.open(io.BytesIO(response.body())).convert('RGB')
                       im.thumbnail((470,320))
                       sheet.paste(im,(x+(480-im.width)//2,y+22))
                       draw.text((x+8,y+5),row['title'].split(':')[0],fill='white')
@@ -64,6 +82,8 @@ jobs:
                   time.sleep(.15)
               sheet.save(out/f'sheet-{start//6+1:02}.jpg',quality=93)
           (out/'inventory.json').write_text(json.dumps({'month':month,'rows':rows,'failures':failures},ensure_ascii=False,indent=2))
+          browser.close()
+          pw.stop()
           print(f'{len(rows)} entries; {len(failures)} failures')
           PY
       - uses: actions/upload-artifact@v4
