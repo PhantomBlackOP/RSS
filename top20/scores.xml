@@ -3,7 +3,7 @@ layout: null
 permalink: /top20/scores.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<daily-rankings rubric-version="2026-10-12-v2" status="provisional-ai-assisted-first-pass" published-count="729" reviewed-count="693">
+<daily-rankings rubric-version="2026-10-12-v2" status="provisional-ai-assisted-first-pass" published-count="729" reviewed-count="698">
   <methodology>https://rss.trevorion.io/top20/methodology/</methodology>
   <limitations>Four criteria assessed individually from published small preview images. Execution, editorial value, Zine identity and presentation clarity are consistent derived estimates, not independent full-resolution reviews. Theme appeal measures estimated general subject interest, not an image's views or reactions. Results are provisional.</limitations>
   <daily rank="1">
@@ -14477,6 +14477,37 @@ permalink: /top20/scores.xml
     </tags>
   </daily>
   <daily rank="442">
+    <title>014: Carrier 🚢🌅</title>
+    <post-url>https://zine.trevorion.io/20250114-1/</post-url>
+    <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/01/014-Carrier-🚢🌅.png</published-image-url>
+    <published>2025-01-14T11:30:00+00:00</published>
+    <artistic-merit>72.75</artistic-merit>
+    <theme-appeal>4.00</theme-appeal>
+    <reasoning>Whole-archive visual review: impact 7/10, style 8/10, story 7/10, originality 7/10. Related subjects: everyday. Other dimensions are rubric-based estimates.</reasoning>
+    <review-basis>Published Zine Sitemap mosaic contact-sheet image, 225x150; full-size source verification required to audit fine execution detail Canonical image URL corrected 2026-12-04; creator confirmed the artwork itself is unchanged. Byte identity not independently verified.</review-basis>
+    <artistic-criteria>
+      <criterion name="visual_impact" weight-percent="20" assessment="individual-visual-review">7</criterion>
+      <criterion name="style" weight-percent="15" assessment="individual-visual-review">8</criterion>
+      <criterion name="story" weight-percent="15" assessment="individual-visual-review">7</criterion>
+      <criterion name="originality" weight-percent="15" assessment="individual-visual-review">7</criterion>
+      <criterion name="execution" weight-percent="15" assessment="calculated-estimate">7.5</criterion>
+      <criterion name="editorial_value" weight-percent="10" assessment="calculated-estimate">7</criterion>
+      <criterion name="zine_identity" weight-percent="5" assessment="calculated-estimate">7.5</criterion>
+      <criterion name="presentation_clarity" weight-percent="5" assessment="calculated-estimate">7.5</criterion>
+    </artistic-criteria>
+    <theme-criteria>
+      <criterion name="reach">3.5</criterion>
+      <criterion name="recognition">3.5</criterion>
+      <criterion name="cross_audience">4.5</criterion>
+      <criterion name="evergreen">4.5</criterion>
+    </theme-criteria>
+    <tags>
+      <tag>#FuturisticVessel</tag>
+      <tag>#SciFi</tag>
+      <tag>#SunriseVoyage</tag>
+    </tags>
+  </daily>
+  <daily rank="443">
     <title>350: Advent Candles 🕯️✨</title>
     <post-url>https://zine.trevorion.io/20251216-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/350-Advent-Candles-🕯️✨-1.png</published-image-url>
@@ -14508,7 +14539,7 @@ permalink: /top20/scores.xml
       <tag>#Sequence</tag>
     </tags>
   </daily>
-  <daily rank="443">
+  <daily rank="444">
     <title>086: Sylphie 🧝🍃</title>
     <post-url>https://zine.trevorion.io/20250327-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/086.png</published-image-url>
@@ -14539,7 +14570,7 @@ permalink: /top20/scores.xml
       <tag>#ForestSpirit</tag>
     </tags>
   </daily>
-  <daily rank="444">
+  <daily rank="445">
     <title>411: Qagħqa tal-Appostli 🥯🌾</title>
     <post-url>https://zine.trevorion.io/20260215-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/411-Qaghqa-tal-Appostli-🥯🌾.png</published-image-url>
@@ -14572,7 +14603,7 @@ permalink: /top20/scores.xml
       <tag>#SesameCrust</tag>
     </tags>
   </daily>
-  <daily rank="445">
+  <daily rank="446">
     <title>334: Yataghan ✨⚔️</title>
     <post-url>https://zine.trevorion.io/20251130-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/334-Yataghan-✨⚔️.png</published-image-url>
@@ -14606,7 +14637,7 @@ permalink: /top20/scores.xml
       <tag>#Sword</tag>
     </tags>
   </daily>
-  <daily rank="446">
+  <daily rank="447">
     <title>383: Turf-Roofed House 🌿🏡</title>
     <post-url>https://zine.trevorion.io/20260118-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/383-Turf-Roofed-House-🌿🏡.png</published-image-url>
@@ -14637,7 +14668,7 @@ permalink: /top20/scores.xml
       <tag>#TraditionalBuilding</tag>
     </tags>
   </daily>
-  <daily rank="447">
+  <daily rank="448">
     <title>486: Bracteate Pendant 🪙✨</title>
     <post-url>https://zine.trevorion.io/20260501-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/05/486-Bracteate-Pendant-🪙✨.png</published-image-url>
@@ -14669,7 +14700,7 @@ permalink: /top20/scores.xml
       <tag>#OrnateJewelry</tag>
     </tags>
   </daily>
-  <daily rank="448">
+  <daily rank="449">
     <title>360: Christmas Presents 🎄🎁</title>
     <post-url>https://zine.trevorion.io/20251226-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/360-Christmas-Presents-🎄🎁.png</published-image-url>
@@ -14703,7 +14734,7 @@ permalink: /top20/scores.xml
       <tag>#WrappedGifts</tag>
     </tags>
   </daily>
-  <daily rank="449">
+  <daily rank="450">
     <title>364: Christmas Angels 🕯👼</title>
     <post-url>https://zine.trevorion.io/20251230-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/364-Christmas-Angels-🕯👼.png</published-image-url>
@@ -14736,7 +14767,7 @@ permalink: /top20/scores.xml
       <tag>#Statue</tag>
     </tags>
   </daily>
-  <daily rank="450">
+  <daily rank="451">
     <title>356: Santa Claus 🎅🎁</title>
     <post-url>https://zine.trevorion.io/20251222-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/356-Santa-Claus-🎅🎁.png</published-image-url>
@@ -14770,7 +14801,7 @@ permalink: /top20/scores.xml
       <tag>#Winter</tag>
     </tags>
   </daily>
-  <daily rank="451">
+  <daily rank="452">
     <title>161: Beatrice in Bloom 🌸🦋</title>
     <post-url>https://zine.trevorion.io/20250610-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/161.png</published-image-url>
@@ -14801,7 +14832,7 @@ permalink: /top20/scores.xml
       <tag>#TsundereQueen</tag>
     </tags>
   </daily>
-  <daily rank="452">
+  <daily rank="453">
     <title>294: Triton Shell 🌊🐚</title>
     <post-url>https://zine.trevorion.io/20251021-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/294-Triton-Shell-🌊🐚.png</published-image-url>
@@ -14834,7 +14865,7 @@ permalink: /top20/scores.xml
       <tag>#TritonsTrumpet</tag>
     </tags>
   </daily>
-  <daily rank="453">
+  <daily rank="454">
     <title>503: Scaphander Helmet 🤿⚙️</title>
     <post-url>https://zine.trevorion.io/20260518-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/05/503-Scaphander-Helmet-🤿⚙️.png</published-image-url>
@@ -14867,7 +14898,7 @@ permalink: /top20/scores.xml
       <tag>#VintageDiving</tag>
     </tags>
   </daily>
-  <daily rank="454">
+  <daily rank="455">
     <title>535: Jade Guardian Statue 🟢🦁</title>
     <post-url>https://zine.trevorion.io/20260619-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/06/535-Jade-Guardian-Statue-🟢🦁.png</published-image-url>
@@ -14900,7 +14931,7 @@ permalink: /top20/scores.xml
       <tag>#SacredBeast</tag>
     </tags>
   </daily>
-  <daily rank="455">
+  <daily rank="456">
     <title>590: Quokka 🐾☀️</title>
     <post-url>https://zine.trevorion.io/20260813-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/08/590-Quokka-🐾☀️.png</published-image-url>
@@ -14933,7 +14964,7 @@ permalink: /top20/scores.xml
       <tag>#Setonix</tag>
     </tags>
   </daily>
-  <daily rank="456">
+  <daily rank="457">
     <title>618: Swallowtail Caterpillar 🐛🌿</title>
     <post-url>https://zine.trevorion.io/20260910-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/09/618-Swallowtail-Caterpillar-🐛🌿.png</published-image-url>
@@ -14967,7 +14998,7 @@ permalink: /top20/scores.xml
       <tag>#Parsley</tag>
     </tags>
   </daily>
-  <daily rank="457">
+  <daily rank="458">
     <title>637: Eurasian Hoopoe 🪶🌿</title>
     <post-url>https://zine.trevorion.io/20260929-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/09/637-Eurasian-Hoopoe-🪶🌿.png</published-image-url>
@@ -15000,7 +15031,7 @@ permalink: /top20/scores.xml
       <tag>#Wildlife</tag>
     </tags>
   </daily>
-  <daily rank="458">
+  <daily rank="459">
     <title>036: Revenge of the Nuggets 🍗🔥</title>
     <post-url>https://zine.trevorion.io/20250205-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/036.png</published-image-url>
@@ -15031,7 +15062,7 @@ permalink: /top20/scores.xml
       <tag>#FoodWars</tag>
     </tags>
   </daily>
-  <daily rank="459">
+  <daily rank="460">
     <title>185: Cogzimodo 🔔🤖</title>
     <post-url>https://zine.trevorion.io/20250704-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/185.png</published-image-url>
@@ -15062,7 +15093,7 @@ permalink: /top20/scores.xml
       <tag>#TimeBokan</tag>
     </tags>
   </daily>
-  <daily rank="460">
+  <daily rank="461">
     <title>591: Science Lesson 👩‍🏫📚</title>
     <post-url>https://zine.trevorion.io/20260814-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/08/591-Science-Lesson-👩‍🏫📚.png</published-image-url>
@@ -15095,7 +15126,7 @@ permalink: /top20/scores.xml
       <tag>#WaterCycle</tag>
     </tags>
   </daily>
-  <daily rank="461">
+  <daily rank="462">
     <title>126: Remember 📜⌨️</title>
     <post-url>https://zine.trevorion.io/20250506-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/126.png</published-image-url>
@@ -15127,7 +15158,7 @@ permalink: /top20/scores.xml
       <tag>#VintageVibes</tag>
     </tags>
   </daily>
-  <daily rank="462">
+  <daily rank="463">
     <title>320: Cuprite Crystal ✨⛏️</title>
     <post-url>https://zine.trevorion.io/20251116-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/320-Cuprite-Crystal-✨⛏️.png</published-image-url>
@@ -15161,7 +15192,7 @@ permalink: /top20/scores.xml
       <tag>#Mineral</tag>
     </tags>
   </daily>
-  <daily rank="463">
+  <daily rank="464">
     <title>009: Gundam 🤖🌇</title>
     <post-url>https://zine.trevorion.io/20250109-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/01/9-Gundam-🤖🌇.png</published-image-url>
@@ -15192,7 +15223,7 @@ permalink: /top20/scores.xml
       <tag>#SciFi</tag>
     </tags>
   </daily>
-  <daily rank="464">
+  <daily rank="465">
     <title>079: Beralios 🦁⚙️</title>
     <post-url>https://zine.trevorion.io/20250320-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/079.png</published-image-url>
@@ -15223,7 +15254,7 @@ permalink: /top20/scores.xml
       <tag>#LionMecha</tag>
     </tags>
   </daily>
-  <daily rank="465">
+  <daily rank="466">
     <title>241: Paddling through 🌴🚣‍♀️</title>
     <post-url>https://zine.trevorion.io/20250829-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/08/241-scaled.jpg</published-image-url>
@@ -15254,7 +15285,7 @@ permalink: /top20/scores.xml
       <tag>#Kayaking</tag>
     </tags>
   </daily>
-  <daily rank="466">
+  <daily rank="467">
     <title>339: Arquebus 🔥💥</title>
     <post-url>https://zine.trevorion.io/20251205-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/339-Arquebus-🔥💥.png</published-image-url>
@@ -15288,7 +15319,7 @@ permalink: /top20/scores.xml
       <tag>#Teppo</tag>
     </tags>
   </daily>
-  <daily rank="467">
+  <daily rank="468">
     <title>525: Princess 🌸👑</title>
     <post-url>https://zine.trevorion.io/20260609-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/06/525-Princess-🌸👑.png</published-image-url>
@@ -15321,7 +15352,7 @@ permalink: /top20/scores.xml
       <tag>#RoseDecor</tag>
     </tags>
   </daily>
-  <daily rank="468">
+  <daily rank="469">
     <title>540: 沈晓枫，秋水枫芒戟的执掌者。🍁🏯</title>
     <post-url>https://zine.trevorion.io/20260624-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/06/540-沈晓枫，秋水枫芒戟的执掌者。-🍁🏯.png</published-image-url>
@@ -15354,7 +15385,7 @@ permalink: /top20/scores.xml
       <tag>#Wuxia</tag>
     </tags>
   </daily>
-  <daily rank="469">
+  <daily rank="470">
     <title>556: Beach Selfie 🏖️👙</title>
     <post-url>https://zine.trevorion.io/20260710-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/07/556-Beach-Selfie-🏖️👙.png</published-image-url>
@@ -15388,7 +15419,7 @@ permalink: /top20/scores.xml
       <tag>#SunnyDay</tag>
     </tags>
   </daily>
-  <daily rank="470">
+  <daily rank="471">
     <title>195: Elowen, Wolf Guard 🐺✨</title>
     <post-url>https://zine.trevorion.io/20250714-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/195.png</published-image-url>
@@ -15420,7 +15451,7 @@ permalink: /top20/scores.xml
       <tag>#RedHaired</tag>
     </tags>
   </daily>
-  <daily rank="471">
+  <daily rank="472">
     <title>092: A Future AIPet 🐭⚙️</title>
     <post-url>https://zine.trevorion.io/20250402-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/092.png</published-image-url>
@@ -15451,7 +15482,7 @@ permalink: /top20/scores.xml
       <tag>#Technology</tag>
     </tags>
   </daily>
-  <daily rank="472">
+  <daily rank="473">
     <title>100: Optimus on Mars 🦾🤖</title>
     <post-url>https://zine.trevorion.io/20250410-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/100.png</published-image-url>
@@ -15482,7 +15513,7 @@ permalink: /top20/scores.xml
       <tag>#Robotics</tag>
     </tags>
   </daily>
-  <daily rank="473">
+  <daily rank="474">
     <title>324: Scarecrow 🌾🪶</title>
     <post-url>https://zine.trevorion.io/20251120-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/324-Scarecrow-🌾🪶.png</published-image-url>
@@ -15516,7 +15547,7 @@ permalink: /top20/scores.xml
       <tag>#RuralScene</tag>
     </tags>
   </daily>
-  <daily rank="474">
+  <daily rank="475">
     <title>502: New Helicopter Assembly 🚁🛠️</title>
     <post-url>https://zine.trevorion.io/20260517-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/05/502-New-Helicopter-Assembly-🚁🛠️.png</published-image-url>
@@ -15550,7 +15581,7 @@ permalink: /top20/scores.xml
       <tag>#Workshop</tag>
     </tags>
   </daily>
-  <daily rank="475">
+  <daily rank="476">
     <title>135: Umbrella Maker’s Daughter 🎨🌸</title>
     <post-url>https://zine.trevorion.io/20250515-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/135.png</published-image-url>
@@ -15580,7 +15611,7 @@ permalink: /top20/scores.xml
       <tag>#Wagasa</tag>
     </tags>
   </daily>
-  <daily rank="476">
+  <daily rank="477">
     <title>329: Sand Castle 🏖️🏰</title>
     <post-url>https://zine.trevorion.io/20251125-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/329-Sand-Castle-🏖️🏰.png</published-image-url>
@@ -15613,7 +15644,7 @@ permalink: /top20/scores.xml
       <tag>#TidalShore</tag>
     </tags>
   </daily>
-  <daily rank="477">
+  <daily rank="478">
     <title>492: Weathered Bullaun 🪨🌿</title>
     <post-url>https://zine.trevorion.io/20260507-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/05/492-Weathered-Bullaun-🪨🌿.png</published-image-url>
@@ -15646,7 +15677,7 @@ permalink: /top20/scores.xml
       <tag>#SacredBasin</tag>
     </tags>
   </daily>
-  <daily rank="478">
+  <daily rank="479">
     <title>510: Abraxas Amulet 🐓🐍</title>
     <post-url>https://zine.trevorion.io/20260525-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/05/510-Abraxas-Amulet-🐓🐍.png</published-image-url>
@@ -15679,7 +15710,7 @@ permalink: /top20/scores.xml
       <tag>#Occult</tag>
     </tags>
   </daily>
-  <daily rank="479">
+  <daily rank="480">
     <title>277: Terracotta Warrior 🏯⚔️</title>
     <post-url>https://zine.trevorion.io/277-terracotta-warrior-%f0%9f%8f%af%e2%9a%94%ef%b8%8f/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/277-Terracotta-Warrior-🏯⚔️.png</published-image-url>
@@ -15711,7 +15742,7 @@ permalink: /top20/scores.xml
       <tag>#TerracottaArmy</tag>
     </tags>
   </daily>
-  <daily rank="480">
+  <daily rank="481">
     <title>148: Left Behind 🧳🚉</title>
     <post-url>https://zine.trevorion.io/20250528-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/148.png</published-image-url>
@@ -15742,7 +15773,7 @@ permalink: /top20/scores.xml
       <tag>#Suitcase</tag>
     </tags>
   </daily>
-  <daily rank="481">
+  <daily rank="482">
     <title>219: No Cheap Chinese Panda 🐼🛠️</title>
     <post-url>https://zine.trevorion.io/20250807-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/08/219-scaled.jpg</published-image-url>
@@ -15774,7 +15805,7 @@ permalink: /top20/scores.xml
       <tag>#KevinKline</tag>
     </tags>
   </daily>
-  <daily rank="482">
+  <daily rank="483">
     <title>196: Nightblade Assassin 🗡️🌙</title>
     <post-url>https://zine.trevorion.io/20250715-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/196.png</published-image-url>
@@ -15805,7 +15836,7 @@ permalink: /top20/scores.xml
       <tag>#MoonlitWalls</tag>
     </tags>
   </daily>
-  <daily rank="483">
+  <daily rank="484">
     <title>517: Female MMA Final 🥊🔥</title>
     <post-url>https://zine.trevorion.io/20260601-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/06/517-Female-MMA-Final-🥊🔥.png</published-image-url>
@@ -15838,7 +15869,7 @@ permalink: /top20/scores.xml
       <tag>#Tournament</tag>
     </tags>
   </daily>
-  <daily rank="484">
+  <daily rank="485">
     <title>614: Golden Boy Reboot ☎️💻</title>
     <post-url>https://zine.trevorion.io/20260906-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/09/614-Golden-Boy-Reboot-☎️💻.png</published-image-url>
@@ -15871,7 +15902,7 @@ permalink: /top20/scores.xml
       <tag>#Retro</tag>
     </tags>
   </daily>
-  <daily rank="485">
+  <daily rank="486">
     <title>621: Rice Prep 🍚🥣</title>
     <post-url>https://zine.trevorion.io/20260913-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/09/621-Rice-Prep-🍚🥣.png</published-image-url>
@@ -15905,7 +15936,7 @@ permalink: /top20/scores.xml
       <tag>#RiceCooker</tag>
     </tags>
   </daily>
-  <daily rank="486">
+  <daily rank="487">
     <title>054: The Return 🔁🏠</title>
     <post-url>https://zine.trevorion.io/20250223-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/054.png</published-image-url>
@@ -15936,7 +15967,7 @@ permalink: /top20/scores.xml
       <tag>#Homecoming</tag>
     </tags>
   </daily>
-  <daily rank="487">
+  <daily rank="488">
     <title>258: Gingarou Hotel 🏨✨</title>
     <post-url>https://zine.trevorion.io/20250915-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/09/258-Gingarou-Hotel-🏨✨.png</published-image-url>
@@ -15967,7 +15998,7 @@ permalink: /top20/scores.xml
       <tag>#Yachiyo</tag>
     </tags>
   </daily>
-  <daily rank="488">
+  <daily rank="489">
     <title>384: Leather Satchel 📜👜</title>
     <post-url>https://zine.trevorion.io/20260119-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/384-Leather-Satchel-📜👜.png</published-image-url>
@@ -15999,7 +16030,7 @@ permalink: /top20/scores.xml
       <tag>#VintageDesign</tag>
     </tags>
   </daily>
-  <daily rank="489">
+  <daily rank="490">
     <title>🚘Mercedes-Benz 600🖤</title>
     <post-url>https://zine.trevorion.io/20260823-2/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/08/600-Special-Mercedes-Benz-600-🚘🖤.png</published-image-url>
@@ -16034,7 +16065,7 @@ permalink: /top20/scores.xml
       <tag>#W100</tag>
     </tags>
   </daily>
-  <daily rank="490">
+  <daily rank="491">
     <title>176: Moustache-Twirling Villain 😈➰</title>
     <post-url>https://zine.trevorion.io/20250625-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/176.png</published-image-url>
@@ -16065,7 +16096,7 @@ permalink: /top20/scores.xml
       <tag>#Scheming</tag>
     </tags>
   </daily>
-  <daily rank="491">
+  <daily rank="492">
     <title>253: Elara Aetherflame 🔥🌌</title>
     <post-url>https://zine.trevorion.io/20250910-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/09/253-Elara-Aetherflame-🔥🌌.png</published-image-url>
@@ -16097,7 +16128,7 @@ permalink: /top20/scores.xml
       <tag>#WyrmBlood</tag>
     </tags>
   </daily>
-  <daily rank="492">
+  <daily rank="493">
     <title>281: Old Wine Barrel 🍇🍷</title>
     <post-url>https://zine.trevorion.io/20251008-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/281-Old-Wine-Barrel-🍇🍷.png</published-image-url>
@@ -16129,7 +16160,7 @@ permalink: /top20/scores.xml
       <tag>#WineCellar</tag>
     </tags>
   </daily>
-  <daily rank="493">
+  <daily rank="494">
     <title>287: Hourglass ⏳✨</title>
     <post-url>https://zine.trevorion.io/20251014-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/287-Hourglass-⏳✨.png</published-image-url>
@@ -16164,7 +16195,7 @@ permalink: /top20/scores.xml
       <tag>#Vintage</tag>
     </tags>
   </daily>
-  <daily rank="494">
+  <daily rank="495">
     <title>349: Snow Globe ❄️🔮</title>
     <post-url>https://zine.trevorion.io/20251215-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/349-Snow-Globe-❄️🔮.png</published-image-url>
@@ -16196,7 +16227,7 @@ permalink: /top20/scores.xml
       <tag>#QuietMagic</tag>
     </tags>
   </daily>
-  <daily rank="495">
+  <daily rank="496">
     <title>427: Small Gift 🎁🏺</title>
     <post-url>https://zine.trevorion.io/20260303-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/03/427-Small-Gift-🎁🏺-1.png</published-image-url>
@@ -16229,7 +16260,7 @@ permalink: /top20/scores.xml
       <tag>#HandmadeBeauty</tag>
     </tags>
   </daily>
-  <daily rank="496">
+  <daily rank="497">
     <title>434: Golden Epaulette 🎗🎖</title>
     <post-url>https://zine.trevorion.io/20260310-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/03/434-Golden-Epaulette-🎗🎖.png</published-image-url>
@@ -16262,7 +16293,7 @@ permalink: /top20/scores.xml
       <tag>#Rank</tag>
     </tags>
   </daily>
-  <daily rank="497">
+  <daily rank="498">
     <title>445: Goodbye Ranger 🤠⭐</title>
     <post-url>https://zine.trevorion.io/20260321-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/03/445-Goodbye-Ranger-🤠⭐.png</published-image-url>
@@ -16297,7 +16328,7 @@ permalink: /top20/scores.xml
       <tag>#Walker</tag>
     </tags>
   </daily>
-  <daily rank="498">
+  <daily rank="499">
     <title>550: Touchdown 🏈😈</title>
     <post-url>https://zine.trevorion.io/20260704-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/07/550-Touchdown-🏈😈.png</published-image-url>
@@ -16330,7 +16361,7 @@ permalink: /top20/scores.xml
       <tag>#Stadium</tag>
     </tags>
   </daily>
-  <daily rank="499">
+  <daily rank="500">
     <title>565: Final ⚽🏆</title>
     <post-url>https://zine.trevorion.io/20260719-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/07/565-Final-⚽🏆.png</published-image-url>
@@ -16357,7 +16388,7 @@ permalink: /top20/scores.xml
     </theme-criteria>
     <tags />
   </daily>
-  <daily rank="500">
+  <daily rank="501">
     <title>598: Supergirl 🦸‍♀️☀️</title>
     <post-url>https://zine.trevorion.io/20260821-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/08/598-Supergirl-🦸‍♀️☀️.png</published-image-url>
@@ -16390,7 +16421,7 @@ permalink: /top20/scores.xml
       <tag>#Superhero</tag>
     </tags>
   </daily>
-  <daily rank="501">
+  <daily rank="502">
     <title>611: Remembering Peter 🎙️🤖</title>
     <post-url>https://zine.trevorion.io/20260903-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/09/611-Remembering-Peter-🎙️🤖.png</published-image-url>
@@ -16423,7 +16454,7 @@ permalink: /top20/scores.xml
       <tag>#VoiceActor</tag>
     </tags>
   </daily>
-  <daily rank="502">
+  <daily rank="503">
     <title>033: Demon Lord 👑🔥</title>
     <post-url>https://zine.trevorion.io/20250202-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/033.png</published-image-url>
@@ -16454,7 +16485,7 @@ permalink: /top20/scores.xml
       <tag>#VillainArc</tag>
     </tags>
   </daily>
-  <daily rank="503">
+  <daily rank="504">
     <title>083: Knight Choco 🗡️🍫</title>
     <post-url>https://zine.trevorion.io/20250324-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/083.png</published-image-url>
@@ -16485,7 +16516,7 @@ permalink: /top20/scores.xml
       <tag>#SweetKnight</tag>
     </tags>
   </daily>
-  <daily rank="504">
+  <daily rank="505">
     <title>094: Street Hawk 🏍️⏲</title>
     <post-url>https://zine.trevorion.io/20250404-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/094.png</published-image-url>
@@ -16516,7 +16547,7 @@ permalink: /top20/scores.xml
       <tag>#SciFi</tag>
     </tags>
   </daily>
-  <daily rank="505">
+  <daily rank="506">
     <title>108: Aoi Hikari 💙🏞️</title>
     <post-url>https://zine.trevorion.io/20250418-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/108.png</published-image-url>
@@ -16547,7 +16578,7 @@ permalink: /top20/scores.xml
       <tag>#Paradise</tag>
     </tags>
   </daily>
-  <daily rank="506">
+  <daily rank="507">
     <title>117: Arabian Nights 💃✨</title>
     <post-url>https://zine.trevorion.io/20250427-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/117.png</published-image-url>
@@ -16578,7 +16609,7 @@ permalink: /top20/scores.xml
       <tag>#SensualGoddess</tag>
     </tags>
   </daily>
-  <daily rank="507">
+  <daily rank="508">
     <title>136: Oracle Goldie 🐠🔮</title>
     <post-url>https://zine.trevorion.io/20250516-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/136.png</published-image-url>
@@ -16609,7 +16640,7 @@ permalink: /top20/scores.xml
       <tag>#OtakuCorner</tag>
     </tags>
   </daily>
-  <daily rank="508">
+  <daily rank="509">
     <title>227: Magical Quill ✒️🪶</title>
     <post-url>https://zine.trevorion.io/20250815-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/08/227-Magical-Quill-✒️🪶.png</published-image-url>
@@ -16640,7 +16671,7 @@ permalink: /top20/scores.xml
       <tag>#WarmCandlelight</tag>
     </tags>
   </daily>
-  <daily rank="509">
+  <daily rank="510">
     <title>431: Princess Doux 🌸😈</title>
     <post-url>https://zine.trevorion.io/20260307-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/03/431-Princess-Doux-🌸😈.png</published-image-url>
@@ -16672,7 +16703,7 @@ permalink: /top20/scores.xml
       <tag>#MaouNoMusumeWaYasashiSugiru</tag>
     </tags>
   </daily>
-  <daily rank="510">
+  <daily rank="511">
     <title>529: Capybara 🌧️🌅</title>
     <post-url>https://zine.trevorion.io/20260613-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/06/529-Capybara-🌧️🌅.png</published-image-url>
@@ -16705,7 +16736,7 @@ permalink: /top20/scores.xml
       <tag>#Wildlife</tag>
     </tags>
   </daily>
-  <daily rank="511">
+  <daily rank="512">
     <title>132: Time forgets ⏰🕸️</title>
     <post-url>https://zine.trevorion.io/20250512-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/132.png</published-image-url>
@@ -16736,7 +16767,7 @@ permalink: /top20/scores.xml
       <tag>#TimeNeverStops</tag>
     </tags>
   </daily>
-  <daily rank="512">
+  <daily rank="513">
     <title>118: Date 💖🌃</title>
     <post-url>https://zine.trevorion.io/20250428-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/118.png</published-image-url>
@@ -16767,7 +16798,7 @@ permalink: /top20/scores.xml
       <tag>#LoveAndLights</tag>
     </tags>
   </daily>
-  <daily rank="513">
+  <daily rank="514">
     <title>130: Zazzoom 🚀🍭</title>
     <post-url>https://zine.trevorion.io/20250510-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/130.png</published-image-url>
@@ -16798,7 +16829,7 @@ permalink: /top20/scores.xml
       <tag>#RealityDetoured</tag>
     </tags>
   </daily>
-  <daily rank="514">
+  <daily rank="515">
     <title>138: Edge of Silence 🌊💡</title>
     <post-url>https://zine.trevorion.io/20250518-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/138.png</published-image-url>
@@ -16829,7 +16860,7 @@ permalink: /top20/scores.xml
       <tag>#QuietResilience</tag>
     </tags>
   </daily>
-  <daily rank="515">
+  <daily rank="516">
     <title>244: 影魅 梨花 🖤🎭</title>
     <post-url>https://zine.trevorion.io/20250901-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/09/244-影魅-梨花-🖤🎭.png</published-image-url>
@@ -16862,7 +16893,7 @@ permalink: /top20/scores.xml
       <tag>#Trouble</tag>
     </tags>
   </daily>
-  <daily rank="516">
+  <daily rank="517">
     <title>259: Super Shiba 🐶🦸‍♂️</title>
     <post-url>https://zine.trevorion.io/20250916-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/09/259-scaled.jpg</published-image-url>
@@ -16894,7 +16925,7 @@ permalink: /top20/scores.xml
       <tag>#Superhero</tag>
     </tags>
   </daily>
-  <daily rank="517">
+  <daily rank="518">
     <title>🤔 Riddle me this! ❓</title>
     <post-url>https://zine.trevorion.io/20250410-3/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/image-11.png</published-image-url>
@@ -16926,7 +16957,7 @@ permalink: /top20/scores.xml
       <tag>#Teaser</tag>
     </tags>
   </daily>
-  <daily rank="518">
+  <daily rank="519">
     <title>131: The Thunder Within ⛈️🌃</title>
     <post-url>https://zine.trevorion.io/20250511-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/131.png</published-image-url>
@@ -16957,7 +16988,7 @@ permalink: /top20/scores.xml
       <tag>#Thunderstorm</tag>
     </tags>
   </daily>
-  <daily rank="519">
+  <daily rank="520">
     <title>286: Peanuts 🥜✨</title>
     <post-url>https://zine.trevorion.io/20251013-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/286-Peanuts-🥜✨.png</published-image-url>
@@ -16990,7 +17021,7 @@ permalink: /top20/scores.xml
       <tag>#SpyxFamily</tag>
     </tags>
   </daily>
-  <daily rank="520">
+  <daily rank="521">
     <title>295: Dune Buggy 🏖️🚙</title>
     <post-url>https://zine.trevorion.io/20251022-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/295-Dune-Buggy-🏖️🚙.png</published-image-url>
@@ -17024,7 +17055,7 @@ permalink: /top20/scores.xml
       <tag>#VWBeetle</tag>
     </tags>
   </daily>
-  <daily rank="521">
+  <daily rank="522">
     <title>022: Year of the Snake 🐍🧧</title>
     <post-url>https://zine.trevorion.io/20250122-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/022.png</published-image-url>
@@ -17055,7 +17086,7 @@ permalink: /top20/scores.xml
       <tag>#LunarNewYear</tag>
     </tags>
   </daily>
-  <daily rank="522">
+  <daily rank="523">
     <title>049: Lost Ring 💍🔍</title>
     <post-url>https://zine.trevorion.io/20250218-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/049.png</published-image-url>
@@ -17086,7 +17117,7 @@ permalink: /top20/scores.xml
       <tag>#Mystery</tag>
     </tags>
   </daily>
-  <daily rank="523">
+  <daily rank="524">
     <title>055: The Commander 🫡🎖️</title>
     <post-url>https://zine.trevorion.io/20250224-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/055.png</published-image-url>
@@ -17117,7 +17148,7 @@ permalink: /top20/scores.xml
       <tag>#Strategy</tag>
     </tags>
   </daily>
-  <daily rank="524">
+  <daily rank="525">
     <title>057: Free! 🎁🕊️</title>
     <post-url>https://zine.trevorion.io/20250226-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/057.png</published-image-url>
@@ -17148,7 +17179,7 @@ permalink: /top20/scores.xml
       <tag>#Pond</tag>
     </tags>
   </daily>
-  <daily rank="525">
+  <daily rank="526">
     <title>072: Iustitia ⚖️🏛️</title>
     <post-url>https://zine.trevorion.io/20250313-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/072.png</published-image-url>
@@ -17179,7 +17210,7 @@ permalink: /top20/scores.xml
       <tag>#Statue</tag>
     </tags>
   </daily>
-  <daily rank="526">
+  <daily rank="527">
     <title>076: Blanche 🦉🪽</title>
     <post-url>https://zine.trevorion.io/20250317-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/076.png</published-image-url>
@@ -17210,7 +17241,7 @@ permalink: /top20/scores.xml
       <tag>#Owl</tag>
     </tags>
   </daily>
-  <daily rank="527">
+  <daily rank="528">
     <title>084: Retro 📼👻</title>
     <post-url>https://zine.trevorion.io/20250325-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/084.png</published-image-url>
@@ -17241,7 +17272,7 @@ permalink: /top20/scores.xml
       <tag>#Nostalgia</tag>
     </tags>
   </daily>
-  <daily rank="528">
+  <daily rank="529">
     <title>088: Gunner 🪖🔫</title>
     <post-url>https://zine.trevorion.io/20250329-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/088.png</published-image-url>
@@ -17272,7 +17303,7 @@ permalink: /top20/scores.xml
       <tag>#Soldier</tag>
     </tags>
   </daily>
-  <daily rank="529">
+  <daily rank="530">
     <title>102: Elara Calden ✨🧙‍♀️</title>
     <post-url>https://zine.trevorion.io/20250412-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/102.png</published-image-url>
@@ -17303,7 +17334,7 @@ permalink: /top20/scores.xml
       <tag>#SpellCaster</tag>
     </tags>
   </daily>
-  <daily rank="530">
+  <daily rank="531">
     <title>144: Kart Racing 🏁🍊</title>
     <post-url>https://zine.trevorion.io/20250524-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/144.png</published-image-url>
@@ -17334,7 +17365,7 @@ permalink: /top20/scores.xml
       <tag>#PapayaPower</tag>
     </tags>
   </daily>
-  <daily rank="531">
+  <daily rank="532">
     <title>157: Imperial Meal 🐌🥬</title>
     <post-url>https://zine.trevorion.io/20250606-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/157.png</published-image-url>
@@ -17366,7 +17397,7 @@ permalink: /top20/scores.xml
       <tag>#Snail</tag>
     </tags>
   </daily>
-  <daily rank="532">
+  <daily rank="533">
     <title>170: Serene Cyborg 🤖💭</title>
     <post-url>https://zine.trevorion.io/20250619-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/170.png</published-image-url>
@@ -17397,7 +17428,7 @@ permalink: /top20/scores.xml
       <tag>#DigitalDreams</tag>
     </tags>
   </daily>
-  <daily rank="533">
+  <daily rank="534">
     <title>331: Manul 🐾❄️</title>
     <post-url>https://zine.trevorion.io/20251127-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/331-Manul-🐾❄️.png</published-image-url>
@@ -17430,7 +17461,7 @@ permalink: /top20/scores.xml
       <tag>#Steppe</tag>
     </tags>
   </daily>
-  <daily rank="534">
+  <daily rank="535">
     <title>343: Hwarang 🗡🏯</title>
     <post-url>https://zine.trevorion.io/20251209-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/343-Hwarang-🗡🏯.png</published-image-url>
@@ -17464,7 +17495,7 @@ permalink: /top20/scores.xml
       <tag>#삼국사기</tag>
     </tags>
   </daily>
-  <daily rank="535">
+  <daily rank="536">
     <title>💻HTTP 600⚡</title>
     <post-url>https://zine.trevorion.io/20260823-3/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/08/600-Special-HTTP-600-💻⚡.png</published-image-url>
@@ -17497,7 +17528,7 @@ permalink: /top20/scores.xml
       <tag>#WebDevelopment</tag>
     </tags>
   </daily>
-  <daily rank="536">
+  <daily rank="537">
     <title>610: Monowheel ⚙️🛞</title>
     <post-url>https://zine.trevorion.io/20260902-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/09/610-Monowheel-⚙️🛞.png</published-image-url>
@@ -17531,7 +17562,7 @@ permalink: /top20/scores.xml
       <tag>#SingleWheel</tag>
     </tags>
   </daily>
-  <daily rank="537">
+  <daily rank="538">
     <title>351: Snowman ☃️❄️</title>
     <post-url>https://zine.trevorion.io/20251217-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/351-Snowman-☃️❄️.png</published-image-url>
@@ -17565,7 +17596,7 @@ permalink: /top20/scores.xml
       <tag>#Winter</tag>
     </tags>
   </daily>
-  <daily rank="538">
+  <daily rank="539">
     <title>264: Sushi Platter 🍣🍶</title>
     <post-url>https://zine.trevorion.io/20240921-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/09/264-Sushi-Platter-🍣🍶.png</published-image-url>
@@ -17598,7 +17629,7 @@ permalink: /top20/scores.xml
       <tag>#Sake</tag>
     </tags>
   </daily>
-  <daily rank="539">
+  <daily rank="540">
     <title>028: Spring Festival 🌸🎉</title>
     <post-url>https://zine.trevorion.io/20250128-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/028.png</published-image-url>
@@ -17629,7 +17660,7 @@ permalink: /top20/scores.xml
       <tag>#SeasonalCelebration</tag>
     </tags>
   </daily>
-  <daily rank="540">
+  <daily rank="541">
     <title>019: Carthaginian 🐘🏺</title>
     <post-url>https://zine.trevorion.io/20250119-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/019.png</published-image-url>
@@ -17660,7 +17691,7 @@ permalink: /top20/scores.xml
       <tag>#PunicWars</tag>
     </tags>
   </daily>
-  <daily rank="541">
+  <daily rank="542">
     <title>046: Old Chest 🪵🔒</title>
     <post-url>https://zine.trevorion.io/20250215-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/046.png</published-image-url>
@@ -17691,7 +17722,7 @@ permalink: /top20/scores.xml
       <tag>#TreasureChest</tag>
     </tags>
   </daily>
-  <daily rank="542">
+  <daily rank="543">
     <title>345: Sherlock Holmes 🕵️‍♂️🎷</title>
     <post-url>https://zine.trevorion.io/20251211-9/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/345-Sherlock-Holmes-🕵️‍♂️🎷.png</published-image-url>
@@ -17724,7 +17755,7 @@ permalink: /top20/scores.xml
       <tag>#VictorianLondon</tag>
     </tags>
   </daily>
-  <daily rank="543">
+  <daily rank="544">
     <title>389: Ancient Cauldron 🔥⚗</title>
     <post-url>https://zine.trevorion.io/20260124-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/389-Ancient-Cauldron-🔥⚗️.png</published-image-url>
@@ -17757,7 +17788,7 @@ permalink: /top20/scores.xml
       <tag>#StoneChamber</tag>
     </tags>
   </daily>
-  <daily rank="544">
+  <daily rank="545">
     <title>326: Tarsier 🐾🌌</title>
     <post-url>https://zine.trevorion.io/20251122-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/326-Tarsier-🐾🌌.png</published-image-url>
@@ -17790,7 +17821,7 @@ permalink: /top20/scores.xml
       <tag>#SoutheastAsia</tag>
     </tags>
   </daily>
-  <daily rank="545">
+  <daily rank="546">
     <title>080: Phantom Prometheus 🚗💨</title>
     <post-url>https://zine.trevorion.io/20250321-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/080.png</published-image-url>
@@ -17821,7 +17852,7 @@ permalink: /top20/scores.xml
       <tag>#SpeedMachine</tag>
     </tags>
   </daily>
-  <daily rank="546">
+  <daily rank="547">
     <title>110: Keroji 🐸👸</title>
     <post-url>https://zine.trevorion.io/20250420-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/110.png</published-image-url>
@@ -17852,7 +17883,7 @@ permalink: /top20/scores.xml
       <tag>#LookingForPrincess</tag>
     </tags>
   </daily>
-  <daily rank="547">
+  <daily rank="548">
     <title>031: Pirate 🏴‍☠️⚓</title>
     <post-url>https://zine.trevorion.io/20250131-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/031.png</published-image-url>
@@ -17883,7 +17914,38 @@ permalink: /top20/scores.xml
       <tag>#TreasureHunt</tag>
     </tags>
   </daily>
-  <daily rank="548">
+  <daily rank="549">
+    <title>016: Tiger 🐅🌲</title>
+    <post-url>https://zine.trevorion.io/20250116-1/</post-url>
+    <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/016.png</published-image-url>
+    <published>2025-01-16T11:30:00+00:00</published>
+    <artistic-merit>68.75</artistic-merit>
+    <theme-appeal>4.25</theme-appeal>
+    <reasoning>Whole-archive visual review: impact 7/10, style 7/10, story 7/10, originality 6/10. Related subjects: nature. Other dimensions are rubric-based estimates.</reasoning>
+    <review-basis>Published Zine Sitemap mosaic contact-sheet image, 225x150; full-size source verification required to audit fine execution detail</review-basis>
+    <artistic-criteria>
+      <criterion name="visual_impact" weight-percent="20" assessment="individual-visual-review">7</criterion>
+      <criterion name="style" weight-percent="15" assessment="individual-visual-review">7</criterion>
+      <criterion name="story" weight-percent="15" assessment="individual-visual-review">7</criterion>
+      <criterion name="originality" weight-percent="15" assessment="individual-visual-review">6</criterion>
+      <criterion name="execution" weight-percent="15" assessment="calculated-estimate">7</criterion>
+      <criterion name="editorial_value" weight-percent="10" assessment="calculated-estimate">7.5</criterion>
+      <criterion name="zine_identity" weight-percent="5" assessment="calculated-estimate">6.5</criterion>
+      <criterion name="presentation_clarity" weight-percent="5" assessment="calculated-estimate">7</criterion>
+    </artistic-criteria>
+    <theme-criteria>
+      <criterion name="reach">4</criterion>
+      <criterion name="recognition">3.5</criterion>
+      <criterion name="cross_audience">4.5</criterion>
+      <criterion name="evergreen">5</criterion>
+    </theme-criteria>
+    <tags>
+      <tag>#ForestGuardian</tag>
+      <tag>#IntelligentPredator</tag>
+      <tag>#MajesticBeauty</tag>
+    </tags>
+  </daily>
+  <daily rank="550">
     <title>063: Sakura 🌸💐</title>
     <post-url>https://zine.trevorion.io/20250304-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/063.png</published-image-url>
@@ -17914,7 +17976,7 @@ permalink: /top20/scores.xml
       <tag>#SpringSeason</tag>
     </tags>
   </daily>
-  <daily rank="549">
+  <daily rank="551">
     <title>081: Under the sea … 🐠🪸</title>
     <post-url>https://zine.trevorion.io/20250322-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/081.png</published-image-url>
@@ -17945,7 +18007,7 @@ permalink: /top20/scores.xml
       <tag>#MarineLife</tag>
     </tags>
   </daily>
-  <daily rank="550">
+  <daily rank="552">
     <title>190: The Rookie 🚓✨</title>
     <post-url>https://zine.trevorion.io/20250709-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/190.png</published-image-url>
@@ -17976,7 +18038,7 @@ permalink: /top20/scores.xml
       <tag>#SunsetCopVibes</tag>
     </tags>
   </daily>
-  <daily rank="551">
+  <daily rank="553">
     <title>276: Pomegranate 🍎🌿</title>
     <post-url>https://zine.trevorion.io/20251003-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/276-Pomegranate-🍎🌿.png</published-image-url>
@@ -18008,7 +18070,7 @@ permalink: /top20/scores.xml
       <tag>#RubySeeds</tag>
     </tags>
   </daily>
-  <daily rank="552">
+  <daily rank="554">
     <title>283: Pebble Beach 🪨🌊</title>
     <post-url>https://zine.trevorion.io/20251010-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/283-Pebble-Beach-🪨🌊.png</published-image-url>
@@ -18041,7 +18103,7 @@ permalink: /top20/scores.xml
       <tag>#Tranquility</tag>
     </tags>
   </daily>
-  <daily rank="553">
+  <daily rank="555">
     <title>313: Star of the Shore 𓇼🌊</title>
     <post-url>https://zine.trevorion.io/20251109-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/313-Star-of-the-Shore-𓇼🌊.png</published-image-url>
@@ -18076,7 +18138,7 @@ permalink: /top20/scores.xml
       <tag>#Waves</tag>
     </tags>
   </daily>
-  <daily rank="554">
+  <daily rank="556">
     <title>391: Cactus 🌵🌞</title>
     <post-url>https://zine.trevorion.io/20260126-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/391-Cactus-🌵🌞.png</published-image-url>
@@ -18110,7 +18172,7 @@ permalink: /top20/scores.xml
       <tag>#WildPlant</tag>
     </tags>
   </daily>
-  <daily rank="555">
+  <daily rank="557">
     <title>394: Pollen Grains 🌼🔬</title>
     <post-url>https://zine.trevorion.io/20260129-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/394-Pollen-Grains-🌼🔬.png</published-image-url>
@@ -18142,7 +18204,7 @@ permalink: /top20/scores.xml
       <tag>#Pollination</tag>
     </tags>
   </daily>
-  <daily rank="556">
+  <daily rank="558">
     <title>252: The Harpsichord 🎶🕯</title>
     <post-url>https://zine.trevorion.io/20250909-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/09/252-The-Harpsichord-🎶🕯.png</published-image-url>
@@ -18174,7 +18236,7 @@ permalink: /top20/scores.xml
       <tag>#Music</tag>
     </tags>
   </daily>
-  <daily rank="557">
+  <daily rank="559">
     <title>070: Prometheus 🦾🤖</title>
     <post-url>https://zine.trevorion.io/20250311-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/070.png</published-image-url>
@@ -18205,7 +18267,7 @@ permalink: /top20/scores.xml
       <tag>#Titan</tag>
     </tags>
   </daily>
-  <daily rank="558">
+  <daily rank="560">
     <title>115: Out of Control 🤖🔴</title>
     <post-url>https://zine.trevorion.io/20250425-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/115.png</published-image-url>
@@ -18237,7 +18299,7 @@ permalink: /top20/scores.xml
       <tag>#TechArt</tag>
     </tags>
   </daily>
-  <daily rank="559">
+  <daily rank="561">
     <title>152: Dungeon Princess 👑⛓️</title>
     <post-url>https://zine.trevorion.io/20250601-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/152.png</published-image-url>
@@ -18268,7 +18330,7 @@ permalink: /top20/scores.xml
       <tag>#PrisonerOfWar</tag>
     </tags>
   </daily>
-  <daily rank="560">
+  <daily rank="562">
     <title>122: Calico Nap ☀️🐾</title>
     <post-url>https://zine.trevorion.io/20250502-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/122.png</published-image-url>
@@ -18299,7 +18361,7 @@ permalink: /top20/scores.xml
       <tag>#PeacefulVibes</tag>
     </tags>
   </daily>
-  <daily rank="561">
+  <daily rank="563">
     <title>008: Protection Paladin 🛡️⚔️</title>
     <post-url>https://zine.trevorion.io/20250108-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/08/8-Protection-Paladin-🛡️⚔️.png</published-image-url>
@@ -18330,7 +18392,7 @@ permalink: /top20/scores.xml
       <tag>#RPGLife</tag>
     </tags>
   </daily>
-  <daily rank="562">
+  <daily rank="564">
     <title>010: Mizuki 👩‍🚀🪐</title>
     <post-url>https://zine.trevorion.io/20250110-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/01/10-Mizuki-👩‍🚀🪐.png</published-image-url>
@@ -18361,7 +18423,38 @@ permalink: /top20/scores.xml
       <tag>#SpacePilot</tag>
     </tags>
   </daily>
-  <daily rank="563">
+  <daily rank="565">
+    <title>012: Dragon 👁‍🗨🐉</title>
+    <post-url>https://zine.trevorion.io/20250112-1/</post-url>
+    <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/012.png</published-image-url>
+    <published>2025-01-12T11:30:00+00:00</published>
+    <artistic-merit>68.25</artistic-merit>
+    <theme-appeal>4.25</theme-appeal>
+    <reasoning>Whole-archive visual review: impact 7/10, style 7/10, story 7/10, originality 6/10. Related subjects: myth. Other dimensions are rubric-based estimates.</reasoning>
+    <review-basis>Published Zine Sitemap mosaic contact-sheet image, 225x150; full-size source verification required to audit fine execution detail</review-basis>
+    <artistic-criteria>
+      <criterion name="visual_impact" weight-percent="20" assessment="individual-visual-review">7</criterion>
+      <criterion name="style" weight-percent="15" assessment="individual-visual-review">7</criterion>
+      <criterion name="story" weight-percent="15" assessment="individual-visual-review">7</criterion>
+      <criterion name="originality" weight-percent="15" assessment="individual-visual-review">6</criterion>
+      <criterion name="execution" weight-percent="15" assessment="calculated-estimate">7</criterion>
+      <criterion name="editorial_value" weight-percent="10" assessment="calculated-estimate">7</criterion>
+      <criterion name="zine_identity" weight-percent="5" assessment="calculated-estimate">6.5</criterion>
+      <criterion name="presentation_clarity" weight-percent="5" assessment="calculated-estimate">7</criterion>
+    </artistic-criteria>
+    <theme-criteria>
+      <criterion name="reach">4.5</criterion>
+      <criterion name="recognition">4</criterion>
+      <criterion name="cross_audience">4</criterion>
+      <criterion name="evergreen">4.5</criterion>
+    </theme-criteria>
+    <tags>
+      <tag>#MoonlightFantasy</tag>
+      <tag>#MythicPresence</tag>
+      <tag>#SilentSovereign</tag>
+    </tags>
+  </daily>
+  <daily rank="566">
     <title>018: Batman 🦇🌃</title>
     <post-url>https://zine.trevorion.io/20250118-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/018.png</published-image-url>
@@ -18392,7 +18485,7 @@ permalink: /top20/scores.xml
       <tag>#Gotham</tag>
     </tags>
   </daily>
-  <daily rank="564">
+  <daily rank="567">
     <title>051: Monster 👹🩸</title>
     <post-url>https://zine.trevorion.io/20250220-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/051.png</published-image-url>
@@ -18423,7 +18516,7 @@ permalink: /top20/scores.xml
       <tag>#Horror</tag>
     </tags>
   </daily>
-  <daily rank="565">
+  <daily rank="568">
     <title>074: Mikari 🏹🎯</title>
     <post-url>https://zine.trevorion.io/20250315-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/074.png</published-image-url>
@@ -18454,7 +18547,7 @@ permalink: /top20/scores.xml
       <tag>#Precision</tag>
     </tags>
   </daily>
-  <daily rank="566">
+  <daily rank="569">
     <title>103: Oda Nobunaga 👹🗾</title>
     <post-url>https://zine.trevorion.io/20250413-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/103.png</published-image-url>
@@ -18485,7 +18578,7 @@ permalink: /top20/scores.xml
       <tag>#Samurai</tag>
     </tags>
   </daily>
-  <daily rank="567">
+  <daily rank="570">
     <title>071: Golden Egg 🟨🥚</title>
     <post-url>https://zine.trevorion.io/20250312-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/071.png</published-image-url>
@@ -18516,7 +18609,7 @@ permalink: /top20/scores.xml
       <tag>#Treasure</tag>
     </tags>
   </daily>
-  <daily rank="568">
+  <daily rank="571">
     <title>129: Tinkerer Workshop 🛠️🕰️</title>
     <post-url>https://zine.trevorion.io/20250509-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/129.png</published-image-url>
@@ -18547,7 +18640,7 @@ permalink: /top20/scores.xml
       <tag>#Steampunk</tag>
     </tags>
   </daily>
-  <daily rank="569">
+  <daily rank="572">
     <title>139: Susan Pepperpot 🥄✨</title>
     <post-url>https://zine.trevorion.io/20250519-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/139.png</published-image-url>
@@ -18578,7 +18671,7 @@ permalink: /top20/scores.xml
       <tag>#Reboot</tag>
     </tags>
   </daily>
-  <daily rank="570">
+  <daily rank="573">
     <title>039: Tsukiko 🌙🌸</title>
     <post-url>https://zine.trevorion.io/20250208-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/039.png</published-image-url>
@@ -18609,7 +18702,7 @@ permalink: /top20/scores.xml
       <tag>#NightBloom</tag>
     </tags>
   </daily>
-  <daily rank="571">
+  <daily rank="574">
     <title>053: Bianca 🤍🌹</title>
     <post-url>https://zine.trevorion.io/20250222-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/053.png</published-image-url>
@@ -18640,7 +18733,7 @@ permalink: /top20/scores.xml
       <tag>#Sorcerer</tag>
     </tags>
   </daily>
-  <daily rank="572">
+  <daily rank="575">
     <title>111: The Cosplayer 🗡️🕵️</title>
     <post-url>https://zine.trevorion.io/20250421-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/111.png</published-image-url>
@@ -18672,7 +18765,7 @@ permalink: /top20/scores.xml
       <tag>#YorForger</tag>
     </tags>
   </daily>
-  <daily rank="573">
+  <daily rank="576">
     <title>187: Airi Komiya 🌸📷</title>
     <post-url>https://zine.trevorion.io/20250706-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/187.png</published-image-url>
@@ -18703,7 +18796,7 @@ permalink: /top20/scores.xml
       <tag>#SliceOfLife</tag>
     </tags>
   </daily>
-  <daily rank="574">
+  <daily rank="577">
     <title>192: Round Card Girl 🥊✨</title>
     <post-url>https://zine.trevorion.io/20250711-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/192.png</published-image-url>
@@ -18734,7 +18827,7 @@ permalink: /top20/scores.xml
       <tag>#RingGirl</tag>
     </tags>
   </daily>
-  <daily rank="575">
+  <daily rank="578">
     <title>280: Bakery Window 🥐🍂</title>
     <post-url>https://zine.trevorion.io/20251007-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/280-Bakery-Window-🥐🍂.png</published-image-url>
@@ -18767,7 +18860,7 @@ permalink: /top20/scores.xml
       <tag>#Pastries</tag>
     </tags>
   </daily>
-  <daily rank="576">
+  <daily rank="579">
     <title>060: The Siren 🫧🧜🏻‍♀️</title>
     <post-url>https://zine.trevorion.io/20250301-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/060.png</published-image-url>
@@ -18798,7 +18891,7 @@ permalink: /top20/scores.xml
       <tag>#SeaMyth</tag>
     </tags>
   </daily>
-  <daily rank="577">
+  <daily rank="580">
     <title>218: Ballroom Elegance 🌹✨</title>
     <post-url>https://zine.trevorion.io/20250806-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/08/218-scaled.jpg</published-image-url>
@@ -18829,7 +18922,7 @@ permalink: /top20/scores.xml
       <tag>#YorForger</tag>
     </tags>
   </daily>
-  <daily rank="578">
+  <daily rank="581">
     <title>379: Shiny Carabiner 🔗✨</title>
     <post-url>https://zine.trevorion.io/20260114-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/379-Shiny-Carabiner-🔗✨.png</published-image-url>
@@ -18861,7 +18954,7 @@ permalink: /top20/scores.xml
       <tag>#SurvivalTool</tag>
     </tags>
   </daily>
-  <daily rank="579">
+  <daily rank="582">
     <title>062: Lorelei ☁️🌬️</title>
     <post-url>https://zine.trevorion.io/20250303-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/062.png</published-image-url>
@@ -18892,7 +18985,7 @@ permalink: /top20/scores.xml
       <tag>#Legend</tag>
     </tags>
   </daily>
-  <daily rank="580">
+  <daily rank="583">
     <title>066: Stranglethorn 🌲🦖</title>
     <post-url>https://zine.trevorion.io/20250307-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/066.png</published-image-url>
@@ -18923,7 +19016,7 @@ permalink: /top20/scores.xml
       <tag>#WildFrontier</tag>
     </tags>
   </daily>
-  <daily rank="581">
+  <daily rank="584">
     <title>078: Train 🚂🛤️</title>
     <post-url>https://zine.trevorion.io/20250319-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/078.png</published-image-url>
@@ -18954,7 +19047,7 @@ permalink: /top20/scores.xml
       <tag>#Railway</tag>
     </tags>
   </daily>
-  <daily rank="582">
+  <daily rank="585">
     <title>098: Baaba 🐑⚫</title>
     <post-url>https://zine.trevorion.io/20250408-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/098.png</published-image-url>
@@ -18985,7 +19078,7 @@ permalink: /top20/scores.xml
       <tag>#NurseryRhyme</tag>
     </tags>
   </daily>
-  <daily rank="583">
+  <daily rank="586">
     <title>099: Orion 🦾⚙️</title>
     <post-url>https://zine.trevorion.io/20250409-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/099.png</published-image-url>
@@ -19016,7 +19109,7 @@ permalink: /top20/scores.xml
       <tag>#PowerArmor</tag>
     </tags>
   </daily>
-  <daily rank="584">
+  <daily rank="587">
     <title>105: Vision 🌃🏙️</title>
     <post-url>https://zine.trevorion.io/20250415-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/105.png</published-image-url>
@@ -19047,7 +19140,7 @@ permalink: /top20/scores.xml
       <tag>#Innovation</tag>
     </tags>
   </daily>
-  <daily rank="585">
+  <daily rank="588">
     <title>106: Simone Lorène🤺🌷</title>
     <post-url>https://zine.trevorion.io/20250416-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/106.png</published-image-url>
@@ -19077,7 +19170,7 @@ permalink: /top20/scores.xml
       <tag>#Reboot</tag>
     </tags>
   </daily>
-  <daily rank="586">
+  <daily rank="589">
     <title>109: Zahira ⏳✨</title>
     <post-url>https://zine.trevorion.io/20250419-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/109.png</published-image-url>
@@ -19108,7 +19201,7 @@ permalink: /top20/scores.xml
       <tag>#TimeBokan</tag>
     </tags>
   </daily>
-  <daily rank="587">
+  <daily rank="590">
     <title>165: Empress Lira Nox 🌌👑</title>
     <post-url>https://zine.trevorion.io/20250614-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/165.png</published-image-url>
@@ -19139,7 +19232,7 @@ permalink: /top20/scores.xml
       <tag>#StellarRegent</tag>
     </tags>
   </daily>
-  <daily rank="588">
+  <daily rank="591">
     <title>178: The Wheelchair 🧑‍🦽🫥</title>
     <post-url>https://zine.trevorion.io/20250627-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/178.png</published-image-url>
@@ -19170,7 +19263,7 @@ permalink: /top20/scores.xml
       <tag>#VisualPoetry</tag>
     </tags>
   </daily>
-  <daily rank="589">
+  <daily rank="592">
     <title>179: Grandpact Primarch Elien Vorth 🤝📜</title>
     <post-url>https://zine.trevorion.io/20250628-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/179.png</published-image-url>
@@ -19202,7 +19295,7 @@ permalink: /top20/scores.xml
       <tag>#VintrelsHollow</tag>
     </tags>
   </daily>
-  <daily rank="590">
+  <daily rank="593">
     <title>217: Dead or alive, you’re coming with me! 🤖🔫</title>
     <post-url>https://zine.trevorion.io/20250805-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/08/217-scaled.jpg</published-image-url>
@@ -19233,7 +19326,7 @@ permalink: /top20/scores.xml
       <tag>#RoboCop</tag>
     </tags>
   </daily>
-  <daily rank="591">
+  <daily rank="594">
     <title>256: The Armor ⚔️🍺</title>
     <post-url>https://zine.trevorion.io/20250913-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/09/256-The-Armor-⚔️🍺.png</published-image-url>
@@ -19264,7 +19357,7 @@ permalink: /top20/scores.xml
       <tag>#Weathered</tag>
     </tags>
   </daily>
-  <daily rank="592">
+  <daily rank="595">
     <title>327: Yakutian Laika️ ❄🐺</title>
     <post-url>https://zine.trevorion.io/20251123-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/327-Yakutian-Laika️-❄🐺.png</published-image-url>
@@ -19297,7 +19390,7 @@ permalink: /top20/scores.xml
       <tag>#WinterVibes</tag>
     </tags>
   </daily>
-  <daily rank="593">
+  <daily rank="596">
     <title>373: The Coin 🪙✨</title>
     <post-url>https://zine.trevorion.io/20260108-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/373-The-Coin-🪙✨.png</published-image-url>
@@ -19330,7 +19423,7 @@ permalink: /top20/scores.xml
       <tag>#One</tag>
     </tags>
   </daily>
-  <daily rank="594">
+  <daily rank="597">
     <title>400: Gregorian Calendar 📖⏳</title>
     <post-url>https://zine.trevorion.io/20260204-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/400-Gregorian-Calendar-📖⏳.png</published-image-url>
@@ -19363,7 +19456,7 @@ permalink: /top20/scores.xml
       <tag>#LeapYear</tag>
     </tags>
   </daily>
-  <daily rank="595">
+  <daily rank="598">
     <title>464: Komondor 🐕🐑</title>
     <post-url>https://zine.trevorion.io/20260409-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/04/464-Komondor-🐕🐑.png</published-image-url>
@@ -19396,7 +19489,7 @@ permalink: /top20/scores.xml
       <tag>#WoollyCoat</tag>
     </tags>
   </daily>
-  <daily rank="596">
+  <daily rank="599">
     <title>473: Rope 🪢⚓</title>
     <post-url>https://zine.trevorion.io/20260418-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/04/473-Rope-🪢⚓.png</published-image-url>
@@ -19429,7 +19522,7 @@ permalink: /top20/scores.xml
       <tag>#WoodenTable</tag>
     </tags>
   </daily>
-  <daily rank="597">
+  <daily rank="600">
     <title>482: Hesperidium 🍊🍃</title>
     <post-url>https://zine.trevorion.io/20260427-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/04/482-Hesperidium-🍊🍃.png</published-image-url>
@@ -19462,7 +19555,7 @@ permalink: /top20/scores.xml
       <tag>#LeatheryRind</tag>
     </tags>
   </daily>
-  <daily rank="598">
+  <daily rank="601">
     <title>494: Mangelwurzel Field 🌱🥕</title>
     <post-url>https://zine.trevorion.io/20260508-1-2/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/05/494-Mangelwurzel-Field-🌱🥕.png</published-image-url>
@@ -19495,7 +19588,7 @@ permalink: /top20/scores.xml
       <tag>#PitraviGħallGħalf</tag>
     </tags>
   </daily>
-  <daily rank="599">
+  <daily rank="602">
     <title>506: Commissioner Reagan 🛡️🏙️</title>
     <post-url>https://zine.trevorion.io/20260521-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/05/506-Commissioner-Reagan-🛡️🏙️.png</published-image-url>
@@ -19528,7 +19621,7 @@ permalink: /top20/scores.xml
       <tag>#TomSelleck</tag>
     </tags>
   </daily>
-  <daily rank="600">
+  <daily rank="603">
     <title>546: Rakugo 🎭🪭</title>
     <post-url>https://zine.trevorion.io/20260630-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/06/546-Rakugo-🎭🪭.png</published-image-url>
@@ -19564,7 +19657,7 @@ permalink: /top20/scores.xml
       <tag>#Zabuton</tag>
     </tags>
   </daily>
-  <daily rank="601">
+  <daily rank="604">
     <title>Happy New Year 👋🎆</title>
     <post-url>https://zine.trevorion.io/20251231-2/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/365-Special-Happy-New-Year.png</published-image-url>
@@ -19597,7 +19690,7 @@ permalink: /top20/scores.xml
       <tag>#Hello2026</tag>
     </tags>
   </daily>
-  <daily rank="602">
+  <daily rank="605">
     <title>048: The Compass 🧭🌍</title>
     <post-url>https://zine.trevorion.io/20250217-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/048.png</published-image-url>
@@ -19628,7 +19721,7 @@ permalink: /top20/scores.xml
       <tag>#Navigation</tag>
     </tags>
   </daily>
-  <daily rank="603">
+  <daily rank="606">
     <title>362: Candy Canes ✨🍭</title>
     <post-url>https://zine.trevorion.io/20251228-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/362-Candy-Canes-✨🍭.png</published-image-url>
@@ -19661,7 +19754,7 @@ permalink: /top20/scores.xml
       <tag>#Treats</tag>
     </tags>
   </daily>
-  <daily rank="604">
+  <daily rank="607">
     <title>399: Lullaby 🎶🌌</title>
     <post-url>https://zine.trevorion.io/20260203-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/399-Lullaby-🎶🌌.png</published-image-url>
@@ -19695,7 +19788,7 @@ permalink: /top20/scores.xml
       <tag>#Soothing</tag>
     </tags>
   </daily>
-  <daily rank="605">
+  <daily rank="608">
     <title>068: The Strafe 🚁💥</title>
     <post-url>https://zine.trevorion.io/20250309-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/068.png</published-image-url>
@@ -19726,7 +19819,7 @@ permalink: /top20/scores.xml
       <tag>#Tactical</tag>
     </tags>
   </daily>
-  <daily rank="606">
+  <daily rank="609">
     <title>174: Midnight Curriculum 📚✨</title>
     <post-url>https://zine.trevorion.io/20250623-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/174.png</published-image-url>
@@ -19757,7 +19850,7 @@ permalink: /top20/scores.xml
       <tag>#Instructor</tag>
     </tags>
   </daily>
-  <daily rank="607">
+  <daily rank="610">
     <title>202: Faith over Malta 🛩️🇲🇹</title>
     <post-url>https://zine.trevorion.io/20250721-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/202.png</published-image-url>
@@ -19789,7 +19882,7 @@ permalink: /top20/scores.xml
       <tag>#WWII</tag>
     </tags>
   </daily>
-  <daily rank="608">
+  <daily rank="611">
     <title>023: Hashira 🔥🗡️</title>
     <post-url>https://zine.trevorion.io/20250123-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/023.png</published-image-url>
@@ -19820,7 +19913,7 @@ permalink: /top20/scores.xml
       <tag>#EliteWarrior</tag>
     </tags>
   </daily>
-  <daily rank="609">
+  <daily rank="612">
     <title>050: Luna 🌙✨</title>
     <post-url>https://zine.trevorion.io/20250219-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/050.png</published-image-url>
@@ -19852,7 +19945,7 @@ permalink: /top20/scores.xml
       <tag>#Warrior</tag>
     </tags>
   </daily>
-  <daily rank="610">
+  <daily rank="613">
     <title>101: Goku 🐉🔮</title>
     <post-url>https://zine.trevorion.io/20250411-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/101.png</published-image-url>
@@ -19883,7 +19976,7 @@ permalink: /top20/scores.xml
       <tag>#Sayan</tag>
     </tags>
   </daily>
-  <daily rank="611">
+  <daily rank="614">
     <title>045: Maltese Puppy 🐶🇲🇹</title>
     <post-url>https://zine.trevorion.io/20250214-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/045.png</published-image-url>
@@ -19914,7 +20007,7 @@ permalink: /top20/scores.xml
       <tag>#PuppyLove</tag>
     </tags>
   </daily>
-  <daily rank="612">
+  <daily rank="615">
     <title>040: Aqua 💧🌊</title>
     <post-url>https://zine.trevorion.io/20250209-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/040.png</published-image-url>
@@ -19945,7 +20038,7 @@ permalink: /top20/scores.xml
       <tag>#WaterElement</tag>
     </tags>
   </daily>
-  <daily rank="613">
+  <daily rank="616">
     <title>189: Marin Kitagawa 💖🎀</title>
     <post-url>https://zine.trevorion.io/20250708-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/189.png</published-image-url>
@@ -19976,7 +20069,7 @@ permalink: /top20/scores.xml
       <tag>#MyDressUpDarling</tag>
     </tags>
   </daily>
-  <daily rank="614">
+  <daily rank="617">
     <title>211: Tear Down the Pass 🚗🌅</title>
     <post-url>https://zine.trevorion.io/20250730-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/211.png</published-image-url>
@@ -20007,7 +20100,7 @@ permalink: /top20/scores.xml
       <tag>#VWGolfGTI</tag>
     </tags>
   </daily>
-  <daily rank="615">
+  <daily rank="618">
     <title>090: Time to make a move! ♤🂡</title>
     <post-url>https://zine.trevorion.io/20250331-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/090.png</published-image-url>
@@ -20038,7 +20131,7 @@ permalink: /top20/scores.xml
       <tag>#Spades</tag>
     </tags>
   </daily>
-  <daily rank="616">
+  <daily rank="619">
     <title>282: Full Throttle 🏍️💨</title>
     <post-url>https://zine.trevorion.io/20251009-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/282-Full-Throttle-🏍️💨.png</published-image-url>
@@ -20071,7 +20164,7 @@ permalink: /top20/scores.xml
       <tag>#Shades</tag>
     </tags>
   </daily>
-  <daily rank="617">
+  <daily rank="620">
     <title>317: Samovar 🫖☕</title>
     <post-url>https://zine.trevorion.io/20251113-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/317-Samovar-🫖☕.png</published-image-url>
@@ -20104,7 +20197,7 @@ permalink: /top20/scores.xml
       <tag>#TeaTime</tag>
     </tags>
   </daily>
-  <daily rank="618">
+  <daily rank="621">
     <title>075: Princess Diana of Themyscira 🦸🏻‍♀️👑</title>
     <post-url>https://zine.trevorion.io/20250316-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/075.png</published-image-url>
@@ -20135,7 +20228,7 @@ permalink: /top20/scores.xml
       <tag>#WonderWoman</tag>
     </tags>
   </daily>
-  <daily rank="619">
+  <daily rank="622">
     <title>097: Rachel 🤷‍♀️</title>
     <post-url>https://zine.trevorion.io/20250407-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/097.png</published-image-url>
@@ -20166,7 +20259,7 @@ permalink: /top20/scores.xml
       <tag>#Highlights</tag>
     </tags>
   </daily>
-  <daily rank="620">
+  <daily rank="623">
     <title>104: Bjorn the Bear ⚔️💪</title>
     <post-url>https://zine.trevorion.io/20250414-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/104.png</published-image-url>
@@ -20197,7 +20290,7 @@ permalink: /top20/scores.xml
       <tag>#Warrior</tag>
     </tags>
   </daily>
-  <daily rank="621">
+  <daily rank="624">
     <title>121: Hinami Asuka 🌳📖</title>
     <post-url>https://zine.trevorion.io/20250501-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/121.png</published-image-url>
@@ -20229,7 +20322,7 @@ permalink: /top20/scores.xml
       <tag>#Serene</tag>
     </tags>
   </daily>
-  <daily rank="622">
+  <daily rank="625">
     <title>158: Last Chance ⚽🔥</title>
     <post-url>https://zine.trevorion.io/20250607-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/158.png</published-image-url>
@@ -20260,7 +20353,7 @@ permalink: /top20/scores.xml
       <tag>#TiedGame</tag>
     </tags>
   </daily>
-  <daily rank="623">
+  <daily rank="626">
     <title>193: Kizuna AI 🌟🎀</title>
     <post-url>https://zine.trevorion.io/20250712-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/193.png</published-image-url>
@@ -20292,7 +20385,7 @@ permalink: /top20/scores.xml
       <tag>#VTuber</tag>
     </tags>
   </daily>
-  <daily rank="624">
+  <daily rank="627">
     <title>197: Ferris Wheel 🎡💕</title>
     <post-url>https://zine.trevorion.io/20250716-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/197.png</published-image-url>
@@ -20323,7 +20416,7 @@ permalink: /top20/scores.xml
       <tag>#SunsetRide</tag>
     </tags>
   </daily>
-  <daily rank="625">
+  <daily rank="628">
     <title>338: Lacemaker 🪡🧵</title>
     <post-url>https://zine.trevorion.io/20251204-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/338-Lacemaker-🪡🧵.png</published-image-url>
@@ -20356,7 +20449,7 @@ permalink: /top20/scores.xml
       <tag>#TextileWork</tag>
     </tags>
   </daily>
-  <daily rank="626">
+  <daily rank="629">
     <title>342: Crash Site ️🔥🪂</title>
     <post-url>https://zine.trevorion.io/20251208-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/342-Crash-Site-️🔥🪂.png</published-image-url>
@@ -20389,7 +20482,7 @@ permalink: /top20/scores.xml
       <tag>#Wreckage</tag>
     </tags>
   </daily>
-  <daily rank="627">
+  <daily rank="630">
     <title>387: Weathered Bollard ⚓🌊</title>
     <post-url>https://zine.trevorion.io/20260122-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/387-Weathered-Bollard-⚓🌊.png</published-image-url>
@@ -20422,7 +20515,7 @@ permalink: /top20/scores.xml
       <tag>#Timeworn</tag>
     </tags>
   </daily>
-  <daily rank="628">
+  <daily rank="631">
     <title>044: Haruka 🌅🎐</title>
     <post-url>https://zine.trevorion.io/20250213-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/044.png</published-image-url>
@@ -20453,7 +20546,7 @@ permalink: /top20/scores.xml
       <tag>#Starship</tag>
     </tags>
   </daily>
-  <daily rank="629">
+  <daily rank="632">
     <title>064: Runestone 🪨ᛒ</title>
     <post-url>https://zine.trevorion.io/20250305-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/064.png</published-image-url>
@@ -20484,7 +20577,7 @@ permalink: /top20/scores.xml
       <tag>#StoneCarving</tag>
     </tags>
   </daily>
-  <daily rank="630">
+  <daily rank="633">
     <title>032: Grimoire 📚✨</title>
     <post-url>https://zine.trevorion.io/20250201-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/032.png</published-image-url>
@@ -20515,7 +20608,7 @@ permalink: /top20/scores.xml
       <tag>#Spellbook</tag>
     </tags>
   </daily>
-  <daily rank="631">
+  <daily rank="634">
     <title>348: Nutcracker 💂🎄</title>
     <post-url>https://zine.trevorion.io/20251214-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/348-Nutcracker-💂🎄.png</published-image-url>
@@ -20548,7 +20641,7 @@ permalink: /top20/scores.xml
       <tag>#WoodenGuardian</tag>
     </tags>
   </daily>
-  <daily rank="632">
+  <daily rank="635">
     <title>020: Hawk 🦅🌄</title>
     <post-url>https://zine.trevorion.io/20250120-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/020.png</published-image-url>
@@ -20579,7 +20672,7 @@ permalink: /top20/scores.xml
       <tag>#SkyHunter</tag>
     </tags>
   </daily>
-  <daily rank="633">
+  <daily rank="636">
     <title>309: The Letter ✉📮</title>
     <post-url>https://zine.trevorion.io/20251105-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/309-The-Letter-✉📮.png</published-image-url>
@@ -20613,7 +20706,7 @@ permalink: /top20/scores.xml
       <tag>#Umbrella</tag>
     </tags>
   </daily>
-  <daily rank="634">
+  <daily rank="637">
     <title>312: Squirrel’s Treasure 🌰🐿️</title>
     <post-url>https://zine.trevorion.io/20251108-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/312-Squirrels-Treasure-🌰🐿️.png</published-image-url>
@@ -20647,7 +20740,7 @@ permalink: /top20/scores.xml
       <tag>#SliceOfLife</tag>
     </tags>
   </daily>
-  <daily rank="635">
+  <daily rank="638">
     <title>143: The Gun 🔫🎞️</title>
     <post-url>https://zine.trevorion.io/20250523-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/143.png</published-image-url>
@@ -20678,7 +20771,7 @@ permalink: /top20/scores.xml
       <tag>#WeaponDesign</tag>
     </tags>
   </daily>
-  <daily rank="636">
+  <daily rank="639">
     <title>082: Balloon 🪂🧺</title>
     <post-url>https://zine.trevorion.io/20250323-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/082.png</published-image-url>
@@ -20709,7 +20802,7 @@ permalink: /top20/scores.xml
       <tag>#SkyJourney</tag>
     </tags>
   </daily>
-  <daily rank="637">
+  <daily rank="640">
     <title>052: Chiyo 🌸🎎</title>
     <post-url>https://zine.trevorion.io/20250221-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/052.png</published-image-url>
@@ -20740,7 +20833,7 @@ permalink: /top20/scores.xml
       <tag>#Vampire</tag>
     </tags>
   </daily>
-  <daily rank="638">
+  <daily rank="641">
     <title>124: Ellarya, the Meadow Witch 🌄🧙‍♀️</title>
     <post-url>https://zine.trevorion.io/20250504-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/124.png</published-image-url>
@@ -20772,7 +20865,7 @@ permalink: /top20/scores.xml
       <tag>#Witch</tag>
     </tags>
   </daily>
-  <daily rank="639">
+  <daily rank="642">
     <title>206: Misaki Mifune 🏎️🏁</title>
     <post-url>https://zine.trevorion.io/20250725-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/206.png</published-image-url>
@@ -20803,7 +20896,7 @@ permalink: /top20/scores.xml
       <tag>#TeamMachStar</tag>
     </tags>
   </daily>
-  <daily rank="640">
+  <daily rank="643">
     <title>208: The Mugshot 🚨🖤</title>
     <post-url>https://zine.trevorion.io/20250727-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/208.png</published-image-url>
@@ -20834,7 +20927,7 @@ permalink: /top20/scores.xml
       <tag>#TearStreaked</tag>
     </tags>
   </daily>
-  <daily rank="641">
+  <daily rank="644">
     <title>566: Poolside 🍹📘</title>
     <post-url>https://zine.trevorion.io/20260720-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/07/566-Poolside-🍹📘.png</published-image-url>
@@ -20868,7 +20961,7 @@ permalink: /top20/scores.xml
       <tag>#Swimsuit</tag>
     </tags>
   </daily>
-  <daily rank="642">
+  <daily rank="645">
     <title>298: Wristwatch 🕰️☕</title>
     <post-url>https://zine.trevorion.io/20251025-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/10/298-Wristwatch-🕰️☕.png</published-image-url>
@@ -20902,7 +20995,38 @@ permalink: /top20/scores.xml
       <tag>#Vintage</tag>
     </tags>
   </daily>
-  <daily rank="643">
+  <daily rank="646">
+    <title>013: Tomorrow 🌆🌳</title>
+    <post-url>https://zine.trevorion.io/20250113-1/</post-url>
+    <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/013.png</published-image-url>
+    <published>2025-01-13T11:30:00+00:00</published>
+    <artistic-merit>64.50</artistic-merit>
+    <theme-appeal>3.88</theme-appeal>
+    <reasoning>Whole-archive visual review: impact 7/10, style 6/10, story 5/10, originality 7/10. Related subjects: history. Other dimensions are rubric-based estimates.</reasoning>
+    <review-basis>Published Zine Sitemap mosaic contact-sheet image, 225x150; full-size source verification required to audit fine execution detail</review-basis>
+    <artistic-criteria>
+      <criterion name="visual_impact" weight-percent="20" assessment="individual-visual-review">7</criterion>
+      <criterion name="style" weight-percent="15" assessment="individual-visual-review">6</criterion>
+      <criterion name="story" weight-percent="15" assessment="individual-visual-review">5</criterion>
+      <criterion name="originality" weight-percent="15" assessment="individual-visual-review">7</criterion>
+      <criterion name="execution" weight-percent="15" assessment="calculated-estimate">6.5</criterion>
+      <criterion name="editorial_value" weight-percent="10" assessment="calculated-estimate">7.5</criterion>
+      <criterion name="zine_identity" weight-percent="5" assessment="calculated-estimate">6</criterion>
+      <criterion name="presentation_clarity" weight-percent="5" assessment="calculated-estimate">6.5</criterion>
+    </artistic-criteria>
+    <theme-criteria>
+      <criterion name="reach">3.5</criterion>
+      <criterion name="recognition">3.5</criterion>
+      <criterion name="cross_audience">4</criterion>
+      <criterion name="evergreen">4.5</criterion>
+    </theme-criteria>
+    <tags>
+      <tag>#FuturisticCity</tag>
+      <tag>#GreenArchitecture</tag>
+      <tag>#UrbanUtopia</tag>
+    </tags>
+  </daily>
+  <daily rank="647">
     <title>091: The Tryst ❤️‍🔥🌃</title>
     <post-url>https://zine.trevorion.io/20250401-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/091.png</published-image-url>
@@ -20933,7 +21057,7 @@ permalink: /top20/scores.xml
       <tag>#Romantic</tag>
     </tags>
   </daily>
-  <daily rank="644">
+  <daily rank="648">
     <title>024: Sword ⚔️🗡️</title>
     <post-url>https://zine.trevorion.io/20250124-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/024.png</published-image-url>
@@ -20964,7 +21088,7 @@ permalink: /top20/scores.xml
       <tag>#WeaponArt</tag>
     </tags>
   </daily>
-  <daily rank="645">
+  <daily rank="649">
     <title>059: Old Boots 👢🪵</title>
     <post-url>https://zine.trevorion.io/20250228-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/059.png</published-image-url>
@@ -20995,7 +21119,7 @@ permalink: /top20/scores.xml
       <tag>#WornLeather</tag>
     </tags>
   </daily>
-  <daily rank="646">
+  <daily rank="650">
     <title>089: Badminton 🏸👟</title>
     <post-url>https://zine.trevorion.io/20250330-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/089.png</published-image-url>
@@ -21026,7 +21150,7 @@ permalink: /top20/scores.xml
       <tag>#RacketSport</tag>
     </tags>
   </daily>
-  <daily rank="647">
+  <daily rank="651">
     <title>168: Mobile Bunker 🛡️🚛</title>
     <post-url>https://zine.trevorion.io/20250617-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/168.png</published-image-url>
@@ -21057,7 +21181,7 @@ permalink: /top20/scores.xml
       <tag>#PostApocalyptic</tag>
     </tags>
   </daily>
-  <daily rank="648">
+  <daily rank="652">
     <title>346: Campfire 🔥🏕️</title>
     <post-url>https://zine.trevorion.io/20251212-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/346-Campfire-🔥🏕️.png</published-image-url>
@@ -21090,7 +21214,7 @@ permalink: /top20/scores.xml
       <tag>#LogCabin</tag>
     </tags>
   </daily>
-  <daily rank="649">
+  <daily rank="653">
     <title>374: Rush Hour 🚇✨</title>
     <post-url>https://zine.trevorion.io/20260109-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/374-Rush-Hour-🚇✨.png</published-image-url>
@@ -21123,7 +21247,7 @@ permalink: /top20/scores.xml
       <tag>#UrbanRhythm</tag>
     </tags>
   </daily>
-  <daily rank="650">
+  <daily rank="654">
     <title>042: Samurai 🗡️🏯</title>
     <post-url>https://zine.trevorion.io/20250211-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/042.png</published-image-url>
@@ -21154,7 +21278,7 @@ permalink: /top20/scores.xml
       <tag>#WarriorCode</tag>
     </tags>
   </daily>
-  <daily rank="651">
+  <daily rank="655">
     <title>069: The Driver 🏎️💨</title>
     <post-url>https://zine.trevorion.io/20250310-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/069.png</published-image-url>
@@ -21185,7 +21309,7 @@ permalink: /top20/scores.xml
       <tag>#TrackLife</tag>
     </tags>
   </daily>
-  <daily rank="652">
+  <daily rank="656">
     <title>159: Stagecoach 🐎🧳</title>
     <post-url>https://zine.trevorion.io/20250608-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/159.png</published-image-url>
@@ -21216,7 +21340,7 @@ permalink: /top20/scores.xml
       <tag>#ForestPath</tag>
     </tags>
   </daily>
-  <daily rank="653">
+  <daily rank="657">
     <title>316: Tarxien Doughnuts 🍩👩🏻‍🍳</title>
     <post-url>https://zine.trevorion.io/20251112-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/11/316-Tarxien-Doughnuts-🍩👩🏻‍🍳.png</published-image-url>
@@ -21248,7 +21372,7 @@ permalink: /top20/scores.xml
       <tag>#SugarDusted</tag>
     </tags>
   </daily>
-  <daily rank="654">
+  <daily rank="658">
     <title>408: Burger Meal 🍔🥤</title>
     <post-url>https://zine.trevorion.io/20260212-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/408-Burger-Meal-🍔🥤.png</published-image-url>
@@ -21282,7 +21406,7 @@ permalink: /top20/scores.xml
       <tag>#Soda</tag>
     </tags>
   </daily>
-  <daily rank="655">
+  <daily rank="659">
     <title>043: Processor War 🖥️⚔️</title>
     <post-url>https://zine.trevorion.io/20250212-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/043.png</published-image-url>
@@ -21313,7 +21437,7 @@ permalink: /top20/scores.xml
       <tag>#TechBattle</tag>
     </tags>
   </daily>
-  <daily rank="656">
+  <daily rank="660">
     <title>123: Paper Boat 📰⛵️</title>
     <post-url>https://zine.trevorion.io/20250503-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/123.png</published-image-url>
@@ -21344,7 +21468,7 @@ permalink: /top20/scores.xml
       <tag>#RainyDay</tag>
     </tags>
   </daily>
-  <daily rank="657">
+  <daily rank="661">
     <title>166: Yuke Feldio 🧙🍀</title>
     <post-url>https://zine.trevorion.io/20250615-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/166.png</published-image-url>
@@ -21375,7 +21499,7 @@ permalink: /top20/scores.xml
       <tag>#RedMage</tag>
     </tags>
   </daily>
-  <daily rank="658">
+  <daily rank="662">
     <title>184: Midori R. Kurokawa ☕💎</title>
     <post-url>https://zine.trevorion.io/20250703-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/184.png</published-image-url>
@@ -21406,7 +21530,7 @@ permalink: /top20/scores.xml
       <tag>#MagicalJewelry</tag>
     </tags>
   </daily>
-  <daily rank="659">
+  <daily rank="663">
     <title>380: Bariatric Bed 🏥🪟</title>
     <post-url>https://zine.trevorion.io/20260115-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/01/380-Bariatric-Bed-🏥🪟.png</published-image-url>
@@ -21439,7 +21563,7 @@ permalink: /top20/scores.xml
       <tag>#Minimalism</tag>
     </tags>
   </daily>
-  <daily rank="660">
+  <daily rank="664">
     <title>454: Hospital 🌙🏥</title>
     <post-url>https://zine.trevorion.io/20260330-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/04/454-Hospital-🌙🏥.png</published-image-url>
@@ -21472,7 +21596,7 @@ permalink: /top20/scores.xml
       <tag>#Wheelchair</tag>
     </tags>
   </daily>
-  <daily rank="661">
+  <daily rank="665">
     <title>335: Western Whip Snake 🌿🐍</title>
     <post-url>https://zine.trevorion.io/20251201-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/12/335-Western-Whip-Snake-🌿🐍.png</published-image-url>
@@ -21505,7 +21629,7 @@ permalink: /top20/scores.xml
       <tag>#SerpIswed</tag>
     </tags>
   </daily>
-  <daily rank="662">
+  <daily rank="666">
     <title>073: And here we go… 🏎️🏁</title>
     <post-url>https://zine.trevorion.io/20250314-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/073.png</published-image-url>
@@ -21537,7 +21661,7 @@ permalink: /top20/scores.xml
       <tag>#SeasonStart</tag>
     </tags>
   </daily>
-  <daily rank="663">
+  <daily rank="667">
     <title>093: Kuroe Yamada 🖤🍙</title>
     <post-url>https://zine.trevorion.io/20250403-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/093.png</published-image-url>
@@ -21568,7 +21692,7 @@ permalink: /top20/scores.xml
       <tag>#Future</tag>
     </tags>
   </daily>
-  <daily rank="664">
+  <daily rank="668">
     <title>027: Labrador 🐕💛</title>
     <post-url>https://zine.trevorion.io/20250127-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/027.png</published-image-url>
@@ -21599,7 +21723,7 @@ permalink: /top20/scores.xml
       <tag>#GoldenCoat</tag>
     </tags>
   </daily>
-  <daily rank="665">
+  <daily rank="669">
     <title>💻 HTTP 400: “Bad Request” status code ⚠️</title>
     <post-url>https://zine.trevorion.io/20260204-2/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/400-Special-HTTP-400-💻⚠️.png</published-image-url>
@@ -21632,7 +21756,7 @@ permalink: /top20/scores.xml
       <tag>#RequestFailed</tag>
     </tags>
   </daily>
-  <daily rank="666">
+  <daily rank="670">
     <title>034: Future Grok 🤖🚀</title>
     <post-url>https://zine.trevorion.io/20250203-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/034.png</published-image-url>
@@ -21663,7 +21787,7 @@ permalink: /top20/scores.xml
       <tag>#TechVision</tag>
     </tags>
   </daily>
-  <daily rank="667">
+  <daily rank="671">
     <title>107: The Truck 🚛🌆</title>
     <post-url>https://zine.trevorion.io/20250417-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/107.png</published-image-url>
@@ -21694,7 +21818,7 @@ permalink: /top20/scores.xml
       <tag>#Survival</tag>
     </tags>
   </daily>
-  <daily rank="668">
+  <daily rank="672">
     <title>154: Crimson Tide 🗡️🌅</title>
     <post-url>https://zine.trevorion.io/20250603-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/154.png</published-image-url>
@@ -21725,7 +21849,7 @@ permalink: /top20/scores.xml
       <tag>#WarriorMaiden</tag>
     </tags>
   </daily>
-  <daily rank="669">
+  <daily rank="673">
     <title>180: The Dice 🎲🎯</title>
     <post-url>https://zine.trevorion.io/20250629-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/180.png</published-image-url>
@@ -21756,7 +21880,7 @@ permalink: /top20/scores.xml
       <tag>#RollToWin</tag>
     </tags>
   </daily>
-  <daily rank="670">
+  <daily rank="674">
     <title>038: Liquor 🥃🍷</title>
     <post-url>https://zine.trevorion.io/20250207-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/038.png</published-image-url>
@@ -21787,7 +21911,7 @@ permalink: /top20/scores.xml
       <tag>#Spirits</tag>
     </tags>
   </daily>
-  <daily rank="671">
+  <daily rank="675">
     <title>007: Knight 🛡️🧥</title>
     <post-url>https://zine.trevorion.io/20250107-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/08/7-Knight-🛡️🧥.png</published-image-url>
@@ -21818,7 +21942,7 @@ permalink: /top20/scores.xml
       <tag>#Protector</tag>
     </tags>
   </daily>
-  <daily rank="672">
+  <daily rank="676">
     <title>065: Hot Dog 🌭🥤</title>
     <post-url>https://zine.trevorion.io/20250306-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/065.png</published-image-url>
@@ -21849,7 +21973,7 @@ permalink: /top20/scores.xml
       <tag>#StreetFood</tag>
     </tags>
   </daily>
-  <daily rank="673">
+  <daily rank="677">
     <title>005: Latest Insanity 💻💸</title>
     <post-url>https://zine.trevorion.io/20250105-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/01/5-Latest-Insanity-💻💸.png</published-image-url>
@@ -21880,7 +22004,7 @@ permalink: /top20/scores.xml
       <tag>#TechLust</tag>
     </tags>
   </daily>
-  <daily rank="674">
+  <daily rank="678">
     <title>087: The Boss 😎👨🏻‍💼</title>
     <post-url>https://zine.trevorion.io/20250328-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/087.png</published-image-url>
@@ -21911,7 +22035,7 @@ permalink: /top20/scores.xml
       <tag>#Leadership</tag>
     </tags>
   </daily>
-  <daily rank="675">
+  <daily rank="679">
     <title>011: Doomsday 🤖💀</title>
     <post-url>https://zine.trevorion.io/20250111-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/01/11-Doomsday-🤖💀.png</published-image-url>
@@ -21942,7 +22066,7 @@ permalink: /top20/scores.xml
       <tag>#PostHuman</tag>
     </tags>
   </daily>
-  <daily rank="676">
+  <daily rank="680">
     <title>114: Happy Birthday 🎉🎂</title>
     <post-url>https://zine.trevorion.io/20250424-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/114.png</published-image-url>
@@ -21973,7 +22097,7 @@ permalink: /top20/scores.xml
       <tag>#Party</tag>
     </tags>
   </daily>
-  <daily rank="677">
+  <daily rank="681">
     <title>120: Wind Chimes 🎐🇲🇹</title>
     <post-url>https://zine.trevorion.io/20250430-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/120.png</published-image-url>
@@ -22004,7 +22128,7 @@ permalink: /top20/scores.xml
       <tag>#WindChimes</tag>
     </tags>
   </daily>
-  <daily rank="678">
+  <daily rank="682">
     <title>021: Noah 🌧️🚢</title>
     <post-url>https://zine.trevorion.io/20250121-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/021.png</published-image-url>
@@ -22035,7 +22159,7 @@ permalink: /top20/scores.xml
       <tag>#SeaLover</tag>
     </tags>
   </daily>
-  <daily rank="679">
+  <daily rank="683">
     <title>000: USS Grok 🛸🌌</title>
     <post-url>https://zine.trevorion.io/20250101-0/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/000.png</published-image-url>
@@ -22066,7 +22190,7 @@ permalink: /top20/scores.xml
       <tag>#Starship</tag>
     </tags>
   </daily>
-  <daily rank="680">
+  <daily rank="684">
     <title>017: Those ASML shares … 📈🏭</title>
     <post-url>https://zine.trevorion.io/20250117-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/017.png</published-image-url>
@@ -22097,7 +22221,7 @@ permalink: /top20/scores.xml
       <tag>#StockMarket</tag>
     </tags>
   </daily>
-  <daily rank="681">
+  <daily rank="685">
     <title>035: Manga 📖🖊️</title>
     <post-url>https://zine.trevorion.io/20250204-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/035.png</published-image-url>
@@ -22128,7 +22252,7 @@ permalink: /top20/scores.xml
       <tag>#Shelf</tag>
     </tags>
   </daily>
-  <daily rank="682">
+  <daily rank="686">
     <title>116: Pastizzi 👩‍🍳🇲🇹</title>
     <post-url>https://zine.trevorion.io/20250426-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/116.png</published-image-url>
@@ -22161,7 +22285,7 @@ permalink: /top20/scores.xml
       <tag>#Snack</tag>
     </tags>
   </daily>
-  <daily rank="683">
+  <daily rank="687">
     <title>001: Back in the day 🎣🌊</title>
     <post-url>https://zine.trevorion.io/20250101-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/01/1-Back-in-the-day.png</published-image-url>
@@ -22192,7 +22316,7 @@ permalink: /top20/scores.xml
       <tag>#SeaSide</tag>
     </tags>
   </daily>
-  <daily rank="684">
+  <daily rank="688">
     <title>056: Tablet 📱💻</title>
     <post-url>https://zine.trevorion.io/20250225-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/056.png</published-image-url>
@@ -22223,7 +22347,7 @@ permalink: /top20/scores.xml
       <tag>#Touchscreen</tag>
     </tags>
   </daily>
-  <daily rank="685">
+  <daily rank="689">
     <title>029: Spaghetti 🍝🍅</title>
     <post-url>https://zine.trevorion.io/20250129-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/029.png</published-image-url>
@@ -22254,7 +22378,7 @@ permalink: /top20/scores.xml
       <tag>#PastaLovers</tag>
     </tags>
   </daily>
-  <daily rank="686">
+  <daily rank="690">
     <title>047: Pizza 🍕🔥</title>
     <post-url>https://zine.trevorion.io/20250216-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/047.png</published-image-url>
@@ -22285,7 +22409,7 @@ permalink: /top20/scores.xml
       <tag>#ItalianCuisine</tag>
     </tags>
   </daily>
-  <daily rank="687">
+  <daily rank="691">
     <title>025: Golf ⛳🏌️</title>
     <post-url>https://zine.trevorion.io/20250125-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/025.png</published-image-url>
@@ -22316,7 +22440,7 @@ permalink: /top20/scores.xml
       <tag>#SportsLife</tag>
     </tags>
   </daily>
-  <daily rank="688">
+  <daily rank="692">
     <title>113: Death Note 📖💀</title>
     <post-url>https://zine.trevorion.io/20250423-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/113.png</published-image-url>
@@ -22347,7 +22471,7 @@ permalink: /top20/scores.xml
       <tag>#Supernatural</tag>
     </tags>
   </daily>
-  <daily rank="689">
+  <daily rank="693">
     <title>003: Missing the glory days! ⚽🏆</title>
     <post-url>https://zine.trevorion.io/20250103-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/01/3-Missing-the-glory-days-⚽🏆.png</published-image-url>
@@ -22378,7 +22502,7 @@ permalink: /top20/scores.xml
       <tag>#TrebleEra</tag>
     </tags>
   </daily>
-  <daily rank="690">
+  <daily rank="694">
     <title>006: Foot Soldier ⚔️🔥</title>
     <post-url>https://zine.trevorion.io/20250106-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/08/6-Foot-Soldier-⚔️🔥.png</published-image-url>
@@ -22409,7 +22533,7 @@ permalink: /top20/scores.xml
       <tag>#History</tag>
     </tags>
   </daily>
-  <daily rank="691">
+  <daily rank="695">
     <title>058: Old Petrol Station ⛽🏚️</title>
     <post-url>https://zine.trevorion.io/20250227-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/058.png</published-image-url>
@@ -22440,7 +22564,38 @@ permalink: /top20/scores.xml
       <tag>#Roadside</tag>
     </tags>
   </daily>
-  <daily rank="692">
+  <daily rank="696">
+    <title>015: Doctor🧑‍⚕️🩺</title>
+    <post-url>https://zine.trevorion.io/20250115-1/</post-url>
+    <published-image-url>https://zine.trevorion.io/wp-content/uploads/2026/02/015.png</published-image-url>
+    <published>2025-01-15T11:30:00+00:00</published>
+    <artistic-merit>54.00</artistic-merit>
+    <theme-appeal>4.25</theme-appeal>
+    <reasoning>Whole-archive visual review: impact 6/10, style 5/10, story 5/10, originality 5/10. Related subjects: anime. Other dimensions are rubric-based estimates.</reasoning>
+    <review-basis>Published Zine Sitemap mosaic contact-sheet image, 225x150; full-size source verification required to audit fine execution detail</review-basis>
+    <artistic-criteria>
+      <criterion name="visual_impact" weight-percent="20" assessment="individual-visual-review">6</criterion>
+      <criterion name="style" weight-percent="15" assessment="individual-visual-review">5</criterion>
+      <criterion name="story" weight-percent="15" assessment="individual-visual-review">5</criterion>
+      <criterion name="originality" weight-percent="15" assessment="individual-visual-review">5</criterion>
+      <criterion name="execution" weight-percent="15" assessment="calculated-estimate">5.5</criterion>
+      <criterion name="editorial_value" weight-percent="10" assessment="calculated-estimate">6</criterion>
+      <criterion name="zine_identity" weight-percent="5" assessment="calculated-estimate">5</criterion>
+      <criterion name="presentation_clarity" weight-percent="5" assessment="calculated-estimate">5.5</criterion>
+    </artistic-criteria>
+    <theme-criteria>
+      <criterion name="reach">4.5</criterion>
+      <criterion name="recognition">4.5</criterion>
+      <criterion name="cross_audience">4</criterion>
+      <criterion name="evergreen">4</criterion>
+    </theme-criteria>
+    <tags>
+      <tag>#AnimeDoctor</tag>
+      <tag>#LabTechnician</tag>
+      <tag>#SmartGlassesGuy</tag>
+    </tags>
+  </daily>
+  <daily rank="697">
     <title>004: Gamer Forever! 🕶️🎮</title>
     <post-url>https://zine.trevorion.io/20250104-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/01/4-Gamer-Forever-🕶️🎮-1.png</published-image-url>
@@ -22471,7 +22626,7 @@ permalink: /top20/scores.xml
       <tag>#IntrovertLife</tag>
     </tags>
   </daily>
-  <daily rank="693">
+  <daily rank="698">
     <title>002: How it all began 📺🏎️</title>
     <post-url>https://zine.trevorion.io/20250102-1/</post-url>
     <published-image-url>https://zine.trevorion.io/wp-content/uploads/2025/01/2-How-it-all-began-📺🏎️.png</published-image-url>
