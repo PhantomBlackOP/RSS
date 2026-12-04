@@ -1,0 +1,73 @@
+name: Daily visual review contact sheets
+on:
+  workflow_dispatch:
+    inputs:
+      month:
+        description: Month (YYYY-MM)
+        required: true
+        default: '2026-11'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-review-sheets.yml'
+permissions:
+  contents: read
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests pillow
+      - name: Fetch canonical published artwork previews
+        env:
+          MONTH: ${{ inputs.month || '2026-11' }}
+        run: |
+          python - <<'PY'
+          import os, io, re, json, time, requests, xml.etree.ElementTree as ET
+          from PIL import Image, ImageDraw
+          from pathlib import Path
+          month=os.environ['MONTH']
+          assert re.fullmatch(r'\d{4}-\d{2}',month)
+          session=requests.Session()
+          session.headers['User-Agent']='Mozilla/5.0 (compatible; ZineVisualReview/1.0)'
+          ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9','m':'https://sitemap.trevorion.io/ns/meta'}
+          r=session.get(f'https://sitemap.trevorion.io/zine/archive/{month}.xml',timeout=30)
+          r.raise_for_status()
+          rows=[]
+          for node in ET.fromstring(r.content).findall('s:url',ns):
+              get=lambda name: node.findtext(name,namespaces=ns)
+              if get('m:category')=='Daily':
+                  rows.append(dict(url=get('s:loc'),title=get('m:title'),image_url=get('m:og_image'),preview=get('m:thumbnail_image') or get('m:mosaic_image')))
+          assert rows
+          rows.sort(key=lambda x:x['url'])
+          out=Path('review-sheets');out.mkdir()
+          failures=[]
+          for start in range(0,len(rows),6):
+              batch=rows[start:start+6]
+              sheet=Image.new('RGB',(960,((len(batch)+1)//2)*350),'#12151c')
+              draw=ImageDraw.Draw(sheet)
+              for i,row in enumerate(batch):
+                  x=(i%2)*480;y=(i//2)*350
+                  try:
+                      response=session.get(row['preview'],timeout=20)
+                      response.raise_for_status()
+                      im=Image.open(io.BytesIO(response.content)).convert('RGB')
+                      im.thumbnail((470,320))
+                      sheet.paste(im,(x+(480-im.width)//2,y+22))
+                      draw.text((x+8,y+5),row['title'].split(':')[0],fill='white')
+                  except Exception as e:
+                      failures.append({'url':row['url'],'error':str(e)})
+                      draw.text((x+8,y+20),row['title'].split(':')[0]+' UNAVAILABLE',fill='red')
+                  time.sleep(.15)
+              sheet.save(out/f'sheet-{start//6+1:02}.jpg',quality=93)
+          (out/'inventory.json').write_text(json.dumps({'month':month,'rows':rows,'failures':failures},ensure_ascii=False,indent=2))
+          print(f'{len(rows)} entries; {len(failures)} failures')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: daily-review-sheets
+          path: review-sheets/
+          retention-days: 7
