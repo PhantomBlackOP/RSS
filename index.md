@@ -22,12 +22,12 @@ show_title: false
 <section aria-labelledby="recent-title">
  <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All Dailies →</a></div>
  <div class="recent-art">
+<a href="https://zine.trevorion.io/20261203-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>702: Jingle Bells 🔔🎄</span></a>
 <a href="https://zine.trevorion.io/20261202-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-960x640.png" alt="" loading="lazy" decoding="async"><span>701: Hot Chocolate ☕🍫</span></a>
 <a href="https://zine.trevorion.io/20261201-8/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-BMW-700-Coupe-🚗🏔️-960x640.png" alt="" loading="lazy" decoding="async"><span>700: BMW 700 Coupé 🚗🏔️</span></a>
 <a href="https://zine.trevorion.io/20261201-7/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Seventh-Hokage-🍥🍃-960x640.png" alt="" loading="lazy" decoding="async"><span>700: The Seventh Hokage 🍥🍃</span></a>
 <a href="https://zine.trevorion.io/20261201-6/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-The-Song-of-God-🪷📿-960x640.png" alt="" loading="lazy" decoding="async"><span>700: The Song of God 🪷📿</span></a>
 <a href="https://zine.trevorion.io/20261201-5/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-Shinkansen-N700S-🚅🗻-960x640.png" alt="" loading="lazy" decoding="async"><span>700: Shinkansen N700S 🚅🗻</span></a>
-<a href="https://zine.trevorion.io/20261201-4/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-Divine-Empress-👑🐉-960x640.png" alt="" loading="lazy" decoding="async"><span>700: Divine Empress 👑🐉</span></a>
 </div>
 </section>
 <nav class="feed-strip" aria-label="RSS subscriptions">
