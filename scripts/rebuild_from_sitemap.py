@@ -15,6 +15,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
+from email.utils import format_datetime
 from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
@@ -48,6 +49,7 @@ class Entry:
     thumbnail: str | None
     mosaic: str | None
     tags: tuple[str, ...]
+    modified: datetime | None = None
 
 
 def read_xml(url: str) -> ET.Element:
@@ -90,6 +92,7 @@ def gather() -> list[Entry]:
                 link = value(node, SM + "loc")
                 title = value(node, META + "title")
                 published = value(node, META + "published")
+                modified = value(node, SM + "lastmod")
                 category = value(node, META + "category")
                 image_url = value(node, META + "og_image")
                 thumbnail_url = value(node, META + "thumbnail_image")
@@ -113,12 +116,16 @@ def gather() -> list[Entry]:
                     published_dt = datetime.fromisoformat(published.replace("Z", "+00:00"))
                     if published_dt.tzinfo is None:
                         published_dt = published_dt.replace(tzinfo=timezone.utc)
+                    modified_dt = datetime.fromisoformat(modified.replace("Z", "+00:00")) if modified else published_dt
+                    if modified_dt.tzinfo is None:
+                        modified_dt = modified_dt.replace(tzinfo=timezone.utc)
+                    modified_dt = max(published_dt, modified_dt)
                     tags = tuple(json.loads(raw_tags)) if raw_tags else ()
                     if not isinstance(tags, tuple) or any(not isinstance(t, str) for t in tags):
                         raise ValueError("Malformed tag metadata")
                 except (ValueError, TypeError) as exc:
                     raise ValueError(f"Invalid metadata for {link}: {exc}") from exc
-                entry = Entry(link, title, published_dt, category, image_url or None, thumbnail_url or None, mosaic_url or None, tags)
+                entry = Entry(link, title, published_dt, category, image_url or None, thumbnail_url or None, mosaic_url or None, tags, modified_dt)
                 prior = result.get(link)
                 if prior and prior != entry:
                     raise ValueError(f"Conflicting duplicate post URL: {link}")
@@ -393,6 +400,54 @@ def generate(entries: list[Entry]) -> dict[Path, str]:
     return outputs
 
 
+def google_rss(entries: list[Entry]) -> str:
+    """RSS 2.0 search feed linking directly to canonical Zine posts."""
+    if not entries:
+        raise ValueError("Cannot create SEO RSS from empty inventory")
+    # Keep at least the 100 most recently changed items and every item
+    # changed within 30 days of the newest source timestamp.
+    ordered = sorted(entries, key=lambda e: (e.modified or e.date, e.url), reverse=True)
+    latest = ordered[0].modified or ordered[0].date
+    cutoff = latest - timedelta(days=30)
+    recent = [e for i, e in enumerate(ordered)
+              if i < 100 or (e.modified or e.date) >= cutoff]
+    atom = "http://www.w3.org/2005/Atom"
+    ET.register_namespace("atom", atom)
+    root = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(root, "channel")
+    ET.SubElement(channel, "title").text = "Trevorion Zine — recent publications"
+    ET.SubElement(channel, "link").text = "https://zine.trevorion.io/"
+    ET.SubElement(channel, "description").text = "Recent and updated individual Zine publications."
+    ET.SubElement(channel, "lastBuildDate").text = format_datetime(latest.astimezone(timezone.utc), usegmt=True)
+    ET.SubElement(channel, f"{{{atom}}}link", {
+        "href": "https://rss.trevorion.io/google.rss",
+        "rel": "self",
+        "type": "application/rss+xml",
+    })
+    for entry in recent:
+        parsed = urlparse(entry.url)
+        if (parsed.scheme != "https" or parsed.netloc != "zine.trevorion.io"
+                or parsed.query or parsed.fragment):
+            raise ValueError(f"Noncanonical SEO RSS URL: {entry.url}")
+        item = ET.SubElement(channel, "item")
+        ET.SubElement(item, "title").text = entry.title
+        ET.SubElement(item, "link").text = entry.url
+        ET.SubElement(item, "guid", isPermaLink="true").text = entry.url
+        ET.SubElement(item, "pubDate").text = format_datetime(
+            (entry.modified or entry.date).astimezone(timezone.utc), usegmt=True)
+        ET.SubElement(item, "category").text = entry.category
+    ET.indent(root, space="  ")
+    content = ET.tostring(root, encoding="utf-8", xml_declaration=True)
+    parsed_root = ET.fromstring(content)
+    links = [node.findtext("link") for node in parsed_root.findall("./channel/item")]
+    if len(links) != len(recent) or len(links) != len(set(links)):
+        raise ValueError("SEO RSS validation failed: missing or duplicate URLs")
+    if len(content) > 52428800 or len(links) > 50000:
+        raise ValueError("SEO RSS exceeds sitemap limits")
+    print(f"SEO google.rss: {len(links)} unique Zine posts")
+    return content.decode("utf-8") + "\n"
+
+
 def write_outputs(outputs: dict[Path, str]) -> None:
     if len(outputs) < 10:
         raise ValueError("Suspiciously few output files; refusing to clean old archives")
@@ -431,13 +486,16 @@ def main() -> int:
     parser.add_argument("--check", action="store_true", help="Validate Sitemap input only; do not write")
     args = parser.parse_args()
     entries = gather()
+    search_feed = google_rss(entries)
     if args.check:
         ratings, outdated = ranked(entries)
         print(f"Sitemap and full-archive scoring passed validation: "
               f"{len(ratings)} reviewed Dailies; {outdated} outdated reviews. "
               "Dry run complete.")
     else:
-        write_outputs(generate(entries))
+        outputs = generate(entries)
+        outputs[Path("google.rss")] = search_feed
+        write_outputs(outputs)
     return 0
 
 
