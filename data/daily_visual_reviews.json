@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "Sitemap published artworks",
-  "source_count": 730,
+  "source_count": 729,
   "rubric_version": "2026-10-12-v2",
   "reviews": [
     {
@@ -1524,18 +1524,6 @@
         "style": 7,
         "story": 6,
         "originality": 5
-      },
-      "visual_review_basis": "Published Zine Sitemap mosaic contact-sheet image, 225x150; full-size source verification required to audit fine execution detail",
-      "editorial_review_status": "provisional AI-assisted visual assessment"
-    },
-    {
-      "url": "https://zine.trevorion.io/papa-pun-5/",
-      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/06/Star-Wars-scaled.jpg",
-      "ratings": {
-        "visual_impact": 7,
-        "style": 6,
-        "story": 6,
-        "originality": 6
       },
       "visual_review_basis": "Published Zine Sitemap mosaic contact-sheet image, 225x150; full-size source verification required to audit fine execution detail",
       "editorial_review_status": "provisional AI-assisted visual assessment"
