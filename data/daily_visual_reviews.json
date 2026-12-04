@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "Sitemap published artworks",
-  "source_count": 669,
+  "source_count": 699,
   "rubric_version": "2026-10-12-v2",
   "reviews": [
     {
@@ -8031,6 +8031,396 @@
       },
       "visual_review_basis": "Published Zine Sitemap mosaic contact-sheet image, 225x150; full-size source verification required to audit fine execution detail",
       "editorial_review_status": "provisional AI-assisted visual assessment"
+    },
+    {
+      "url": "https://zine.trevorion.io/20261101-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/670-Restless-Spirit-🪦🏛️.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 9,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Moonlit mausoleum frames a luminous ghost; strong narrative atmosphere."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261102-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/671-Haunted-Manor-🏚️🌕.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 7.5,
+        "originality": 8
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Symmetrical Gothic mansion and fog create a readable eerie silhouette."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261103-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/672-Black-Seadevil-🐟🌑.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 8.5,
+        "story": 6.5,
+        "originality": 8
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Bioluminescent lure and teeth are dramatic but isolated subject offers limited narrative."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261104-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/673-Leopard-2A8-🐆🛡.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 8.5,
+        "story": 8,
+        "originality": 7
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Dynamic mud spray and heavy vehicle convey movement; conventional battlefield framing."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261105-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/674-Lady-Melantha-Sapphyros-💙🌹.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 7.5,
+        "originality": 8
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Rich blue costume and classical interior establish character and status."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261106-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/675-La-Resistance-☕🥀.png",
+      "ratings": {
+        "visual_impact": 9.5,
+        "style": 9.5,
+        "story": 9.5,
+        "originality": 9
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Warm café foreground against occupying soldiers conveys historical tension and a plausible story."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261107-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/676-A-World-of-Wonder-🌍🗺️-1.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 9,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Child's wonder and antique globe create a clear discovery narrative."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261108-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/677-Bike-Trail-🚵‍♀️🏔.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 8.5,
+        "story": 8,
+        "originality": 7.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Bright alpine trail and cyclist give a strong scenic action image."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261109-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/678-Corporate-Heir-🖤🌇.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 8,
+        "originality": 7.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Sunset skyline and solitary suited figure suggest an inward-looking character."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261110-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/679-Awaiting-Departure-✈💕.png",
+      "ratings": {
+        "visual_impact": 8,
+        "style": 8.5,
+        "story": 8.5,
+        "originality": 7
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Seated companions converse naturally, familiar airport setting."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261111-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/680-Shield-of-Isis-🛡️☀️.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Egyptian warrior with shield against golden ruins makes a strong heroic tableau."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261112-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/681-Lone-Star-Belle-🤠🐎.png",
+      "ratings": {
+        "visual_impact": 8,
+        "style": 8.5,
+        "story": 7.5,
+        "originality": 7
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Ranch scenery and relaxed pose establish place, conventional portrait."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261113-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/682-Silver-Enchantment-✨🥂.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8,
+        "originality": 8
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Ornate gala dresses and chandelier light create a coherent fashion scene."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261114-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/683-Igloo-❄️🧭.png",
+      "ratings": {
+        "visual_impact": 8,
+        "style": 8.5,
+        "story": 8,
+        "originality": 8
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Expedition figure beside carefully rendered snow shelter illustrates scale and context."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261115-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/684-Golden-Strings-🎶🪉.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Harpist and golden instrument form an elegant warm concert composition."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261116-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/685-Red-Orbit-🪀☀️.png",
+      "ratings": {
+        "visual_impact": 8,
+        "style": 8.5,
+        "story": 8,
+        "originality": 8
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Yo-yo gesture gives a simple action-focused character study."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261117-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/686-Jukebox-Serenade-🎶💿.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Glowing retro jukebox and woman in period dress suggest nostalgic musical moment."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261118-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/687-Golden-Twist-🥨☀.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 8.5,
+        "story": 6.5,
+        "originality": 7
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Distinctive glossy salted pretzel, strong still life with little narrative."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261119-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/688-The-Bookmobile-📚🚌.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 9.5,
+        "originality": 9.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Open bookmobile doors frame a reader and shelves against a sunlit community square."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261120-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/689-Matryoshka-🪆🌻.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 7.5,
+        "originality": 8
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Descending nesting dolls and decorative folk patterns give clear subject identity."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261121-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/690-Eastern-Rosella-🦜🌿.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 7,
+        "originality": 7.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Vivid plumage against subdued natural woodland background."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261122-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/691-Indigo-Welcome-🏮🌸.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 9,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Shopkeeper lifting indigo noren provides an inviting gesture and layered setting."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261123-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/692-Garden-Stroll-🌸🌿.png",
+      "ratings": {
+        "visual_impact": 8,
+        "style": 8.5,
+        "story": 7,
+        "originality": 7
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Garden path and floral arches support a familiar walking portrait."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261124-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/693-Baihe-Tuanshan-百合團扇-🪭🌸.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9.5,
+        "story": 7.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Muted floral fan and qipao make a finely balanced cultural portrait."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261125-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/694-Cryogenic-Stasis-❄️🧬.png",
+      "ratings": {
+        "visual_impact": 9.5,
+        "style": 9,
+        "story": 9,
+        "originality": 9
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Frosted diagonal cryopod and blue lighting suggest suspended life and science fiction."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261126-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/695-Clapperboard-🎬🎥.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 9,
+        "originality": 9
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Foreground film slate and waiting actor establish filmmaking within the image."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261127-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/696-Crimson-Crossing-☔🚦.png",
+      "ratings": {
+        "visual_impact": 9.5,
+        "style": 9.5,
+        "story": 9.5,
+        "originality": 9.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Overhead geometry, wet reflections and a vivid lone red umbrella form a distinctive, restrained narrative."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261128-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/697-Cocktail-Hour-🍸🖤.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 7.5,
+        "originality": 7.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Bar reflections and warm lighting support a poised solitary portrait."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261129-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/698-Shopping-Spree-🛍️👭.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 8.5,
+        "originality": 7.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Two friends' expressions and shopping bags convey shared enjoyment."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261130-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/11/699-Fiddler-Crab-🦀🌿.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Oversized claw, mudflat burrow and reflection create a lively natural-history scene."
     }
   ]
 }
