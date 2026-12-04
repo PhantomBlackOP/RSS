@@ -25,7 +25,7 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Fetch canonical published artwork previews
         env:
-          MONTH: ${{ inputs.month || '2026-10' }}
+          MONTH: ${{ inputs.month || '2026-12' }}
         run: |
           python - <<'PY'
           import os, io, re, json, time, requests, xml.etree.ElementTree as ET
