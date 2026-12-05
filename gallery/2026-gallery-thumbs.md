@@ -356,3 +356,4 @@
 <a href="https://zine.trevorion.io/20261201-8/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-BMW-700-Coupe-🚗🏔️-225x150.png" alt="700: BMW 700 Coupé 🚗🏔️" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261202-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-225x150.png" alt="701: Hot Chocolate ☕🍫" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261203-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄-225x150.png" alt="702: Jingle Bells 🔔🎄" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261204-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊-225x150.png" alt="703: Mulled Wine 🍷🍊" loading="lazy" style="width:50px;height:auto;"></a>
