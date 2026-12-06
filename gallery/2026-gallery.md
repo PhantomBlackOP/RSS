@@ -7,7 +7,7 @@ show_title: false
 
 # Daily Image Gallery 2026
 
-<p>359 Daily artworks and special editions. Select any image to view its original Zine post.</p>
+<p>360 Daily artworks and special editions. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -369,6 +369,7 @@ show_title: false
 <a href="https://zine.trevorion.io/20261202-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-225x150.png" alt="701: Hot Chocolate ☕🍫" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261203-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄-225x150.png" alt="702: Jingle Bells 🔔🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261204-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊-225x150.png" alt="703: Mulled Wine 🍷🍊" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261205-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄-225x150.png" alt="704: Mince Pie 🥧🎄" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -731,4 +732,5 @@ show_title: false
 <li>701: Hot Chocolate ☕🍫: <a href="https://zine.trevorion.io/20261202-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫.png">Full artwork</a></li>
 <li>702: Jingle Bells 🔔🎄: <a href="https://zine.trevorion.io/20261203-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄.png">Full artwork</a></li>
 <li>703: Mulled Wine 🍷🍊: <a href="https://zine.trevorion.io/20261204-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊.png">Full artwork</a></li>
+<li>704: Mince Pie 🥧🎄: <a href="https://zine.trevorion.io/20261205-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄.png">Full artwork</a></li>
 </ul></details>
