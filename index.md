@@ -9,9 +9,9 @@ show_title: false
 <p class="home-lead">Original Dailies, occasional special editions, news, articles and creative work. A weekly record of the Trevorion Zine, preserved and linked directly to each published post.</p>
 <section class="feature" aria-labelledby="latest-title">
   <div><div class="kicker">Latest weekly digest</div>
-    <h2 id="latest-title">2026 · Week 49</h2>
+    <h2 id="latest-title">2026 · Week 50</h2>
     <p>Published Dailies, stories and highlights from this week.</p></div>
-  <a class="action" href="/2026/11/30/week-49.html">Read latest digest →</a>
+  <a class="action" href="/2026/12/07/week-50.html">Read latest digest →</a>
 </section>
 <section class="portal-grid" aria-label="Browse the Zine RSS archive">
   <a class="portal-card" href="/archive/"><span class="card-icon">▤</span><strong>Weekly archive</strong><span>Browse every digest, newest first.</span></a>
@@ -22,12 +22,12 @@ show_title: false
 <section aria-labelledby="recent-title">
  <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All Dailies →</a></div>
  <div class="recent-art">
+<a href="https://zine.trevorion.io/20261207-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀-960x640.png" alt="" loading="lazy" decoding="async"><span>706: Chocolate Chip Cookie 🍪🎀</span></a>
 <a href="https://zine.trevorion.io/20261206-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/705-Candy-Cane-🍬🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>705: Candy Cane 🍬🎄</span></a>
 <a href="https://zine.trevorion.io/20261205-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>704: Mince Pie 🥧🎄</span></a>
 <a href="https://zine.trevorion.io/20261204-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊-960x640.png" alt="" loading="lazy" decoding="async"><span>703: Mulled Wine 🍷🍊</span></a>
 <a href="https://zine.trevorion.io/20261203-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>702: Jingle Bells 🔔🎄</span></a>
 <a href="https://zine.trevorion.io/20261202-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-960x640.png" alt="" loading="lazy" decoding="async"><span>701: Hot Chocolate ☕🍫</span></a>
-<a href="https://zine.trevorion.io/20261201-8/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/700-BMW-700-Coupe-🚗🏔️-960x640.png" alt="" loading="lazy" decoding="async"><span>700: BMW 700 Coupé 🚗🏔️</span></a>
 </div>
 </section>
 <nav class="feed-strip" aria-label="RSS subscriptions">

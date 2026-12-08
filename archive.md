@@ -7,6 +7,7 @@ show_title: false
 
 # 📚 Weekly Archive
 
+- [2026 Week 50 – Dailies & Highlights](/2026/12/07/week-50.html) (Dec 07, 2026)
 - [2026 Week 49 – Dailies & Highlights](/2026/11/30/week-49.html) (Nov 30, 2026)
 - [2026 Week 48 – Dailies & Highlights](/2026/11/23/week-48.html) (Nov 23, 2026)
 - [2026 Week 47 – Dailies & Highlights](/2026/11/16/week-47.html) (Nov 16, 2026)
