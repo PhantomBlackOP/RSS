@@ -7,7 +7,7 @@ show_title: false
 
 # Daily Image Gallery 2026
 
-<p>362 Daily artworks and special editions. Select any image to view its original Zine post.</p>
+<p>364 Daily artworks and special editions. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -372,6 +372,8 @@ show_title: false
 <a href="https://zine.trevorion.io/20261205-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄-225x150.png" alt="704: Mince Pie 🥧🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261206-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/705-Candy-Cane-🍬🎄-225x150.png" alt="705: Candy Cane 🍬🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261207-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀-225x150.png" alt="706: Chocolate Chip Cookie 🍪🎀" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261208-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂-225x150.png" alt="707: Christmas Elf 🧝🚂" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261209-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-225x150.png" alt="708: Poinsettia 🌺🎄" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -737,4 +739,6 @@ show_title: false
 <li>704: Mince Pie 🥧🎄: <a href="https://zine.trevorion.io/20261205-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄.png">Full artwork</a></li>
 <li>705: Candy Cane 🍬🎄: <a href="https://zine.trevorion.io/20261206-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/705-Candy-Cane-🍬🎄.png">Full artwork</a></li>
 <li>706: Chocolate Chip Cookie 🍪🎀: <a href="https://zine.trevorion.io/20261207-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀.png">Full artwork</a></li>
+<li>707: Christmas Elf 🧝🚂: <a href="https://zine.trevorion.io/20261208-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂.png">Full artwork</a></li>
+<li>708: Poinsettia 🌺🎄: <a href="https://zine.trevorion.io/20261209-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄.png">Full artwork</a></li>
 </ul></details>

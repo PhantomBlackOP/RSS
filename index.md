@@ -22,12 +22,12 @@ show_title: false
 <section aria-labelledby="recent-title">
  <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All Dailies →</a></div>
  <div class="recent-art">
+<a href="https://zine.trevorion.io/20261209-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>708: Poinsettia 🌺🎄</span></a>
+<a href="https://zine.trevorion.io/20261208-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂-960x640.png" alt="" loading="lazy" decoding="async"><span>707: Christmas Elf 🧝🚂</span></a>
 <a href="https://zine.trevorion.io/20261207-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀-960x640.png" alt="" loading="lazy" decoding="async"><span>706: Chocolate Chip Cookie 🍪🎀</span></a>
 <a href="https://zine.trevorion.io/20261206-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/705-Candy-Cane-🍬🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>705: Candy Cane 🍬🎄</span></a>
 <a href="https://zine.trevorion.io/20261205-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>704: Mince Pie 🥧🎄</span></a>
 <a href="https://zine.trevorion.io/20261204-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊-960x640.png" alt="" loading="lazy" decoding="async"><span>703: Mulled Wine 🍷🍊</span></a>
-<a href="https://zine.trevorion.io/20261203-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/702-Jingle-Bells-🔔🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>702: Jingle Bells 🔔🎄</span></a>
-<a href="https://zine.trevorion.io/20261202-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/701-Hot-Chocolate-☕🍫-960x640.png" alt="" loading="lazy" decoding="async"><span>701: Hot Chocolate ☕🍫</span></a>
 </div>
 </section>
 <nav class="feed-strip" aria-label="RSS subscriptions">

@@ -744,4 +744,6 @@ show_title: false
 <a href="https://zine.trevorion.io/20261205-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄-225x150.png" alt="704: Mince Pie 🥧🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261206-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/705-Candy-Cane-🍬🎄-225x150.png" alt="705: Candy Cane 🍬🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261207-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀-225x150.png" alt="706: Chocolate Chip Cookie 🍪🎀" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261208-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂-225x150.png" alt="707: Christmas Elf 🧝🚂" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261209-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-225x150.png" alt="708: Poinsettia 🌺🎄" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
