@@ -7,7 +7,7 @@ show_title: false
 
 # Daily Image Gallery 2026
 
-<p>365 Daily artworks and special editions. Select any image to view its original Zine post.</p>
+<p>366 Daily artworks and special editions. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -375,6 +375,7 @@ show_title: false
 <a href="https://zine.trevorion.io/20261208-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂-225x150.png" alt="707: Christmas Elf 🧝🚂" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261209-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-225x150.png" alt="708: Poinsettia 🌺🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261210-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/709-Christmas-Stocking-🧦🎁-225x150.png" alt="709: Christmas Stocking 🧦🎁" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261211-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨-225x150.png" alt="710: Christmas Ribbon 🎀✨" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -743,4 +744,5 @@ show_title: false
 <li>707: Christmas Elf 🧝🚂: <a href="https://zine.trevorion.io/20261208-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂.png">Full artwork</a></li>
 <li>708: Poinsettia 🌺🎄: <a href="https://zine.trevorion.io/20261209-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄.png">Full artwork</a></li>
 <li>709: Christmas Stocking 🧦🎁: <a href="https://zine.trevorion.io/20261210-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/709-Christmas-Stocking-🧦🎁.png">Full artwork</a></li>
+<li>710: Christmas Ribbon 🎀✨: <a href="https://zine.trevorion.io/20261211-1/">View Daily</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨.png">Full artwork</a></li>
 </ul></details>
