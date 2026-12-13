@@ -19,7 +19,7 @@ All post metadata comes **exclusively from** the public [Trevorion Sitemap](http
 - [Full RSS](https://rss.trevorion.io/full-feed.xml), complete weekly history
 - [Weekly archive](https://rss.trevorion.io/archive/)
 - [Monthly Daily digests](https://rss.trevorion.io/monthly/)
-- [Daily gallery and thumbnail mosaics](https://rss.trevorion.io/gallery/)
+- [Daily and Gallery artwork mosaics](https://rss.trevorion.io/gallery/)
 - [Top 20 Dailies](https://rss.trevorion.io/top20/), based on a **complete 669-artwork first-pass assessment**, using 100-point artistic scoring and separately displayed subject-theme appeal
 - [Full rankings](https://rss.trevorion.io/top20/all/), all scored Dailies with no preliminary shortlist exclusion
 - [Public scoring methodology](https://rss.trevorion.io/top20/methodology/) (HTML) and [all individual scores](https://rss.trevorion.io/top20/scores.xml) (XML)
@@ -30,7 +30,7 @@ Generated source files live in `_posts/`, `monthly/`, `gallery/`, plus `index.md
 
 `.github/workflows/rebuild-rss.yml` executes at **06:00 UTC daily**, after the Sitemap's **03:00 UTC** update. Manual workflow dispatch is also available.
 
-The build performs full validation of all referenced Sitemap monthly XML and audited ranking records before it writes anything. It **requires image metadata for every indexed Daily** and fails closed if a feed is missing, corrupt, inaccessible or incomplete. Rebuilt files are only changed when their content changes.
+The build performs full validation of all referenced Sitemap monthly XML and audited ranking records before it writes anything. It **requires image metadata for every indexed Daily and Gallery artwork** and fails closed if a feed is missing, corrupt, inaccessible or incomplete. Rebuilt files are only changed when their content changes.
 
 ```bash
 python scripts/rebuild_from_sitemap.py --check  # validate, no writes
@@ -43,6 +43,6 @@ No Twitter/X credentials or WordPress credentials are needed.
 
 Created and curated by **Trevor Grech (@Trevorion)**.
 
-## Refresh after a Zine News archive replacement
+## Refresh after a Zine archive or category migration
 
-When the Zine News archive is replaced or posts are removed, run a **full reconciliation** of [PhantomBlackOP/Sitemap](https://github.com/PhantomBlackOP/Sitemap) first. Only after the refreshed Sitemap XML is committed and published should this RSS rebuild run, because RSS reads Sitemap XML exclusively. The normal daily schedule covers routine updates; for an immediate refresh, use the `Rebuild RSS from Sitemap` workflow's manual dispatch. Never rebuild RSS against the obsolete Sitemap dataset.
+When the Zine News archive is replaced, posts are removed or artwork is transferred between Daily and Gallery, run a **full reconciliation** of [PhantomBlackOP/Sitemap](https://github.com/PhantomBlackOP/Sitemap) first. Only after the refreshed Sitemap XML is committed and published should this RSS rebuild run, because RSS reads Sitemap XML exclusively. The normal daily schedule covers routine updates; for an immediate refresh, use the `Rebuild RSS from Sitemap` workflow's manual dispatch. Never rebuild RSS against the obsolete Sitemap dataset.
