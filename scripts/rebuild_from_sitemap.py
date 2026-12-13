@@ -27,9 +27,10 @@ SITEMAP_ROOT = "https://sitemap.trevorion.io"
 SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 META = "{https://sitemap.trevorion.io/ns/meta}"
 IMAGE = "{http://www.google.com/schemas/sitemap-image/1.1}"
-SECTIONS = ("archive", "news", "articles", "comics", "shop")
+SECTIONS = ("archive", "gallery", "news", "articles", "comics", "shop")
 SECTION_HEADERS = {
     "archive": "Dailies",
+    "gallery": "Gallery",
     "news": "News",
     "articles": "Articles",
     "comics": "Comics",
@@ -75,7 +76,7 @@ def gather() -> list[Entry]:
         child_links = [
             value(node, SM + "loc") for node in index.findall(SM + "sitemap")
         ]
-        if not child_links:
+        if not child_links and section != "gallery":
             raise ValueError(f"Missing monthly Sitemap children for {section}")
         for child in child_links:
             parsed = urlparse(child)
@@ -133,20 +134,21 @@ def gather() -> list[Entry]:
 
     entries = sorted(result.values(), key=lambda e: (e.date, e.url))
     dailies = [e for e in entries if e.category == "Daily"]
-    with_images = [e for e in dailies if e.image]
+    artworks = [e for e in entries if e.category in {"Daily", "Gallery"}]
+    with_images = [e for e in artworks if e.image]
     if not dailies:
         raise ValueError("Sitemap contains no published Dailies; refusing to clear archives")
-    ratio = len(with_images) / len(dailies)
+    ratio = len(with_images) / len(artworks)
     if ratio < MIN_GALLERY_IMAGE_COVERAGE:
         raise ValueError(
-            f"Only {len(with_images)}/{len(dailies)} Dailies have Sitemap image "
+            f"Only {len(with_images)}/{len(artworks)} artworks have Sitemap image "
             f"metadata ({ratio:.1%}). Waiting for Sitemap enrichment, not deleting archives."
         )
     if len(entries) < len(dailies):
         raise ValueError("Inconsistent Sitemap post inventory")
     print(f"Verified Sitemap entries: {len(entries)}; Dailies: {len(dailies)}; images: {len(with_images)}")
-    if len(with_images) != len(dailies):
-        print("Missing Daily images: " + ", ".join(e.url for e in dailies if not e.image), file=sys.stderr)
+    if len(with_images) != len(artworks):
+        print("Missing artwork images: " + ", ".join(e.url for e in artworks if not e.image), file=sys.stderr)
     return entries
 
 
@@ -192,8 +194,10 @@ def generate(entries: list[Entry]) -> dict[Path, str]:
     months: dict[str, list[Entry]] = defaultdict(list)
     years: dict[int, list[Entry]] = defaultdict(list)
     weeks: dict[tuple[int, int, date], list[Entry]] = defaultdict(list)
+    artworks = [e for e in entries if e.category in {"Daily", "Gallery"}]
     for entry in dailies:
         months[entry.date.strftime("%Y-%m")].append(entry)
+    for entry in artworks:
         years[entry.date.year].append(entry)
     for entry in entries:
         weeks[week_start(entry)].append(entry)
@@ -226,15 +230,15 @@ def generate(entries: list[Entry]) -> dict[Path, str]:
     for year, rows in sorted(years.items()):
         rows = sorted(rows, key=lambda e: (e.date, e.url))
         outputs[Path(f"gallery/{year}-gallery.md")] = (
-            frontmatter(layout="page", title=f"Daily Images Gallery {year}", permalink=f"/gallery/{year}/")
-            + f"# Daily Image Gallery {year}\n\n"
-            + f"<p>{len(rows)} Daily artworks and special editions. Select any image to view its original Zine post.</p>\n\n"
+            frontmatter(layout="page", title=f"Artwork Gallery {year}", permalink=f"/gallery/{year}/")
+            + f"# Artwork Gallery {year}\n\n"
+            + f"<p>{len(rows)} Daily and Gallery artworks. Select any image to view its original Zine post.</p>\n\n"
             + '<div class="gallery-grid">\n'
             + "\n".join(gallery_html(e) for e in rows if e.image)
             + '\n</div>\n\n'
             + '<details class="archive-list"><summary>Browse all artwork titles</summary><ul>\n'
             + "\n".join(
-                f'<li>{html.escape(daily_label(e))}: <a href="{html.escape(e.url, quote=True)}">View Daily</a>'
+                f'<li>{html.escape(daily_label(e))}: <a href="{html.escape(e.url, quote=True)}">View artwork</a>'
                 + (f' | <a href="{html.escape(e.image, quote=True)}">Full artwork</a>' if e.image else "")
                 + "</li>"
                 for e in rows
@@ -246,13 +250,13 @@ def generate(entries: list[Entry]) -> dict[Path, str]:
         )
 
     outputs[Path("gallery/gallery-thumbs.md")] = (
-        "\n".join(gallery_html(e) for e in dailies if e.image) + "\n"
+        "\n".join(gallery_html(e) for e in artworks if e.image) + "\n"
     )
     outputs[Path("gallery/index.md")] = (
-        frontmatter(layout="page", title="Daily Images Gallery", permalink="/gallery/")
-        + "# 🖼️ Daily Images Gallery\n\n"
+        frontmatter(layout="page", title="Artwork Gallery", permalink="/gallery/")
+        + "# 🖼️ Artwork Gallery\n\n"
         + "\n".join(
-            f"- [{year} Daily artwork mosaic](/gallery/{year}/)"
+            f"- [{year} artwork mosaic](/gallery/{year}/)"
             for year in sorted(years, reverse=True)
         )
         + "\n\n" + '<div class="gallery-grid">\n' + outputs[Path("gallery/gallery-thumbs.md")] + '</div>\n'
@@ -296,7 +300,7 @@ def generate(entries: list[Entry]) -> dict[Path, str]:
         sections = []
         for key in SECTIONS:
             relevant = [e for e in rows if e.category == {
-                "archive": "Daily", "news": "News", "articles": "Articles",
+                "archive": "Daily", "gallery": "Gallery", "news": "News", "articles": "Articles",
                 "comics": "Comics", "shop": "Shop",
             }[key]]
             if not relevant:
@@ -358,13 +362,13 @@ def generate(entries: list[Entry]) -> dict[Path, str]:
         + '  <a class="portal-card" href="/monthly/"><span class="card-icon">▦</span>'
           '<strong>Monthly Dailies</strong><span>Artwork titles, dates, and subjects by month.</span></a>\n'
         + '  <a class="portal-card" href="/gallery/"><span class="card-icon">▧</span>'
-          '<strong>Image gallery</strong><span>See your Dailies and special releases together.</span></a>\n'
+          '<strong>Image gallery</strong><span>See Dailies and Gallery artworks together.</span></a>\n'
         + '  <a class="portal-card" href="/top20/"><span class="card-icon">★</span>'
           '<strong>Top 20 Dailies</strong><span>Published artwork ranked by artistic merit.</span></a>\n'
         + '</section>\n'
         + '<section aria-labelledby="recent-title">\n'
         + ' <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2>'
-          '<a href="/gallery/">All Dailies →</a></div>\n'
+          '<a href="/gallery/">All artwork →</a></div>\n'
         + ' <div class="recent-art">\n' + recent_html + '\n</div>\n'
         + '</section>\n'
         + '<nav class="feed-strip" aria-label="RSS subscriptions">\n'
