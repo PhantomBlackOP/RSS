@@ -1,14 +1,14 @@
 ---
 layout: page
-title: "Daily Images Gallery"
+title: "Artwork Gallery"
 permalink: /gallery/
 show_title: false
 ---
 
-# 🖼️ Daily Images Gallery
+# 🖼️ Artwork Gallery
 
-- [2026 Daily artwork mosaic](/gallery/2026/)
-- [2025 Daily artwork mosaic](/gallery/2025/)
+- [2026 artwork mosaic](/gallery/2026/)
+- [2025 artwork mosaic](/gallery/2025/)
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20250101-0/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/02/000-225x150.png" alt="000: USS Grok 🛸🌌" loading="lazy" style="width:50px;height:auto;"></a>
@@ -748,4 +748,6 @@ show_title: false
 <a href="https://zine.trevorion.io/20261209-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-225x150.png" alt="708: Poinsettia 🌺🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261210-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/709-Christmas-Stocking-🧦🎁-225x150.png" alt="709: Christmas Stocking 🧦🎁" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261211-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨-225x150.png" alt="710: Christmas Ribbon 🎀✨" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261212-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-225x150.png" alt="711: Christmas Tree 🎄✨" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261213-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-225x150.png" alt="712: Christmas Candle 🕯🔥" loading="lazy" style="width:50px;height:auto;"></a>
 </div>

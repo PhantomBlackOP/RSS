@@ -16,18 +16,18 @@ show_title: false
 <section class="portal-grid" aria-label="Browse the Zine RSS archive">
   <a class="portal-card" href="/archive/"><span class="card-icon">▤</span><strong>Weekly archive</strong><span>Browse every digest, newest first.</span></a>
   <a class="portal-card" href="/monthly/"><span class="card-icon">▦</span><strong>Monthly Dailies</strong><span>Artwork titles, dates, and subjects by month.</span></a>
-  <a class="portal-card" href="/gallery/"><span class="card-icon">▧</span><strong>Image gallery</strong><span>See your Dailies and special releases together.</span></a>
+  <a class="portal-card" href="/gallery/"><span class="card-icon">▧</span><strong>Image gallery</strong><span>See Dailies and Gallery artworks together.</span></a>
   <a class="portal-card" href="/top20/"><span class="card-icon">★</span><strong>Top 20 Dailies</strong><span>Published artwork ranked by artistic merit.</span></a>
 </section>
 <section aria-labelledby="recent-title">
- <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All Dailies →</a></div>
+ <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All artwork →</a></div>
  <div class="recent-art">
+<a href="https://zine.trevorion.io/20261213-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-960x640.png" alt="" loading="lazy" decoding="async"><span>712: Christmas Candle 🕯🔥</span></a>
+<a href="https://zine.trevorion.io/20261212-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-960x640.png" alt="" loading="lazy" decoding="async"><span>711: Christmas Tree 🎄✨</span></a>
 <a href="https://zine.trevorion.io/20261211-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨-960x640.png" alt="" loading="lazy" decoding="async"><span>710: Christmas Ribbon 🎀✨</span></a>
 <a href="https://zine.trevorion.io/20261210-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/709-Christmas-Stocking-🧦🎁-960x640.png" alt="" loading="lazy" decoding="async"><span>709: Christmas Stocking 🧦🎁</span></a>
 <a href="https://zine.trevorion.io/20261209-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>708: Poinsettia 🌺🎄</span></a>
 <a href="https://zine.trevorion.io/20261208-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂-960x640.png" alt="" loading="lazy" decoding="async"><span>707: Christmas Elf 🧝🚂</span></a>
-<a href="https://zine.trevorion.io/20261207-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀-960x640.png" alt="" loading="lazy" decoding="async"><span>706: Chocolate Chip Cookie 🍪🎀</span></a>
-<a href="https://zine.trevorion.io/20261206-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/705-Candy-Cane-🍬🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>705: Candy Cane 🍬🎄</span></a>
 </div>
 </section>
 <nav class="feed-strip" aria-label="RSS subscriptions">
