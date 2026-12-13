@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>368 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>369 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -378,6 +378,7 @@ show_title: false
 <a href="https://zine.trevorion.io/20261211-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨-225x150.png" alt="710: Christmas Ribbon 🎀✨" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261212-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-225x150.png" alt="711: Christmas Tree 🎄✨" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261213-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-225x150.png" alt="712: Christmas Candle 🕯🔥" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261213-penguin-huddle/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle-225x150.png" alt="Penguin Huddle 🐧❄️" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -749,4 +750,5 @@ show_title: false
 <li>710: Christmas Ribbon 🎀✨: <a href="https://zine.trevorion.io/20261211-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨.png">Full artwork</a></li>
 <li>711: Christmas Tree 🎄✨: <a href="https://zine.trevorion.io/20261212-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨.png">Full artwork</a></li>
 <li>712: Christmas Candle 🕯🔥: <a href="https://zine.trevorion.io/20261213-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥.png">Full artwork</a></li>
+<li>Penguin Huddle 🐧❄️: <a href="https://zine.trevorion.io/20261213-penguin-huddle/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle.png">Full artwork</a></li>
 </ul></details>

@@ -366,3 +366,4 @@
 <a href="https://zine.trevorion.io/20261211-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨-225x150.png" alt="710: Christmas Ribbon 🎀✨" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261212-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-225x150.png" alt="711: Christmas Tree 🎄✨" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261213-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-225x150.png" alt="712: Christmas Candle 🕯🔥" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261213-penguin-huddle/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle-225x150.png" alt="Penguin Huddle 🐧❄️" loading="lazy" style="width:50px;height:auto;"></a>
