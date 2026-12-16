@@ -755,4 +755,5 @@ show_title: false
 <a href="https://zine.trevorion.io/20261214-hot-spring-monkeys/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys-225x150.png" alt="Hot Spring Monkeys 🐒❄️" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261215-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄-225x150.png" alt="714: Nutcracker 💂🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261215-intimism/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence-225x150.png" alt="Intimism 🎨📖" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261216-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕-225x150.png" alt="715: Rabbit 🐇🥕" loading="lazy" style="width:50px;height:auto;"></a>
 </div>

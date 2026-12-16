@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>373 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>374 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -383,6 +383,7 @@ show_title: false
 <a href="https://zine.trevorion.io/20261214-hot-spring-monkeys/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys-225x150.png" alt="Hot Spring Monkeys 🐒❄️" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261215-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄-225x150.png" alt="714: Nutcracker 💂🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261215-intimism/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence-225x150.png" alt="Intimism 🎨📖" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261216-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕-225x150.png" alt="715: Rabbit 🐇🥕" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -759,4 +760,5 @@ show_title: false
 <li>Hot Spring Monkeys 🐒❄️: <a href="https://zine.trevorion.io/20261214-hot-spring-monkeys/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys.png">Full artwork</a></li>
 <li>714: Nutcracker 💂🎄: <a href="https://zine.trevorion.io/20261215-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄.png">Full artwork</a></li>
 <li>Intimism 🎨📖: <a href="https://zine.trevorion.io/20261215-intimism/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence.png">Full artwork</a></li>
+<li>715: Rabbit 🐇🥕: <a href="https://zine.trevorion.io/20261216-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕.png">Full artwork</a></li>
 </ul></details>
