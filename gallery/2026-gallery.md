@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>369 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>373 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -379,6 +379,10 @@ show_title: false
 <a href="https://zine.trevorion.io/20261212-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-225x150.png" alt="711: Christmas Tree 🎄✨" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261213-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-225x150.png" alt="712: Christmas Candle 🕯🔥" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261213-penguin-huddle/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle-225x150.png" alt="Penguin Huddle 🐧❄️" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261214-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/713-Christmas-Angel-👼🪽-225x150.png" alt="713: Christmas Angel 👼🪽" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261214-hot-spring-monkeys/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys-225x150.png" alt="Hot Spring Monkeys 🐒❄️" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261215-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄-225x150.png" alt="714: Nutcracker 💂🎄" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261215-intimism/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence-225x150.png" alt="Intimism 🎨📖" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -751,4 +755,8 @@ show_title: false
 <li>711: Christmas Tree 🎄✨: <a href="https://zine.trevorion.io/20261212-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨.png">Full artwork</a></li>
 <li>712: Christmas Candle 🕯🔥: <a href="https://zine.trevorion.io/20261213-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥.png">Full artwork</a></li>
 <li>Penguin Huddle 🐧❄️: <a href="https://zine.trevorion.io/20261213-penguin-huddle/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261213-Penguin-Huddle.png">Full artwork</a></li>
+<li>713: Christmas Angel 👼🪽: <a href="https://zine.trevorion.io/20261214-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/713-Christmas-Angel-👼🪽.png">Full artwork</a></li>
+<li>Hot Spring Monkeys 🐒❄️: <a href="https://zine.trevorion.io/20261214-hot-spring-monkeys/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261214-hot-spring-monkeys.png">Full artwork</a></li>
+<li>714: Nutcracker 💂🎄: <a href="https://zine.trevorion.io/20261215-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄.png">Full artwork</a></li>
+<li>Intimism 🎨📖: <a href="https://zine.trevorion.io/20261215-intimism/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence.png">Full artwork</a></li>
 </ul></details>

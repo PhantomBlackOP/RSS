@@ -4,8 +4,36 @@
     <title>Trevorion Zine — recent publications</title>
     <link>https://zine.trevorion.io/</link>
     <description>Recent and updated individual Zine publications.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 19:44:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:10:49 GMT</lastBuildDate>
     <atom:link href="https://rss.trevorion.io/google.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Intimism 🎨📖</title>
+      <link>https://zine.trevorion.io/20261215-intimism/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261215-intimism/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:10:49 GMT</pubDate>
+      <category>Gallery</category>
+    </item>
+    <item>
+      <title>714: Nutcracker 💂🎄</title>
+      <link>https://zine.trevorion.io/20261215-1/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261215-1/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:54:56 GMT</pubDate>
+      <category>Daily</category>
+    </item>
+    <item>
+      <title>Hot Spring Monkeys 🐒❄️</title>
+      <link>https://zine.trevorion.io/20261214-hot-spring-monkeys/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261214-hot-spring-monkeys/</guid>
+      <pubDate>Mon, 14 Dec 2026 21:07:18 GMT</pubDate>
+      <category>Gallery</category>
+    </item>
+    <item>
+      <title>713: Christmas Angel 👼🪽</title>
+      <link>https://zine.trevorion.io/20261214-1/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261214-1/</guid>
+      <pubDate>Mon, 14 Dec 2026 20:58:39 GMT</pubDate>
+      <category>Daily</category>
+    </item>
     <item>
       <title>Penguin Huddle 🐧❄️</title>
       <link>https://zine.trevorion.io/20261213-penguin-huddle/</link>
@@ -5303,20 +5331,6 @@
       <link>https://zine.trevorion.io/broken-a-waltz-through-a-shattered-life/</link>
       <guid isPermaLink="true">https://zine.trevorion.io/broken-a-waltz-through-a-shattered-life/</guid>
       <pubDate>Tue, 17 Nov 2026 19:07:21 GMT</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Zine Gamesroom Opens: Ten Mini Games, Fifty Achievements</title>
-      <link>https://zine.trevorion.io/zine-gamesroom-ten-mini-games-launch/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/zine-gamesroom-ten-mini-games-launch/</guid>
-      <pubDate>Sun, 15 Nov 2026 10:22:18 GMT</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Lyseth Opens Its Gates — War of the Nine Shards</title>
-      <link>https://zine.trevorion.io/lyseth-war-of-the-nine-shards-launches/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/lyseth-war-of-the-nine-shards-launches/</guid>
-      <pubDate>Sun, 15 Nov 2026 08:16:03 GMT</pubDate>
       <category>News</category>
     </item>
   </channel>
