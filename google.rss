@@ -4,13 +4,20 @@
     <title>Trevorion Zine — recent publications</title>
     <link>https://zine.trevorion.io/</link>
     <description>Recent and updated individual Zine publications.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 11:39:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:24:46 GMT</lastBuildDate>
     <atom:link href="https://rss.trevorion.io/google.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Star Piñata 🪅⭐</title>
+      <link>https://zine.trevorion.io/20261216-star-pinata/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261216-star-pinata/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:24:46 GMT</pubDate>
+      <category>Gallery</category>
+    </item>
     <item>
       <title>715: Rabbit 🐇🥕</title>
       <link>https://zine.trevorion.io/20261216-1/</link>
       <guid isPermaLink="true">https://zine.trevorion.io/20261216-1/</guid>
-      <pubDate>Wed, 16 Dec 2026 11:39:23 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 15:13:38 GMT</pubDate>
       <category>Daily</category>
     </item>
     <item>
