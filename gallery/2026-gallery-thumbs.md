@@ -373,3 +373,5 @@
 <a href="https://zine.trevorion.io/20261215-intimism/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261215-the-comfort-of-silence-225x150.png" alt="Intimism 🎨📖" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261216-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕-225x150.png" alt="715: Rabbit 🐇🥕" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261216-star-pinata/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata-225x150.png" alt="Star Piñata 🪅⭐" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261217-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/716-Christmas-Carol-Singer-🎶🎄-225x150.png" alt="716: Christmas Carol Singer 🎶🎄" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261217-first-flight/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261217-first-flight-225x150.webp" alt="First Flight ✈️" loading="lazy" style="width:50px;height:auto;"></a>

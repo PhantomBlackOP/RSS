@@ -22,12 +22,12 @@ show_title: false
 <section aria-labelledby="recent-title">
  <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All artwork →</a></div>
  <div class="recent-art">
+<a href="https://zine.trevorion.io/20261217-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/716-Christmas-Carol-Singer-🎶🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>716: Christmas Carol Singer 🎶🎄</span></a>
 <a href="https://zine.trevorion.io/20261216-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕-960x640.png" alt="" loading="lazy" decoding="async"><span>715: Rabbit 🐇🥕</span></a>
 <a href="https://zine.trevorion.io/20261215-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>714: Nutcracker 💂🎄</span></a>
 <a href="https://zine.trevorion.io/20261214-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/713-Christmas-Angel-👼🪽-960x640.png" alt="" loading="lazy" decoding="async"><span>713: Christmas Angel 👼🪽</span></a>
 <a href="https://zine.trevorion.io/20261213-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥-960x640.png" alt="" loading="lazy" decoding="async"><span>712: Christmas Candle 🕯🔥</span></a>
 <a href="https://zine.trevorion.io/20261212-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨-960x640.png" alt="" loading="lazy" decoding="async"><span>711: Christmas Tree 🎄✨</span></a>
-<a href="https://zine.trevorion.io/20261211-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨-960x640.png" alt="" loading="lazy" decoding="async"><span>710: Christmas Ribbon 🎀✨</span></a>
 </div>
 </section>
 <nav class="feed-strip" aria-label="RSS subscriptions">

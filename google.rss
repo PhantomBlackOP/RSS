@@ -4,8 +4,22 @@
     <title>Trevorion Zine — recent publications</title>
     <link>https://zine.trevorion.io/</link>
     <description>Recent and updated individual Zine publications.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 18:24:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:26:39 GMT</lastBuildDate>
     <atom:link href="https://rss.trevorion.io/google.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>First Flight ✈️</title>
+      <link>https://zine.trevorion.io/20261217-first-flight/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261217-first-flight/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:26:39 GMT</pubDate>
+      <category>Gallery</category>
+    </item>
+    <item>
+      <title>716: Christmas Carol Singer 🎶🎄</title>
+      <link>https://zine.trevorion.io/20261217-1/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261217-1/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:49:15 GMT</pubDate>
+      <category>Daily</category>
+    </item>
     <item>
       <title>Star Piñata 🪅⭐</title>
       <link>https://zine.trevorion.io/20261216-star-pinata/</link>
@@ -5338,13 +5352,6 @@
       <link>https://zine.trevorion.io/zine-introduces-likes-and-69-new-achievements/</link>
       <guid isPermaLink="true">https://zine.trevorion.io/zine-introduces-likes-and-69-new-achievements/</guid>
       <pubDate>Wed, 18 Nov 2026 19:43:59 GMT</pubDate>
-      <category>News</category>
-    </item>
-    <item>
-      <title>Broken – A Waltz Through a Shattered Life</title>
-      <link>https://zine.trevorion.io/broken-a-waltz-through-a-shattered-life/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/broken-a-waltz-through-a-shattered-life/</guid>
-      <pubDate>Tue, 17 Nov 2026 19:07:21 GMT</pubDate>
       <category>News</category>
     </item>
   </channel>
