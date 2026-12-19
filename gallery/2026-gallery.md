@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>377 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>379 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -387,6 +387,8 @@ show_title: false
 <a href="https://zine.trevorion.io/20261216-star-pinata/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata-225x150.png" alt="Star Piñata 🪅⭐" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261217-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/716-Christmas-Carol-Singer-🎶🎄-225x150.png" alt="716: Christmas Carol Singer 🎶🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261217-first-flight/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261217-first-flight-225x150.webp" alt="First Flight ✈️" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261218-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/717-Drummer-Girl-🥁🎀-225x150.png" alt="717: Drummer Girl 🥁🎀" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261218-ugly-sweater/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261218-ugly-sweater-final-225x150.png" alt="Ugly Sweater 🎄🦌" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -767,4 +769,6 @@ show_title: false
 <li>Star Piñata 🪅⭐: <a href="https://zine.trevorion.io/20261216-star-pinata/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261216-star-pinata.png">Full artwork</a></li>
 <li>716: Christmas Carol Singer 🎶🎄: <a href="https://zine.trevorion.io/20261217-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/716-Christmas-Carol-Singer-🎶🎄.png">Full artwork</a></li>
 <li>First Flight ✈️: <a href="https://zine.trevorion.io/20261217-first-flight/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261217-first-flight.webp">Full artwork</a></li>
+<li>717: Drummer Girl 🥁🎀: <a href="https://zine.trevorion.io/20261218-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/717-Drummer-Girl-🥁🎀.png">Full artwork</a></li>
+<li>Ugly Sweater 🎄🦌: <a href="https://zine.trevorion.io/20261218-ugly-sweater/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261218-ugly-sweater-final.png">Full artwork</a></li>
 </ul></details>
