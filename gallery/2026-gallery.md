@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>383 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>385 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -393,6 +393,8 @@ show_title: false
 <a href="https://zine.trevorion.io/20261219-pond-skating/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261219-pond-skating-225x150.png" alt="Pond Skating ⛸️❄️" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261220-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/719-Christmas-Sheep-🐑🔔-225x150.png" alt="719: Christmas Sheep 🐑🔔" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261220-clementine-peel/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261220-clementine-peel-225x150.png" alt="Clementine Peel 🍊❄️" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261221-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/720-Christmas-Shepherd-225x150.webp" alt="720: Christmas Shepherd 🐑🪵" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261221-solstice-stones/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed-225x150.png" alt="Solstice Stones ☀️🪨" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -779,4 +781,6 @@ show_title: false
 <li>Pond Skating ⛸️❄️: <a href="https://zine.trevorion.io/20261219-pond-skating/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261219-pond-skating.png">Full artwork</a></li>
 <li>719: Christmas Sheep 🐑🔔: <a href="https://zine.trevorion.io/20261220-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/719-Christmas-Sheep-🐑🔔.png">Full artwork</a></li>
 <li>Clementine Peel 🍊❄️: <a href="https://zine.trevorion.io/20261220-clementine-peel/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261220-clementine-peel.png">Full artwork</a></li>
+<li>720: Christmas Shepherd 🐑🪵: <a href="https://zine.trevorion.io/20261221-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/720-Christmas-Shepherd.webp">Full artwork</a></li>
+<li>Solstice Stones ☀️🪨: <a href="https://zine.trevorion.io/20261221-solstice-stones/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed.png">Full artwork</a></li>
 </ul></details>
