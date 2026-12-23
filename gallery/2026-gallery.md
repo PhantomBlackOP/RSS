@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>385 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>388 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -395,6 +395,9 @@ show_title: false
 <a href="https://zine.trevorion.io/20261220-clementine-peel/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261220-clementine-peel-225x150.png" alt="Clementine Peel 🍊❄️" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261221-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/720-Christmas-Shepherd-225x150.webp" alt="720: Christmas Shepherd 🐑🪵" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261221-solstice-stones/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed-225x150.png" alt="Solstice Stones ☀️🪨" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261222-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔-225x150.png" alt="721: Christmas Cow 🐄🔔" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261222-cobalt-bowl/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261222-cobalt-bowl-225x150.png" alt="The Cobalt Bowl 💙" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/clint-eastwood-the-last-cowboy-%f0%9f%a4%a0%f0%9f%8c%85/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/clint-eastwood-painted-frontier-225x150.png" alt="The Last Cowboy 🤠🌅" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -783,4 +786,7 @@ show_title: false
 <li>Clementine Peel 🍊❄️: <a href="https://zine.trevorion.io/20261220-clementine-peel/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261220-clementine-peel.png">Full artwork</a></li>
 <li>720: Christmas Shepherd 🐑🪵: <a href="https://zine.trevorion.io/20261221-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/720-Christmas-Shepherd.webp">Full artwork</a></li>
 <li>Solstice Stones ☀️🪨: <a href="https://zine.trevorion.io/20261221-solstice-stones/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261221-solstice-libation-detailed.png">Full artwork</a></li>
+<li>721: Christmas Cow 🐄🔔: <a href="https://zine.trevorion.io/20261222-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔.png">Full artwork</a></li>
+<li>The Cobalt Bowl 💙: <a href="https://zine.trevorion.io/20261222-cobalt-bowl/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261222-cobalt-bowl.png">Full artwork</a></li>
+<li>The Last Cowboy 🤠🌅: <a href="https://zine.trevorion.io/clint-eastwood-the-last-cowboy-%f0%9f%a4%a0%f0%9f%8c%85/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/clint-eastwood-painted-frontier.png">Full artwork</a></li>
 </ul></details>

@@ -22,12 +22,12 @@ show_title: false
 <section aria-labelledby="recent-title">
  <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All artwork →</a></div>
  <div class="recent-art">
+<a href="https://zine.trevorion.io/20261222-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔-960x640.png" alt="" loading="lazy" decoding="async"><span>721: Christmas Cow 🐄🔔</span></a>
 <a href="https://zine.trevorion.io/20261221-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/720-Christmas-Shepherd-960x640.webp" alt="" loading="lazy" decoding="async"><span>720: Christmas Shepherd 🐑🪵</span></a>
 <a href="https://zine.trevorion.io/20261220-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/719-Christmas-Sheep-🐑🔔-960x640.png" alt="" loading="lazy" decoding="async"><span>719: Christmas Sheep 🐑🔔</span></a>
 <a href="https://zine.trevorion.io/20261219-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/718-Red-Nosed-Reindeer-🦌🔴-960x640.png" alt="" loading="lazy" decoding="async"><span>718: Red Nosed Reindeer 🦌🔴</span></a>
 <a href="https://zine.trevorion.io/20261218-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/717-Drummer-Girl-🥁🎀-960x640.png" alt="" loading="lazy" decoding="async"><span>717: Drummer Girl 🥁🎀</span></a>
 <a href="https://zine.trevorion.io/20261217-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/716-Christmas-Carol-Singer-🎶🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>716: Christmas Carol Singer 🎶🎄</span></a>
-<a href="https://zine.trevorion.io/20261216-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕-960x640.png" alt="" loading="lazy" decoding="async"><span>715: Rabbit 🐇🥕</span></a>
 </div>
 </section>
 <nav class="feed-strip" aria-label="RSS subscriptions">
