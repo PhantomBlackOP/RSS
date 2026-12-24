@@ -4,8 +4,22 @@
     <title>Trevorion Zine — recent publications</title>
     <link>https://zine.trevorion.io/</link>
     <description>Recent and updated individual Zine publications.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 08:42:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:51:55 GMT</lastBuildDate>
     <atom:link href="https://rss.trevorion.io/google.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cold Moon 🌕❄️</title>
+      <link>https://zine.trevorion.io/20261223-cold-moon/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261223-cold-moon/</guid>
+      <pubDate>Wed, 23 Dec 2026 19:51:55 GMT</pubDate>
+      <category>Gallery</category>
+    </item>
+    <item>
+      <title>722: Christmas Donkey 🫏🔔</title>
+      <link>https://zine.trevorion.io/20261223-1/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261223-1/</guid>
+      <pubDate>Wed, 23 Dec 2026 19:45:12 GMT</pubDate>
+      <category>Daily</category>
+    </item>
     <item>
       <title>The Last Cowboy 🤠🌅</title>
       <link>https://zine.trevorion.io/clint-eastwood-the-last-cowboy-%f0%9f%a4%a0%f0%9f%8c%85/</link>
@@ -1642,76 +1656,6 @@
       <link>https://zine.trevorion.io/20250417-1/</link>
       <guid isPermaLink="true">https://zine.trevorion.io/20250417-1/</guid>
       <pubDate>Mon, 23 Nov 2026 22:01:44 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>109: Zahira ⏳✨</title>
-      <link>https://zine.trevorion.io/20250419-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250419-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 17:28:25 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>110: Keroji 🐸👸</title>
-      <link>https://zine.trevorion.io/20250420-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250420-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 17:26:01 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>111: The Cosplayer 🗡️🕵️</title>
-      <link>https://zine.trevorion.io/20250421-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250421-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 17:25:56 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>112: Fabergé Imperial Egg 🥚💎</title>
-      <link>https://zine.trevorion.io/20250422-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250422-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 17:23:59 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>113: Death Note 📖💀</title>
-      <link>https://zine.trevorion.io/20250423-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250423-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 17:23:54 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>116: Pastizzi 👩‍🍳🇲🇹</title>
-      <link>https://zine.trevorion.io/20250426-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250426-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 09:44:05 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>117: Arabian Nights 💃✨</title>
-      <link>https://zine.trevorion.io/20250427-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250427-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 09:43:59 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>118: Date 💖🌃</title>
-      <link>https://zine.trevorion.io/20250428-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250428-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 09:43:50 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>114: Happy Birthday 🎉🎂</title>
-      <link>https://zine.trevorion.io/20250424-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250424-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 09:43:22 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>115: Out of Control 🤖🔴</title>
-      <link>https://zine.trevorion.io/20250425-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20250425-1/</guid>
-      <pubDate>Mon, 23 Nov 2026 09:43:16 GMT</pubDate>
       <category>Daily</category>
     </item>
   </channel>
