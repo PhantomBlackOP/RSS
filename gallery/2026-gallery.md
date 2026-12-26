@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>390 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>397 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -400,6 +400,13 @@ show_title: false
 <a href="https://zine.trevorion.io/clint-eastwood-the-last-cowboy-%f0%9f%a4%a0%f0%9f%8c%85/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/clint-eastwood-painted-frontier-225x150.png" alt="The Last Cowboy 🤠🌅" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261223-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/722-Christmas-Donkey-🫏🔔-225x150.png" alt="722: Christmas Donkey 🫏🔔" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261223-cold-moon/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261223-cold-moon-225x150.png" alt="Cold Moon 🌕❄️" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261224-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/723-Mrs-Claus-🤶🍪-225x150.png" alt="723 Mrs Claus 🤶🍪" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261224-2/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/723-Santa-Claus-🎅🎁-225x150.png" alt="723: Santa Claus 🎅🎁" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261224-cookies-for-santa/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261224-someone-was-here-225x150.png" alt="Cookies for Santa 🎅🍪" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261225-2/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/724-Intermission-🎭🎄-225x150.png" alt="724: Intermission 🎭🎄" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261225-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼-225x150.png" alt="724: The Nativity ⭐👼" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261225-christmas-morning/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present-225x150.png" alt="Christmas Morning 🎄🎁" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261225-3/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated-225x150.png" alt="The Unopened Gift🎄🎁" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -793,4 +800,11 @@ show_title: false
 <li>The Last Cowboy 🤠🌅: <a href="https://zine.trevorion.io/clint-eastwood-the-last-cowboy-%f0%9f%a4%a0%f0%9f%8c%85/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/clint-eastwood-painted-frontier.png">Full artwork</a></li>
 <li>722: Christmas Donkey 🫏🔔: <a href="https://zine.trevorion.io/20261223-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/722-Christmas-Donkey-🫏🔔.png">Full artwork</a></li>
 <li>Cold Moon 🌕❄️: <a href="https://zine.trevorion.io/20261223-cold-moon/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261223-cold-moon.png">Full artwork</a></li>
+<li>723 Mrs Claus 🤶🍪: <a href="https://zine.trevorion.io/20261224-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/723-Mrs-Claus-🤶🍪.png">Full artwork</a></li>
+<li>723: Santa Claus 🎅🎁: <a href="https://zine.trevorion.io/20261224-2/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/723-Santa-Claus-🎅🎁.png">Full artwork</a></li>
+<li>Cookies for Santa 🎅🍪: <a href="https://zine.trevorion.io/20261224-cookies-for-santa/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261224-someone-was-here.png">Full artwork</a></li>
+<li>724: Intermission 🎭🎄: <a href="https://zine.trevorion.io/20261225-2/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/724-Intermission-🎭🎄.png">Full artwork</a></li>
+<li>724: The Nativity ⭐👼: <a href="https://zine.trevorion.io/20261225-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼.png">Full artwork</a></li>
+<li>Christmas Morning 🎄🎁: <a href="https://zine.trevorion.io/20261225-christmas-morning/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present.png">Full artwork</a></li>
+<li>The Unopened Gift🎄🎁: <a href="https://zine.trevorion.io/20261225-3/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated.png">Full artwork</a></li>
 </ul></details>
