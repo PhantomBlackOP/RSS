@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>397 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>399 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -407,6 +407,8 @@ show_title: false
 <a href="https://zine.trevorion.io/20261225-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼-225x150.png" alt="724: The Nativity ⭐👼" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261225-christmas-morning/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present-225x150.png" alt="Christmas Morning 🎄🎁" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261225-3/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated-225x150.png" alt="The Unopened Gift🎄🎁" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261226-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/725-Christmas-Present-🎁🎀-225x150.png" alt="725: Christmas Present" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261226-kinara-glow/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame-225x150.png" alt="Kinara Glow 🕯️🌽" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -807,4 +809,6 @@ show_title: false
 <li>724: The Nativity ⭐👼: <a href="https://zine.trevorion.io/20261225-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼.png">Full artwork</a></li>
 <li>Christmas Morning 🎄🎁: <a href="https://zine.trevorion.io/20261225-christmas-morning/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present.png">Full artwork</a></li>
 <li>The Unopened Gift🎄🎁: <a href="https://zine.trevorion.io/20261225-3/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated.png">Full artwork</a></li>
+<li>725: Christmas Present: <a href="https://zine.trevorion.io/20261226-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/725-Christmas-Present-🎁🎀.png">Full artwork</a></li>
+<li>Kinara Glow 🕯️🌽: <a href="https://zine.trevorion.io/20261226-kinara-glow/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame.png">Full artwork</a></li>
 </ul></details>

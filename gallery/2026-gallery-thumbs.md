@@ -395,3 +395,5 @@
 <a href="https://zine.trevorion.io/20261225-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼-225x150.png" alt="724: The Nativity ⭐👼" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261225-christmas-morning/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261225-one-more-present-225x150.png" alt="Christmas Morning 🎄🎁" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261225-3/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/Emarginated-225x150.png" alt="The Unopened Gift🎄🎁" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261226-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/725-Christmas-Present-🎁🎀-225x150.png" alt="725: Christmas Present" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261226-kinara-glow/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame-225x150.png" alt="Kinara Glow 🕯️🌽" loading="lazy" style="width:50px;height:auto;"></a>
