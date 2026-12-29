@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>401 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>403 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -411,6 +411,8 @@ show_title: false
 <a href="https://zine.trevorion.io/20261226-kinara-glow/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame-225x150.png" alt="Kinara Glow 🕯️🌽" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261227-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/726-Eggnog-🥛🎄-225x150.png" alt="726: Eggnog 🥛🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261227-wrapping-aftermath/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised-225x150.png" alt="Wrapping Aftermath 🐈📦" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261228-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄-225x150.png" alt="727: Gingerbread 🍪🎄" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261228-first-picture-show/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-225x150.png" alt="First Picture Show 🎞️🎥" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -815,4 +817,6 @@ show_title: false
 <li>Kinara Glow 🕯️🌽: <a href="https://zine.trevorion.io/20261226-kinara-glow/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame.png">Full artwork</a></li>
 <li>726: Eggnog 🥛🎄: <a href="https://zine.trevorion.io/20261227-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/726-Eggnog-🥛🎄.png">Full artwork</a></li>
 <li>Wrapping Aftermath 🐈📦: <a href="https://zine.trevorion.io/20261227-wrapping-aftermath/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised.png">Full artwork</a></li>
+<li>727: Gingerbread 🍪🎄: <a href="https://zine.trevorion.io/20261228-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄.png">Full artwork</a></li>
+<li>First Picture Show 🎞️🎥: <a href="https://zine.trevorion.io/20261228-first-picture-show/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh.png">Full artwork</a></li>
 </ul></details>

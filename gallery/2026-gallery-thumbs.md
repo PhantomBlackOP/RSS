@@ -399,3 +399,5 @@
 <a href="https://zine.trevorion.io/20261226-kinara-glow/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261226-the-first-flame-225x150.png" alt="Kinara Glow 🕯️🌽" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261227-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/726-Eggnog-🥛🎄-225x150.png" alt="726: Eggnog 🥛🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261227-wrapping-aftermath/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised-225x150.png" alt="Wrapping Aftermath 🐈📦" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261228-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄-225x150.png" alt="727: Gingerbread 🍪🎄" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261228-first-picture-show/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-225x150.png" alt="First Picture Show 🎞️🎥" loading="lazy" style="width:50px;height:auto;"></a>

@@ -9,9 +9,9 @@ show_title: false
 <p class="home-lead">Original Dailies, occasional special editions, news, articles and creative work. A weekly record of the Trevorion Zine, preserved and linked directly to each published post.</p>
 <section class="feature" aria-labelledby="latest-title">
   <div><div class="kicker">Latest weekly digest</div>
-    <h2 id="latest-title">2026 · Week 52</h2>
+    <h2 id="latest-title">2026 · Week 53</h2>
     <p>Published Dailies, stories and highlights from this week.</p></div>
-  <a class="action" href="/2026/12/21/week-52.html">Read latest digest →</a>
+  <a class="action" href="/2026/12/28/week-53.html">Read latest digest →</a>
 </section>
 <section class="portal-grid" aria-label="Browse the Zine RSS archive">
   <a class="portal-card" href="/archive/"><span class="card-icon">▤</span><strong>Weekly archive</strong><span>Browse every digest, newest first.</span></a>
@@ -22,12 +22,12 @@ show_title: false
 <section aria-labelledby="recent-title">
  <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All artwork →</a></div>
  <div class="recent-art">
+<a href="https://zine.trevorion.io/20261228-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>727: Gingerbread 🍪🎄</span></a>
 <a href="https://zine.trevorion.io/20261227-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/726-Eggnog-🥛🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>726: Eggnog 🥛🎄</span></a>
 <a href="https://zine.trevorion.io/20261226-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/725-Christmas-Present-🎁🎀-960x640.png" alt="" loading="lazy" decoding="async"><span>725: Christmas Present</span></a>
 <a href="https://zine.trevorion.io/20261225-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼-960x640.png" alt="" loading="lazy" decoding="async"><span>724: The Nativity ⭐👼</span></a>
 <a href="https://zine.trevorion.io/20261224-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/723-Mrs-Claus-🤶🍪-960x640.png" alt="" loading="lazy" decoding="async"><span>723 Mrs Claus 🤶🍪</span></a>
 <a href="https://zine.trevorion.io/20261223-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/722-Christmas-Donkey-🫏🔔-960x640.png" alt="" loading="lazy" decoding="async"><span>722: Christmas Donkey 🫏🔔</span></a>
-<a href="https://zine.trevorion.io/20261222-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔-960x640.png" alt="" loading="lazy" decoding="async"><span>721: Christmas Cow 🐄🔔</span></a>
 </div>
 </section>
 <nav class="feed-strip" aria-label="RSS subscriptions">

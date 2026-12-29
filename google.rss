@@ -4,8 +4,22 @@
     <title>Trevorion Zine — recent publications</title>
     <link>https://zine.trevorion.io/</link>
     <description>Recent and updated individual Zine publications.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 20:14:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:53:38 GMT</lastBuildDate>
     <atom:link href="https://rss.trevorion.io/google.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>First Picture Show 🎞️🎥</title>
+      <link>https://zine.trevorion.io/20261228-first-picture-show/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261228-first-picture-show/</guid>
+      <pubDate>Mon, 28 Dec 2026 19:53:38 GMT</pubDate>
+      <category>Gallery</category>
+    </item>
+    <item>
+      <title>727: Gingerbread 🍪🎄</title>
+      <link>https://zine.trevorion.io/20261228-1/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261228-1/</guid>
+      <pubDate>Mon, 28 Dec 2026 12:12:10 GMT</pubDate>
+      <category>Daily</category>
+    </item>
     <item>
       <title>Wrapping Aftermath 🐈📦</title>
       <link>https://zine.trevorion.io/20261227-wrapping-aftermath/</link>
@@ -690,20 +704,6 @@
       <link>https://zine.trevorion.io/20260720-1/</link>
       <guid isPermaLink="true">https://zine.trevorion.io/20260720-1/</guid>
       <pubDate>Thu, 26 Nov 2026 20:17:32 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>567: The Jacal 🛖🌵</title>
-      <link>https://zine.trevorion.io/20260721-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20260721-1/</guid>
-      <pubDate>Thu, 26 Nov 2026 19:59:54 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>568: Renaissance Workshop 🎨🌸</title>
-      <link>https://zine.trevorion.io/20260722-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20260722-1/</guid>
-      <pubDate>Thu, 26 Nov 2026 19:59:50 GMT</pubDate>
       <category>Daily</category>
     </item>
   </channel>
