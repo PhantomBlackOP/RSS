@@ -785,4 +785,6 @@ show_title: false
 <a href="https://zine.trevorion.io/20261227-wrapping-aftermath/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261227-the-king-of-cardboard-revised-225x150.png" alt="Wrapping Aftermath 🐈📦" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261228-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄-225x150.png" alt="727: Gingerbread 🍪🎄" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261228-first-picture-show/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-225x150.png" alt="First Picture Show 🎞️🎥" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261229-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/728-Christmas-Bauble-🪩✨-225x150.png" alt="728: Christmas Bauble 🪩✨" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261229-augmented-reality-art/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past-225x150.png" alt="Augmented Reality Art 🏛️📱" loading="lazy" style="width:50px;height:auto;"></a>
 </div>

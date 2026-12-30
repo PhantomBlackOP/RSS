@@ -22,12 +22,12 @@ show_title: false
 <section aria-labelledby="recent-title">
  <div class="section-header"><h2 id="recent-title">Latest Daily artwork</h2><a href="/gallery/">All artwork →</a></div>
  <div class="recent-art">
+<a href="https://zine.trevorion.io/20261229-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/728-Christmas-Bauble-🪩✨-960x640.png" alt="" loading="lazy" decoding="async"><span>728: Christmas Bauble 🪩✨</span></a>
 <a href="https://zine.trevorion.io/20261228-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>727: Gingerbread 🍪🎄</span></a>
 <a href="https://zine.trevorion.io/20261227-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/726-Eggnog-🥛🎄-960x640.png" alt="" loading="lazy" decoding="async"><span>726: Eggnog 🥛🎄</span></a>
 <a href="https://zine.trevorion.io/20261226-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/725-Christmas-Present-🎁🎀-960x640.png" alt="" loading="lazy" decoding="async"><span>725: Christmas Present</span></a>
 <a href="https://zine.trevorion.io/20261225-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼-960x640.png" alt="" loading="lazy" decoding="async"><span>724: The Nativity ⭐👼</span></a>
 <a href="https://zine.trevorion.io/20261224-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/723-Mrs-Claus-🤶🍪-960x640.png" alt="" loading="lazy" decoding="async"><span>723 Mrs Claus 🤶🍪</span></a>
-<a href="https://zine.trevorion.io/20261223-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/722-Christmas-Donkey-🫏🔔-960x640.png" alt="" loading="lazy" decoding="async"><span>722: Christmas Donkey 🫏🔔</span></a>
 </div>
 </section>
 <nav class="feed-strip" aria-label="RSS subscriptions">
