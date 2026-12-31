@@ -30,6 +30,8 @@ Generated source files live in `_posts/`, `monthly/`, `gallery/`, plus `index.md
 
 `.github/workflows/rebuild-rss.yml` executes at **06:00 UTC daily**, after the Sitemap's **03:00 UTC** update. Manual workflow dispatch is also available.
 
+For a same-day refresh, verify that the published [Sitemap](https://sitemap.trevorion.io/zine/archive.xml) includes the new Daily in its monthly XML, then run [Rebuild RSS from Sitemap](https://github.com/PhantomBlackOP/RSS/actions/workflows/rebuild-rss.yml) on the latest `main`. New artwork remains unscored until it has a visual review.
+
 The build performs full validation of all referenced Sitemap monthly XML and audited ranking records before it writes anything. It **requires image metadata for every indexed Daily and Gallery artwork** and fails closed if a feed is missing, corrupt, inaccessible or incomplete. Rebuilt files are only changed when their content changes.
 
 ```bash
