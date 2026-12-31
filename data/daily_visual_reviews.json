@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source": "Sitemap published artworks",
-  "source_count": 729,
+  "source_count": 757,
   "rubric_version": "2026-10-12-v2",
   "reviews": [
     {
@@ -8812,6 +8812,370 @@
       "visual_review_basis": "Published Sitemap thumbnail artwork visually inspected on labelled contact sheet (up to 470×313); full-resolution detail not independently assessed.",
       "editorial_review_status": "provisional AI-assisted visual assessment",
       "visual_notes": "Bell-shaped golden costume, red bow and raised handbell communicate the child's role immediately; lively pose and consistent staging support the play."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261204-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/703-Mulled-Wine-🍷🍊.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 8,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Orange slices, star anise and cinnamon at the collar distinguish the drink at a glance. The generous open arms echo the width of the mug, a silhouette already familiar from Hot Chocolate."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261205-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/704-Mince-Pie-🥧🎄.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 9,
+        "originality": 9.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The crimped pastry cap picks up the edge of the pie. With one arm extended to the audience, the performer offers miniature versions of her own star-topped costume in a basket."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261206-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/705-Candy-Cane-🍬🎄.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The high striped hook makes a bold silhouette against the dark curtain. One sweeping arm balances the weight of the curve and the red trainers finish the stripes neatly."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261207-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/706-Chocolate-Chip-Cookie-🍪🎀.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 8.5,
+        "story": 8.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A tilted cookie cap, curled pigtails and a raised plate make a playful serving gesture. The broad round costume and repeated chips dominate the quieter details."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261208-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/707-Christmas-Elf-🧝🚂.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 9,
+        "originality": 8
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The wooden train held up beside the elf’s face and the tools at his belt suggest he has made it himself. Bells and curled shoes give a familiar costume a tidy rhythm."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261209-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/708-Poinsettia-🌺🎄.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9.5,
+        "story": 8,
+        "originality": 9
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Overlapping red bracts form the bodice and skirt, with green leaves below and a smaller bloom in the hair. The diagonal arm line lets the pointed layers stand out."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261210-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/709-Christmas-Stocking-🧦🎁.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 9,
+        "originality": 9.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A teddy, a parcel and a candy cane peek over the fleece cuff while the boy looks out through a stitched opening. The green heel and toe keep the oversized stocking legible right down to his boots."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261211-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/710-Christmas-Ribbon-🎀✨.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8.5,
+        "originality": 9
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A lifted heel, sweeping ponytail and long ribbon tails carry the same movement across the stage. Gold edges separate the large satin loops from the folds of the skirt."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261212-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/711-Christmas-Tree-🎄✨.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Garland curves across the widening tiers of green, leading from the star to the broad hem. The braid breaks the symmetry among the closely spaced baubles and bows."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261213-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/712-Christmas-Candle-🕯🔥.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 9,
+        "originality": 9.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A flame above the head and wax dripping over the shoulders turn the child into a candle. The second, tiny candle held aloft makes the change of scale part of the performance."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261214-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/713-Christmas-Angel-👼🪽.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The broad feathered wings frame a welcoming hand and a star wand. Gold embroidery ties the wand to the dress, though the pale wing tips meet similarly light snow."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261215-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/714-Nutcracker-💂🎄.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The straight striped staff and planted boots give the performer a toy soldier’s stance. A row of painted teeth below his own smile is a witty way to suggest the nutcracker jaw."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261216-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/715-Rabbit-🐇🥕.png",
+      "ratings": {
+        "visual_impact": 8,
+        "style": 8.5,
+        "story": 8.5,
+        "originality": 8
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The child leans to one side under floppy ears, with a bright carrot bag cutting across the soft white suit. Small red bows help the figure stand out from the snowy set."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261217-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/716-Christmas-Carol-Singer-🎶🎄.png",
+      "ratings": {
+        "visual_impact": 8,
+        "style": 9,
+        "story": 9,
+        "originality": 8
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The singer lifts his face from an open carol book as if projecting a note to the back row. The book’s green cover picks up the scarf against the embroidered red cape."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261218-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/717-Drummer-Girl-🥁🎀.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 9,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Two angled sticks draw the eye to the drumhead. The wide stance and raised elbows suggest a beat in progress, with gold braid and white straps carrying the eye up to the face."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261219-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/718-Red-Nosed-Reindeer-🦌🔴.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 9.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A hoof kicks out in mid-step and the arms swing wide in opposite directions. The red nose, mismatched patches and large visible stitches make the bounding reindeer feel especially suited to a school play."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261220-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/719-Christmas-Sheep-🐑🔔.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The rounded fleece repeats the child’s curls and the scallops of the hood. A single outstretched hoof, small bell and red cross-stitches bring character to the soft silhouette."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261221-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/720-Christmas-Shepherd.webp",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A heavy brown cloak fans out behind a pale tunic, with a striped sash and rough hems giving the fabrics distinct textures. The open palm balances the tall curve of the crook."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261222-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/721-Christmas-Cow-🐄🔔.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 8.5,
+        "story": 8,
+        "originality": 8
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The spotted suit reads clearly from a distance. Two braids frame the bell beneath a smiling cow hood, while the pose closely follows the other animal costumes."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261223-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/722-Christmas-Donkey-🫏🔔.png",
+      "ratings": {
+        "visual_impact": 8,
+        "style": 8.5,
+        "story": 8,
+        "originality": 8
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Upright ears, a tousled mane and a tufted tail give the donkey a strong outline. The pale stitched belly and single red collar break up a broad area of grey felt."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261224-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/723-Mrs-Claus-🤶🍪.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 9,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A clear bag of iced biscuits held high balances a lower basket of presents. The white bun, tiny spectacles and black lace-up boots convey the fun of a child dressing up as Mrs Claus."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261225-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/724-The-Nativity-⭐👼.png",
+      "ratings": {
+        "visual_impact": 9.5,
+        "style": 9.5,
+        "story": 10,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "Mary and Joseph exchange a glance across the empty manger. The star above it and the infant still cradled in Mary’s arms make the next action clear. Blue and ochre separate the two figures within the timber frame."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261226-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/725-Christmas-Present-🎁🎀.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 8,
+        "story": 9,
+        "originality": 8.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A bright teal parcel stands out against the warm stable. One hand waves while the other presents the infant in the manger. The broad, flat panels feel simpler than the surrounding painted textures."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261227-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/726-Eggnog-🥛🎄.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 8.5,
+        "originality": 8
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A cinnamon stick rises from a foamy rim above cable-knit sleeves. The raised hand leads towards the star, while the cream and gold mug echoes the warmth of the stable and revisits a familiar costume shape."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261228-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/727-Gingerbread-🍪🎄.png",
+      "ratings": {
+        "visual_impact": 8.5,
+        "style": 9,
+        "story": 9.5,
+        "originality": 9
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A lifted foot, bent elbows and bouncing skirt catch the gingerbread figure mid-run, with room ahead to cross the stage. Coloured buttons and piped icing follow the curve of the costume."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261229-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/728-Christmas-Bauble-🪩✨.png",
+      "ratings": {
+        "visual_impact": 9,
+        "style": 9,
+        "story": 8.5,
+        "originality": 9
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "A looped cap completes the round stitched bauble. Faceted gold stars and a waving gold glove stand out against deep blue, echoing the sky behind the manger."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261230-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/729-Lollipop-🍭🌈.png",
+      "ratings": {
+        "visual_impact": 9.5,
+        "style": 9,
+        "story": 8.5,
+        "originality": 9
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The vivid spiral draws the eye in, then the rainbow sleeves, bow and spectacle rims carry the colour up to the face. The tilted pose and outstretched arms open the composition towards the manger."
+    },
+    {
+      "url": "https://zine.trevorion.io/20261231-1/",
+      "image_url": "https://zine.trevorion.io/wp-content/uploads/2026/12/730-Christmas-Star-🪄🌟.png",
+      "ratings": {
+        "visual_impact": 9.5,
+        "style": 9.5,
+        "story": 9.5,
+        "originality": 9.5
+      },
+      "visual_review_basis": "Individually inspected the published 1536×1024 WordPress original matched to its Sitemap image URL.",
+      "editorial_review_status": "provisional AI-assisted visual assessment",
+      "visual_notes": "The tip of the wand lines up with the painted star directly above the manger. That single gesture makes the child part of the scenery’s story. The dark blue opening in the stable gives the bright gold silhouette room to shine."
     }
   ]
 }
