@@ -787,4 +787,6 @@ show_title: false
 <a href="https://zine.trevorion.io/20261228-first-picture-show/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-225x150.png" alt="First Picture Show 🎞️🎥" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261229-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/728-Christmas-Bauble-🪩✨-225x150.png" alt="728: Christmas Bauble 🪩✨" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261229-augmented-reality-art/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past-225x150.png" alt="Augmented Reality Art 🏛️📱" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261230-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/729-Lollipop-🍭🌈-225x150.png" alt="729: Lollipop 🍭🌈" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261230-aurora-curtain/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws-225x150.png" alt="Aurora Curtain 🦊🌌" loading="lazy" style="width:50px;height:auto;"></a>
 </div>

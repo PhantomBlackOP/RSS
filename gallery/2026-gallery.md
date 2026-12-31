@@ -7,7 +7,7 @@ show_title: false
 
 # Artwork Gallery 2026
 
-<p>405 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
+<p>407 Daily and Gallery artworks. Select any image to view its original Zine post.</p>
 
 <div class="gallery-grid">
 <a href="https://zine.trevorion.io/20260101-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/01/366-Champagne-🥂🍾-225x150.png" alt="366: Champagne 🥂🍾" loading="lazy" style="width:50px;height:auto;"></a>
@@ -415,6 +415,8 @@ show_title: false
 <a href="https://zine.trevorion.io/20261228-first-picture-show/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh-225x150.png" alt="First Picture Show 🎞️🎥" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261229-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/728-Christmas-Bauble-🪩✨-225x150.png" alt="728: Christmas Bauble 🪩✨" loading="lazy" style="width:50px;height:auto;"></a>
 <a href="https://zine.trevorion.io/20261229-augmented-reality-art/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past-225x150.png" alt="Augmented Reality Art 🏛️📱" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261230-1/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/729-Lollipop-🍭🌈-225x150.png" alt="729: Lollipop 🍭🌈" loading="lazy" style="width:50px;height:auto;"></a>
+<a href="https://zine.trevorion.io/20261230-aurora-curtain/"><img src="https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws-225x150.png" alt="Aurora Curtain 🦊🌌" loading="lazy" style="width:50px;height:auto;"></a>
 </div>
 
 <details class="archive-list"><summary>Browse all artwork titles</summary><ul>
@@ -823,4 +825,6 @@ show_title: false
 <li>First Picture Show 🎞️🎥: <a href="https://zine.trevorion.io/20261228-first-picture-show/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261228-the-first-laugh.png">Full artwork</a></li>
 <li>728: Christmas Bauble 🪩✨: <a href="https://zine.trevorion.io/20261229-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/728-Christmas-Bauble-🪩✨.png">Full artwork</a></li>
 <li>Augmented Reality Art 🏛️📱: <a href="https://zine.trevorion.io/20261229-augmented-reality-art/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261229-echoes-of-the-past.png">Full artwork</a></li>
+<li>729: Lollipop 🍭🌈: <a href="https://zine.trevorion.io/20261230-1/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/729-Lollipop-🍭🌈.png">Full artwork</a></li>
+<li>Aurora Curtain 🦊🌌: <a href="https://zine.trevorion.io/20261230-aurora-curtain/">View artwork</a> | <a href="https://zine.trevorion.io/wp-content/uploads/2026/12/20261230-the-sky-beneath-its-paws.png">Full artwork</a></li>
 </ul></details>

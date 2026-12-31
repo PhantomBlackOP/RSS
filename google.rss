@@ -4,8 +4,22 @@
     <title>Trevorion Zine — recent publications</title>
     <link>https://zine.trevorion.io/</link>
     <description>Recent and updated individual Zine publications.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 20:21:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:07:17 GMT</lastBuildDate>
     <atom:link href="https://rss.trevorion.io/google.rss" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Aurora Curtain 🦊🌌</title>
+      <link>https://zine.trevorion.io/20261230-aurora-curtain/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261230-aurora-curtain/</guid>
+      <pubDate>Wed, 30 Dec 2026 18:07:17 GMT</pubDate>
+      <category>Gallery</category>
+    </item>
+    <item>
+      <title>729: Lollipop 🍭🌈</title>
+      <link>https://zine.trevorion.io/20261230-1/</link>
+      <guid isPermaLink="true">https://zine.trevorion.io/20261230-1/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:22 GMT</pubDate>
+      <category>Daily</category>
+    </item>
     <item>
       <title>Augmented Reality Art 🏛️📱</title>
       <link>https://zine.trevorion.io/20261229-augmented-reality-art/</link>
@@ -690,20 +704,6 @@
       <link>https://zine.trevorion.io/20260712-1/</link>
       <guid isPermaLink="true">https://zine.trevorion.io/20260712-1/</guid>
       <pubDate>Thu, 26 Nov 2026 20:17:46 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>559: Midnight 🌙🃏</title>
-      <link>https://zine.trevorion.io/20260713-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20260713-1/</guid>
-      <pubDate>Thu, 26 Nov 2026 20:17:43 GMT</pubDate>
-      <category>Daily</category>
-    </item>
-    <item>
-      <title>564: Amaterasu ☀️🍶</title>
-      <link>https://zine.trevorion.io/20260718-1/</link>
-      <guid isPermaLink="true">https://zine.trevorion.io/20260718-1/</guid>
-      <pubDate>Thu, 26 Nov 2026 20:17:39 GMT</pubDate>
       <category>Daily</category>
     </item>
   </channel>
